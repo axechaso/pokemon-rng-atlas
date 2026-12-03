@@ -14729,5 +14729,958 @@
       "ja-saki-hgss-safari-slots-2011",
       "ja-saki-hgss-lati-npc-2014"
     ]
+  },
+  {
+    "id": "ja-discord-3gensearch",
+    "title": "3genSearch（GBA 第三世代乱数工具）",
+    "original_title": "3genSearch",
+    "author": "夜綱（维护）／PokemonPRNGDiscord（分发页）",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/3genSearch",
+    "summary": "设置游戏版本、初期 Seed、Method 和帧范围，可按个体值、性格、性别等条件筛选目标。固定遭遇可以用实际捕获个体的能力值回查命中帧，再根据偏差修正下一次计时。工具入口指向服务器公开分发版，配套图文列出了固定、野生、孵化和 ID 等功能。",
+    "evidence": "社区公开工具分发",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "3genSearch",
+      "GBA",
+      "Method",
+      "目标帧"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "红宝石／蓝宝石",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "绿宝石",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "火红／叶绿",
+        "脚本与工具"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已核对社区分发目录、维护者说明和配套图文。适用场景按 GBA 版标注，软件未运行测试。",
+    "related_sources": [
+      "ja-taiyaki-3gensearch-guide",
+      "ja-yatsuna-tools",
+      "video-frlg-japanese-tool-wild",
+      "ja-discord-frlg-advances"
+    ],
+    "source_links": [
+      {
+        "label": "打开分发目录",
+        "url": "https://drive.google.com/drive/folders/1CcilyOuSmYwA7pC9EH4YQUnIjAe8PiZK"
+      },
+      {
+        "label": "维护者说明",
+        "url": "https://ameblo.jp/yatsuna/entry-12495644865.html"
+      }
+    ]
+  },
+  {
+    "id": "ja-taiyaki-3gensearch-guide",
+    "title": "3genSearch 操作图解与固定遭遇校准",
+    "original_title": "3genSearchの紹介",
+    "author": "たい焼き／ぽけどころ",
+    "date": "2020-05-30",
+    "url": "https://taiyaki3gen.hatenablog.com/entry/2020/05/30/162400",
+    "summary": "逐页讲解 3genSearch 的输入栏和查询结果。固定遭遇示范先按版本选初期 Seed 模式，再设置 Method、搜索帧和个体筛选。捕获后改用能力值查询，结果位于 2044F、偏差为 −5F 时，表示本次等待比目标短了 5F。文中还有野生遭遇、孵化和 ID 页的使用说明。",
+    "evidence": "工具操作图解",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "3genSearch",
+      "帧偏差",
+      "固定遭遇",
+      "初期Seed"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "红宝石／蓝宝石",
+        "定点乱数"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "绿宝石",
+        "定点乱数"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "火红／叶绿",
+        "定点乱数"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "article",
+    "review_notes": "页面说明和图例对应作者写作时的版本。绿宝石、干电池红宝石／蓝宝石与火红／叶绿使用的初期 Seed 条件分别说明。"
+  },
+  {
+    "id": "en-discord-emerald-pokenav-table",
+    "title": "绿宝石 PokéNav 来电训练家日英对照表",
+    "original_title": "PokeNav Trainers",
+    "author": "制表者未署名，めらるば分享",
+    "date": null,
+    "url": "https://docs.google.com/spreadsheets/d/13tRV_5TgQRyIvfbcZbhsv0eIfaiUMxVc0b58of8az7Q/edit",
+    "summary": "将《绿宝石》PokéNav 来电功能中的英文训练家名称与日文名称逐行对应。使用英文版存档对照日文孵化乱数教程时，可以先用表格确认要登记的联系人。例如 Aroma Lady Rose 对应 アロマなおねえさん ヤヨイ。登记组合、来电时机与孵化流程见配套教程。",
+    "evidence": "日英名称对照表",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "PokéNav",
+      "Entry Call",
+      "孵化乱数",
+      "日英名称"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "绿宝石",
+        "孵化乱数"
+      ]
+    ],
+    "language": "en",
+    "source_type": "article",
+    "review_notes": "已读取 Discord 分享消息和公开表格的 CSV 内容。表格未标注制表人和发布日期。 同帖中的后续四语表链接返回 410。",
+    "related_sources": [
+      "video-emerald-pokenav-eggs",
+      "devon-emerald-breeding"
+    ],
+    "source_links": [
+      {
+        "label": "下载日英对照 CSV",
+        "url": "https://docs.google.com/spreadsheets/d/13tRV_5TgQRyIvfbcZbhsv0eIfaiUMxVc0b58of8az7Q/export?format=csv"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-frlg-advances",
+    "title": "火红／叶绿初期 Seed、教学电视和 Switch 奇数偏差",
+    "original_title": "老人会のための現代FRLG乱数",
+    "author": "PokemonPRNGDiscord",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/%E8%80%81%E4%BA%BA%E4%BC%9A%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E7%8F%BE%E4%BB%A3FRLG%E4%B9%B1%E6%95%B0",
+    "summary": "说明如何用 3genSearch 搜初期 Seed、按个体反推 Seed 和回查实际偏差。社区记录 Switch 版通常为每帧 2 次推进、战斗为 3 次、教学电视菜单为 314 次。等待只能改变偶数差时，示例用图鉴开关调整奇偶性。有野生遭遇的地图还要计入退出菜单时的 1 次推进，示例改为开关图鉴两次。",
+    "evidence": "社区机制整理",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "FRLG",
+      "Switch",
+      "教学电视",
+      "奇数偏差"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "火红／叶绿",
+        "初期Seed与校准"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "火红／叶绿（Switch 版）",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "article",
+    "review_notes": "推进量和图鉴操作来自社区正文，取决于游戏版本与当前画面。Switch 版的可用初期 Seed 需要按该版本重新确认。",
+    "related_sources": [
+      "video-frlg-switch-japanese-starter-roamer"
+    ]
+  },
+  {
+    "id": "ja-discord-coreader",
+    "title": "CoReader（圆形竞技场初期 Seed 与眨眼定位）",
+    "original_title": "CoReader",
+    "author": "夜綱／PokemonPRNGDiscord（分发页）",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/CoReader",
+    "summary": "在《宝可梦圆形竞技场》中，可以通过即刻对战的队伍结果定位当前 Seed。工具还可利用画面中的连续眨眼记录进一步定位。做 ID 乱数时，将读到的 Seed 填入 CoSearch 的消耗调整页，根据目标范围计算要推进的次数。",
+    "evidence": "社区公开工具分发",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "CoReader",
+      "即刻对战",
+      "眨眼",
+      "GameCube"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "宝可梦圆形竞技场",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "宝可梦圆形竞技场",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已核对公开分发目录及维护者的 CoSearch ID 教程。实际画面识别和地区版兼容性未测试。",
+    "related_sources": [
+      "ja-discord-cosearch",
+      "ja-yatsuna-cosearch-id",
+      "en-kapitalroser-openblink"
+    ],
+    "source_links": [
+      {
+        "label": "打开分发目录",
+        "url": "https://drive.google.com/drive/folders/1FdlLNyDH5FdzBHoyTVBiRhnhhsmh7H7X"
+      },
+      {
+        "label": "维护者说明",
+        "url": "https://scrapbox.io/yatsuna827827-12010999/CoReader"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-cosearch",
+    "title": "CoSearch（圆形竞技场目标个体与 ID 搜索）",
+    "original_title": "CoSearch",
+    "author": "夜綱／PokemonPRNGDiscord（分发页）",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/CoSearch",
+    "summary": "搜索《宝可梦圆形竞技场》的乱数结果，并按当前 Seed 计算推进量。原作者的 ID 教程演示先筛选目标 TID／SID，再把 CoReader 找到的当前 Seed 与剩余推进次数填入消耗调整页。若实际得到的 TID 偏离目标，可用偏差修正功能回查位置。",
+    "evidence": "社区公开工具分发",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "CoSearch",
+      "TID",
+      "SID",
+      "GameCube"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "宝可梦圆形竞技场",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "宝可梦圆形竞技场",
+        "ID乱数"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "宝可梦圆形竞技场",
+        "暗黑宝可梦乱数"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已核对公开分发目录与作者教程。流程摘要沿用原文示例，软件未运行测试。",
+    "related_sources": [
+      "ja-yatsuna-cosearch-id",
+      "en-gc-rng-assistant"
+    ],
+    "source_links": [
+      {
+        "label": "打开分发目录",
+        "url": "https://drive.google.com/drive/folders/1jrv0ljsW4wuKcl35IauZ6O_ckn41uWHX"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-xdreader",
+    "title": "XDReader（即刻对战 Seed 搜索）",
+    "original_title": "XDReader",
+    "author": "PokemonPRNGDiscord（分发页）",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/XDReader",
+    "summary": "面向《宝可梦 XD 暗之旋风》，用游戏的即刻对战（とにかくバトル）结果搜索当前 Seed。定位后可把 Seed 用于 XDSearch 的个体和推进计算。原帖讨论的范围是 XD 的即刻对战。",
+    "evidence": "社区公开工具分发",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "XDReader",
+      "即刻对战",
+      "初期Seed",
+      "GameCube"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "XD 暗之旋风",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "XD 暗之旋风",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已核对 Discord 论坛摘要及同名公开分发目录。详情中的输入栏和地区版支持未运行测试。",
+    "related_sources": [
+      "ja-discord-xdsearch",
+      "en-kapitalroser-openblink"
+    ],
+    "source_links": [
+      {
+        "label": "打开分发目录",
+        "url": "https://drive.google.com/drive/folders/1aT-H7a9m0Dja60hjEeyyFfVJKk96q8xr"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-xdsearch",
+    "title": "XDSearch（暗之旋风个体搜索与推进计算）",
+    "original_title": "XDSearch",
+    "author": "PokemonPRNGDiscord（分发页）",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/XDSearch",
+    "summary": "《宝可梦 XD 暗之旋风》的通用乱数工具，原帖列出 Seed 定位、个体搜索和消耗数计算。实机流程可先用 XDReader 取得当前 Seed，再用 XDSearch 规划目标和需要推进的距离。特定赠送事件的额外消耗可对照具体案例。",
+    "evidence": "社区公开工具分发",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "XDSearch",
+      "个体搜索",
+      "RNG推进",
+      "GameCube"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "XD 暗之旋风",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "XD 暗之旋风",
+        "暗黑宝可梦乱数"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已核对 Discord 论坛摘要及同名公开分发目录。版本兼容和具体事件的补偿值未运行测试。",
+    "related_sources": [
+      "ja-yatsuna-xd-togepi"
+    ],
+    "source_links": [
+      {
+        "label": "打开分发目录",
+        "url": "https://drive.google.com/drive/folders/1zjkj2El2qKDV7iBgEXckZzqd-EpeQh0Z"
+      }
+    ]
+  },
+  {
+    "id": "en-kapitalroser-openblink",
+    "title": "OpenBlink（GameCube 眨眼定位 Seed）",
+    "original_title": "OpenBlink",
+    "author": "KapitalRoser",
+    "date": null,
+    "url": "https://github.com/KapitalRoser/OpenBlink",
+    "summary": "根据《宝可梦圆形竞技场》或《XD 暗之旋风》的宝可梦眨眼间隔定位 Seed，项目提供图形界面与命令行实现。维护者的模拟器演示先用即刻对战取得起始 Seed，再记录太阳伊布眨眼并按目标时机退出能力画面，借助内存观察核对推进位置。",
+    "evidence": "作者源码与演示",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "OpenBlink",
+      "眨眼",
+      "Dolphin",
+      "GameCube"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "宝可梦圆形竞技场",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "XD 暗之旋风",
+        "脚本与工具"
+      ],
+      [
+        "模拟器",
+        "第三世代",
+        "宝可梦圆形竞技场",
+        "脚本与工具"
+      ],
+      [
+        "模拟器",
+        "第三世代",
+        "XD 暗之旋风",
+        "脚本与工具"
+      ]
+    ],
+    "language": "en",
+    "source_type": "tool",
+    "review_notes": "已核对仓库适用范围和作者演示简介。演示中的 30fps 观察与退出窗口针对该案例。",
+    "source_links": [
+      {
+        "label": "作者的眨眼定位演示",
+        "url": "https://www.youtube.com/watch?v=ydmKsmqXr0U"
+      }
+    ]
+  },
+  {
+    "id": "ja-yatsuna-xd-togepi",
+    "title": "XD 波克比赠送乱数与烟雾造成的不定推进",
+    "original_title": "XDトゲピー乱数",
+    "author": "夜綱",
+    "date": null,
+    "url": "https://scrapbox.io/yatsuna827827-12010999/XD%E3%83%88%E3%82%B2%E3%83%94%E3%83%BC%E4%B9%B1%E6%95%B0",
+    "summary": "原作者分析了郊外站点烟雾和地图载入对 RNG 的影响。队伍画面关闭后开始不定推进，波克比在领取提示消失之后生成。使用 xdcheck 搜到的 Seed 时，文中要求向前回退两次 RNG 推进再填入计算器，例如把 19F0033A 换成 5E967EC0。文章给出画面对照与实现源码。",
+    "evidence": "模拟器验证与计算工具",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "XD",
+      "波克比",
+      "不定推进",
+      "xdcheck"
+    ],
+    "routes": [
+      [
+        "模拟器",
+        "第三世代",
+        "XD 暗之旋风",
+        "赠送乱数"
+      ],
+      [
+        "模拟器",
+        "第三世代",
+        "XD 暗之旋风",
+        "机制研究"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "article",
+    "review_notes": "原作者用模拟器校验计算结果，发文时仍在征集实机测试。 文章中的旧计算器地址返回 404。",
+    "related_sources": [
+      "en-kapitalroser-openblink"
+    ],
+    "source_links": [
+      {
+        "label": "作者的 MoonBit 计算实现",
+        "url": "https://github.com/yatsuna827/pkmoon-rng/blob/main/src/main/main.mbt"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-4gensearch",
+    "title": "4genSearch（第四世代乱数工具）",
+    "original_title": "4genSearch",
+    "author": "PokemonPRNGDiscord（分发页）",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/4genSearch",
+    "summary": "第四世代乱数计算工具。配套实战资料使用它搜索目标个体，HGSS 广播笔记还用它的推进位置对照广播计算结果。做宝可追踪或 DPt 自然遇敌时，社区另提供了专门输出野生候选列表的 DPtList。",
+    "evidence": "社区公开工具分发",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "4genSearch",
+      "DPt",
+      "HGSS",
+      "推进位置"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "钻石／珍珠／白金",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "脚本与工具"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已核对公开分发目录和配套资料中的具体用法。软件版本与场景兼容性以分发说明为准。",
+    "related_sources": [
+      "ja-discord-dptlist",
+      "ja-discord-hgss-radio",
+      "ja-miga-hgss-safari-metang-2023"
+    ],
+    "source_links": [
+      {
+        "label": "打开分发目录",
+        "url": "https://drive.google.com/drive/folders/13eZb6Cu9jvBa_y9cVS6q5rXd46liIjck"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-dptlist",
+    "title": "DPtList（宝可追踪与自然遭遇列表）",
+    "original_title": "DPtList",
+    "author": "PokemonPRNGDiscord（分发页）",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/DPtList",
+    "summary": "为《钻石／珍珠／白金》的野生乱数输出候选列表，社区明确列出宝可追踪与自然遭遇两种模式。选用对应的列表查看候选个体，草丛判定、闪光 PID 与对应的实机操作可查阅配套研究。",
+    "evidence": "社区公开工具分发",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "DPtList",
+      "宝可追踪",
+      "自然遭遇",
+      "野生列表"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "钻石／珍珠／白金",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "钻石／珍珠／白金",
+        "宝可追踪乱数"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "钻石／珍珠／白金",
+        "野生乱数"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已确认分发目录可在公开网络打开，功能依据社区说明，未逐一运行测试。",
+    "related_sources": [
+      "dpt-pokeradar-2026",
+      "ja-saki-dpt-pokeradar-mechanics-2011"
+    ],
+    "source_links": [
+      {
+        "label": "打开分发目录",
+        "url": "https://drive.google.com/drive/folders/1j3mEXya8dDPDsozNkd5GogP8ybJJgfOU"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-hgss-radio",
+    "title": "心金／魂银广播推进与聒噪鸟补差",
+    "original_title": "HGSSのラジオ乱数について知ってること",
+    "author": "PokemonPRNGDiscord",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/HGSS%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E4%B9%B1%E6%95%B0%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E7%9F%A5%E3%81%A3%E3%81%A6%E3%82%8B%E3%81%93%E3%81%A8",
+    "summary": "大木博士节目每次调入至少推进 13 次，左上宝可梦音乐频道在笔记中记为 0 次。把两频道交替切换用于大步推进，再用聒噪鸟叫声或电话逐次补足。原文示例用 4genSearch 目标位置 799 对照计算器的累计位置 794，余下 5 次由聒噪鸟补齐。",
+    "evidence": "实机技巧与待验证观察",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "HGSS",
+      "广播",
+      "聒噪鸟",
+      "快速推进"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "初期Seed与校准"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "机制研究"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "article",
+    "review_notes": "社区正文仍把其他电台的部分推进量和孵化 RNG 的关系列为待查。",
+    "related_sources": [
+      "ja-oupo-hgss-oak-radio-tool",
+      "ja-oupo-hgss-radio-seed-tool",
+      "ja-oupo-chatot-music-2017"
+    ]
+  },
+  {
+    "id": "ja-oupo-hgss-oak-radio-tool",
+    "title": "心金／魂银大木博士广播推进计算器",
+    "original_title": "オーキドはかせのポケモンこうざで乱数消費補助ツール",
+    "author": "oupo",
+    "date": null,
+    "url": "https://oupo.github.io/tools/oak-radio.html",
+    "summary": "根据当前 Seed 计算收听大木博士广播后的普通 RNG 推进。节目涉及地区、出现地点和目标物种，已登记的图鉴状态也会参与候选处理。通过广播做较大步进后，可以把累计推进量和 4genSearch 的目标位置比较。",
+    "evidence": "作者网页版工具",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "HGSS",
+      "广播",
+      "RNG推进",
+      "大木博士"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已确认工具页面与作者机制文章可以打开。",
+    "source_links": [
+      {
+        "label": "作者的生成规则与使用说明",
+        "url": "https://oupo.hatenadiary.com/entry/20100524/1274675837"
+      }
+    ]
+  },
+  {
+    "id": "ja-oupo-hgss-radio-seed-tool",
+    "title": "心金／魂银广播初期 Seed 核验工具",
+    "original_title": "ラジオを使った初期seed確認ツール",
+    "author": "oupo",
+    "date": null,
+    "url": "https://oupo.github.io/tools/radio-seed-verify.html",
+    "summary": "用于核对《心金／魂银》启动后的初期 Seed。作者的方法观察电台调到宝可梦音乐频道附近时显示的广播内容，用它区分目标 Seed 和附近候选。确认起点后再按当前推进量安排遭遇。",
+    "evidence": "作者网页版工具",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "HGSS",
+      "初期Seed",
+      "广播核验",
+      "宝可梦音乐"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已确认工具页面可以打开，用途见开发者在广播机制文章中的说明。",
+    "source_links": [
+      {
+        "label": "作者的核验方法说明",
+        "url": "https://oupo.hatenadiary.com/entry/20100524/1274675837"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-bw-timer0",
+    "title": "黑／白日版 Timer0 实测异常值",
+    "original_title": "このTimer0……なんか変！",
+    "author": "PokemonPRNGDiscord",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/%E3%81%93%E3%81%AETimer0%E2%80%A6%E2%80%A6%E3%81%AA%E3%82%93%E3%81%8B%E5%A4%89%EF%BC%81",
+    "summary": "记录日版《黑》的 C7B、C85–C89 和日版《白》的 C75–C79 等 Timer0 样本。另有同一台 DS 换另一张《白》卡带测得 C69 的报告。按自己的主机与卡带重复采样，遇到常用参数表范围之外的结果时，可扩大搜索区间核对。",
+    "evidence": "社区实机样本",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "BW",
+      "Timer0",
+      "日版",
+      "初期Seed"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第五世代",
+        "黑／白",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "article",
+    "review_notes": "数值以十六进制记录。卡带生产批次可能影响 Timer0 是社区对观察的解释，仍待验证。",
+    "related_sources": [
+      "bw2-timer0-2026",
+      "ja-niart-5gensearch-web"
+    ]
+  },
+  {
+    "id": "ja-niart-5gensearch-web",
+    "title": "5genSearch-web（黑白／黑白2 浏览器乱数工具）",
+    "original_title": "5genSearch-web",
+    "author": "ニアト（niart120）",
+    "date": null,
+    "url": "https://niart120.github.io/5genSearch-web/",
+    "summary": "用 MT Seed 找启动时刻，用 LCG Seed 或启动时刻生成固定与野生遭遇的候选列表。报告指针可用于确认当前推进位置，TID／SID 目标可反查对应启动游戏的时刻。作者标注孵化候选列表为《黑／白》专用，页面另有浏览器端的个体值与 MT Seed 查询。",
+    "evidence": "作者网页版工具与说明",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "5genSearch-web",
+      "MT",
+      "LCG",
+      "报告指针"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第五世代",
+        "黑／白",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第五世代",
+        "黑2／白2",
+        "脚本与工具"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "已核对工具页可访问、作者的功能说明和项目仓库。各步骤的游戏版本以作者文档和配套教程为准。",
+    "related_sources": [
+      "bw-id-2026",
+      "bw-stationary-2026",
+      "bw-dittos-2026",
+      "bw2-stationary-2026",
+      "bw-eggs-2026"
+    ],
+    "source_links": [
+      {
+        "label": "开发者的功能说明",
+        "url": "https://hackmd.io/@niart/rJ3NkfdObg"
+      },
+      {
+        "label": "项目源码",
+        "url": "https://github.com/niart120/5genSearch-web"
+      }
+    ]
+  },
+  {
+    "id": "ja-takedpok-needleread",
+    "title": "NeedleRead（太阳／月亮自动读取载入指针）",
+    "original_title": "７世代固定乱数針読みツール",
+    "author": "うつくしそうげん",
+    "date": "2017-08-10",
+    "url": "https://takedpok.hatenablog.com/entry/2017/08/10/201400",
+    "summary": "从 3DS 屏幕影像中识别游戏载入指针，输出可供 Seed 搜索使用的数字序列。作者发布页给出识别区域设置和帧率调节入口。没有专用采集设备时，可以按配套社区教程用手机拍摄并把画面传到电脑。",
+    "evidence": "作者发布与操作说明",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "NeedleRead",
+      "3DS",
+      "指针识别",
+      "初期Seed"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第七世代",
+        "太阳／月亮",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第七世代",
+        "太阳／月亮",
+        "初期Seed与校准"
+      ],
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "tool",
+    "review_notes": "原作者以《太阳／月亮》为例，配套实测也覆盖《究极之日／究极之月》。作者使用的 uploader.jp 已公告将于 2026 年 12 月 23 日停运。",
+    "related_sources": [
+      "ja-discord-needleread-phone"
+    ],
+    "source_links": [
+      {
+        "label": "NeedleRead v1.2 下载页",
+        "url": "https://uu.getuploader.com/tkdpoke11/download/1"
+      }
+    ]
+  },
+  {
+    "id": "ja-discord-needleread-phone",
+    "title": "用手机取景和 NeedleRead 校准第七世代初期 Seed",
+    "original_title": "偽トロ無しでNeedleReadを使う",
+    "author": "PokemonPRNGDiscord",
+    "date": null,
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/%E5%81%BD%E3%83%88%E3%83%AD%E7%84%A1%E3%81%97%E3%81%A7NeedleRead%E3%82%92%E4%BD%BF%E3%81%86",
+    "summary": "用手机或平板固定拍摄 3DS 上屏并镜像到电脑，在 NeedleRead 对准采集区域。教程示范记录 10 次载入指针，把输出复制到 3DS RNG Tool 的指针列表，并选择「开始时的位置」进行初期 Seed 查询。原文有设备摆位、截图与录制演示。",
+    "evidence": "实机图文流程",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "NeedleRead",
+      "3DS RNG Tool",
+      "手机取景",
+      "初期Seed"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第七世代",
+        "太阳／月亮",
+        "初期Seed与校准"
+      ],
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "初期Seed与校准"
+      ]
+    ],
+    "language": "ja",
+    "source_type": "article",
+    "review_notes": "公开教程示范 iOS 镜像；其他采集软件的输入质量和兼容性取决于设备。",
+    "source_links": [
+      {
+        "label": "社区指针读取技巧",
+        "url": "https://scrapbox.io/PokemonPRNGDiscord/Gen7%EF%BC%9A%E9%87%9D%E8%AA%AD%E3%81%BF%E3%81%AE%E3%82%B3%E3%83%84"
+      },
+      {
+        "label": "《太阳／月亮》与究极版配套实测",
+        "url": "https://korutaka-poke.hatenablog.com/entry/2017/12/28/200000"
+      }
+    ]
+  },
+  {
+    "id": "en-leanny-seed-searcher",
+    "title": "剑／盾 Seed Searcher（巢穴种子反推）",
+    "original_title": "Seed Searcher by Lean",
+    "author": "Lean（Leanny）",
+    "date": null,
+    "url": "https://github.com/Leanny/SeedSearcher",
+    "summary": "从《剑／盾》巢穴团体战的捕获样本反推 Seed。按巢穴星级选择采样流程，输入最多四只宝可梦的精确个体值、性格、特性和个性。找到 Seed 后，可查看未来推进位置的候选，并按闪光、个体值或性格筛选。",
+    "evidence": "作者发布与操作说明",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "Seed Searcher",
+      "巢穴",
+      "精确个体值",
+      "极巨团体战"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第八世代",
+        "剑／盾",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第八世代",
+        "剑／盾",
+        "团体战乱数"
+      ]
+    ],
+    "language": "en",
+    "source_type": "tool",
+    "review_notes": "已核对作者 README 的输入、桌面依赖和发布页。活动巢穴数据适用范围随工具版本而异。",
+    "related_sources": [
+      "en-leanny-seed-checker",
+      "en-smogon-swsh-raid"
+    ],
+    "source_links": [
+      {
+        "label": "下载 Seed Searcher",
+        "url": "https://github.com/Leanny/SeedSearcher/releases"
+      }
+    ]
+  },
+  {
+    "id": "en-leanny-seed-checker",
+    "title": "剑／盾 Seed Checker（已知巢穴 Seed 查表）",
+    "original_title": "Seed Checker",
+    "author": "Lean（Leanny）",
+    "date": null,
+    "url": "https://leanny.github.io/seedchecker/",
+    "summary": "在浏览器里查看《剑／盾》已知巢穴 Seed 的候选列表。先用反推工具取得 Seed，再按对应游戏和巢穴查询后续团体战。开发者另提供巢穴地图用于对照位置。",
+    "evidence": "作者网页版工具",
+    "status": "中文摘要",
+    "tags": [
+      "Discord资料",
+      "Seed Checker",
+      "巢穴地图",
+      "已知Seed",
+      "极巨团体战"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第八世代",
+        "剑／盾",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第八世代",
+        "剑／盾",
+        "团体战乱数"
+      ]
+    ],
+    "language": "en",
+    "source_type": "tool",
+    "review_notes": "已核对 Discord 转发的作者短链接确实跳往 Seed Checker。页面正常返回，浏览器中的计算功能未运行测试。",
+    "source_links": [
+      {
+        "label": "查看巢穴地图",
+        "url": "https://leanny.github.io/seedchecker/#/dens/"
+      }
+    ]
   }
 ]

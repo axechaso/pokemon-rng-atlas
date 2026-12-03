@@ -36,6 +36,7 @@ python -m http.server 8000
 - `tags`：关键词
 - `routes`：一个或多个 `[环境, 世代, 游戏, 乱数项目]` 四级目录
 - `related_sources`：可选的配套资料 ID；页面自动展示双向关联，不重复创建来源记录
+- `source_links`：可选的补充链接列表，每项包含 `label` 和 `url`，用于直达工具分发、网页版、作者说明或数据表下载
 - `review_notes`：可选的核对范围说明，如视频只核对公开元数据、帖子未核对完整讨论串、源码确认的兼容范围
 
 同一原文只能存在一条文章记录，但可被多个 `routes` 收录。例如同一篇 DPt 游戏厅文章同时包含实机调整与 DeSmuME Lua 实验，因而可以分别进入实机和模拟器栏目。
@@ -130,7 +131,9 @@ Devon Studios 的作者与发表日期按官网文章元数据核对；其部分
 
 ## 当前范围
 
-当前 **396 条来源资料：日文 112 条、英文 205 条、意大利语 79 条**，已包含第一至第九世代的代表性资料。覆盖红蓝黄、日版 N64 竞技场2、金银／水晶、红蓝宝石、绿宝石、GBA 与 Switch 版 FRLG、Pokémon BOX RS、Pokémon Channel、圆形竞技场及 Bonus Disc、XD、DPt、HGSS、BW／BW2、白森林、梦境雷达、XY／ORAS、SM／USUM、虚拟控制台传送、Let's Go、剑盾、BDSP、传说 阿尔宙斯及朱紫等游戏与场景。
+当前 **417 条来源资料（日文 129 条、英文 209 条、意大利语 79 条）**，已包含第一至第九世代的代表性资料。覆盖红蓝黄、日版 N64 竞技场2、金银／水晶、红蓝宝石、绿宝石、GBA 与 Switch 版 FRLG、Pokémon BOX RS、Pokémon Channel、圆形竞技场及 Bonus Disc、XD、DPt、HGSS、BW／BW2、白森林、梦境雷达、XY／ORAS、SM／USUM、虚拟控制台传送、Let's Go、剑盾、BDSP、传说 阿尔宙斯及朱紫等游戏与场景。
+
+2026-12-03 补录 Discord 社区公开资料与原发布页，共 21 条（日文 17 条、英文 4 条）。资料卡提供中文技术摘要、适用版本、已核对的下载或工具入口以及配套教程。来源包括 GBA 与 GameCube 工具、绿宝石日英对照表、HGSS 广播推进、BW Timer0、第七世代读针和剑盾巢穴 Seed。[浏览本批资料](https://axechaso.github.io/pokemon-rng-atlas/?q=Discord%E8%B5%84%E6%96%99#articles)。
 
 2026-10-27：按周计划完成一次带回溯巡检和人工审核，新增 **8 条日文资料**，全站共 **396 条**。处理 TinyMT 状态逆算、HGSS 两种硬件的 ID 教程、BW2 PWT、WISHMKR／CHANNEL 自动化、彩票 SID 本地搜索、蒼玉玛纳霏和 HGSS 狩猎地带等资料；审核 12 条候选（8 条收录、4 条排除），并完成朱紫道具打印机原文修订审核。确认原文发生变化但没有证据证明技术结论改变；旧 Hatena 地址迁移、404 和正文提取失败均保留记录。[周维护记录](reports/weekly-maintenance-2026-10-27.md)列出本轮来源、限制和处理结论。
 
