@@ -28,7 +28,7 @@ python -m http.server 8000
 - `title` 和 `original_title`：中文标题与原文标题
 - `url`、`author`：原始来源信息；个人作者未明确时注明来源社区，方法或工具贡献不等同于文章作者
 - `language`：原文语言，`ja` 为日文，`en` 为英文，`it` 为意大利语；按正文判断，不以英文标题或网站标签判断。不收录中文来源或中文翻译页
-- `source_type`：资料形式，可选 `article`（图文）、`wiki`、`tool`（工具／插件）、`video`（YouTube）或 `post`（X）；旧记录未填写时按 GitHub URL 推断 Wiki／工具，其余归为图文
+- `source_type`：资料形式，可选 `article`（图文）、`wiki`、`tool`（工具／插件）、`video`（YouTube）、`post`（X）或 `discord`（Discord 原始讨论）；旧记录未填写时按 GitHub URL 推断 Wiki／工具，其余归为图文
 - `date`：原文发表日期（`YYYY-MM-DD`）；来源未注明时填 `null`，页面显示“发布日期未注明”，日期排序始终将其放在末尾。不要用收录时间、提交时间或更新时间代替发表日期
 - `summary`：本站自行编写的中文技术摘要
 - `evidence`：证据类别，如“实机实践”或“机制实验”；这不是准确性担保
@@ -43,7 +43,7 @@ python -m http.server 8000
 
 资料卡和列表均标记原文语言。首页搜索“英文”或“English”可筛选英文来源，搜索“意大利语”“Italian”或“Italiano”可筛选意大利语来源，也可直接搜索原标题。搜索“DevonStudios”或“DevonStudio”可查看已收录的 Devon Studios 资料，搜索“Smogon”可查看第七世代孵化指南。实机栏目包含普通硬件、破解读取和硬件自动化方法，各篇摘要会注明相应条件；离线计算参考与种子编辑文档也会单独标明用途。
 
-各级列表可按图文、GitHub Wiki、工具／插件、YouTube 视频、X 帖文筛选，并与关键词搜索组合。查询参数 `?type=video`、`?type=wiki`、`?type=tool`、`?type=post` 可直接打开对应形式，`q` 可指定搜索词。详情页展示配套教程、工具和演示的关联入口，视频和帖子分别提供原始观看／阅读链接。
+各级列表可按图文、GitHub Wiki、工具／插件、YouTube 视频、X 帖文和 Discord 讨论筛选，并与关键词搜索组合。查询参数 `?type=video`、`?type=wiki`、`?type=tool`、`?type=post`、`?type=discord` 可直接打开对应形式，`q` 可指定搜索词。详情页展示配套教程、工具和演示的关联入口，视频和帖子分别提供原始观看／阅读链接。
 
 录入后执行：
 

@@ -657,6 +657,7 @@
     "evidence": "实机工具教程",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "捕获",
       "心情不定",
       "战斗Seed",
@@ -669,6 +670,24 @@
         "晶灿钻石／明亮珍珠",
         "捕获乱数"
       ]
+    ],
+    "review_notes": "原文和分代问答确认了两种输入顺序。找战斗 Seed 时，先输入第一次心情不定触发前的招式消费合计，再写心情不定编号，后续逐段交替。招式合计无需计入心情不定本次推进。找当前消耗时，从一次已记录的心情不定编号开始，再填后续消费。2024 年问帖的搜索报错最后定位为漏填战斗 Seed。",
+    "source_links": [
+      {
+        "label": "Discord 当前消耗搜索的报错问题（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/907593786404782120/1215116631559372911"
+      },
+      {
+        "label": "Discord 漏填战斗 Seed 的自查结果（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/907593786404782120/1215118113444593677"
+      },
+      {
+        "label": "Discord 招式消费与心情不定分开输入（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/907593786404782120/1507962441856847923"
+      }
+    ],
+    "related_sources": [
+      "ja-discord-bdsp-battle-seed-extension"
     ]
   },
   {
@@ -709,6 +728,7 @@
     "evidence": "实机网页工具教程",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "道具打印机",
       "DLC",
       "Switch 2",
@@ -722,7 +742,17 @@
         "道具打印机乱数"
       ]
     ],
-    "review_notes": "2026-10-27 人工核对当前原文。页面仍介绍系统时间、等待时长、Seed／道具表和周边搜索工具，并分别说明 Switch 与 Switch 2 的时间补正；监测状态显示正文和更新时间变化，但仓库未保存旧正文，无法定位 4 个段落的具体改动，也没有证据证明 RNG 算法、Seed 表或前置条件发生变化。保留现有中文摘要；未独立实机运行。"
+    "review_notes": "2026-10-27 人工核对当前原文。页面仍介绍系统时间、等待时长、Seed／道具表和周边搜索工具，并分别说明 Switch 与 Switch 2 的时间补正；监测状态显示正文和更新时间变化，但仓库未保存旧正文，无法定位 4 个段落的具体改动，也没有证据证明 RNG 算法、Seed 表或前置条件发生变化。保留现有中文摘要；未独立实机运行。 Discord 的作者发布消息明确针对手机和 Switch 2，并提示能查两秒以上的偏差。2025 年的机型对照是试跑起点，实际按本机抽出的物品在周边结果中反查早晚秒数，再校准等待。",
+    "source_links": [
+      {
+        "label": "Discord 作者发布网页校准工具（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/1039538137396936777/1517329737452621945"
+      },
+      {
+        "label": "Discord 不同主机起步秒数的讨论（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/1039538137396936777/1381135110480597064"
+      }
+    ]
   },
   {
     "id": "lgpe-master-ball-2026",
@@ -2119,6 +2149,7 @@
     "evidence": "模拟器教程",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "DevonStudios",
       "头锤树",
       "Headbutt",
@@ -2132,6 +2163,17 @@
         "心金／魂银",
         "头锤树乱数"
       ]
+    ],
+    "review_notes": "分代问答指向 oupo 的原始头锤调查，其中列出树坐标、遭遇表和等级判定。首发活力、干劲或压迫感的附加判定通过时，等级取所选头锤遭遇槽的上限。",
+    "source_links": [
+      {
+        "label": "oupo 的头锤遭遇表与树坐标",
+        "url": "https://oupo.hatenadiary.com/entry/20100618/1276872101"
+      },
+      {
+        "label": "Discord 引用原始头锤调查的答复（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666742059892747/1338063891749539922"
+      }
     ]
   },
   {
@@ -5310,6 +5352,7 @@
     "evidence": "作者教程",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "群战",
       "Honey",
       "隐藏特性",
@@ -5346,6 +5389,13 @@
       "en-bambo-gen6-wild",
       "en-tinyfinder",
       "en-3ds-ntr-helper"
+    ],
+    "review_notes": "2021 年的第六世代讨论有早期实机记录。im a blisy 在《Y》分享闪光饭匙蛇群战实例，帖内嵌文记录初期 Seed 68678C98、目标帧 19849。已核对 Discord 内保留的作者分享，配套操作流程以 Bambo-Rambo 的公开指南为准。",
+    "source_links": [
+      {
+        "label": "Discord 《Y》饭匙蛇群战实机分享（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666795801640962/834938813137551370"
+      }
     ]
   },
   {
@@ -8104,6 +8154,7 @@
     "evidence": "作者教程",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "PIDRNG",
       "Chatot",
       "聒噪鸟",
@@ -8127,6 +8178,17 @@
     "related_sources": [
       "en-smogon-bw-basics",
       "en-gen5-initial-frame"
+    ],
+    "review_notes": "日文分代问答举了出小屋出现季节切换提示的情况。提示期间可能给 NPC 留出额外行动时间，导致 PIDRNG 当前帧比预期靠后。诊断时先用同季节、同出屋流程测试，再对比聒噪鸟音高或实际个体。季节影响与命中哪个 Timer0 属于两步检查。",
+    "source_links": [
+      {
+        "label": "Discord 出屋季节提示与 NPC 推进（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666775849205790/1165057008676900926"
+      },
+      {
+        "label": "Discord 改用同季节其他时间的答复（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666775849205790/1102212420992258178"
+      }
     ]
   },
   {
@@ -14781,6 +14843,7 @@
     "evidence": "社区公开工具分发",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "Discord资料",
       "3genSearch",
       "GBA",
@@ -14809,7 +14872,7 @@
     ],
     "language": "ja",
     "source_type": "tool",
-    "review_notes": "已核对社区分发目录、维护者说明和配套图文。适用场景按 GBA 版标注，软件未运行测试。",
+    "review_notes": "已核对社区分发目录、维护者说明和配套图文。适用场景按 GBA 版标注，软件未运行测试。 2019 年作者发布记录记载加入宝可方块配合野生遭遇的处理，v2.4.1 随后修正相关问题。2021 年还报告过 RS 野生列表误显示城都狩猎区项目，校准旧表时可用下方原帖对照。",
     "related_sources": [
       "ja-taiyaki-3gensearch-guide",
       "ja-yatsuna-tools",
@@ -14824,6 +14887,18 @@
       {
         "label": "维护者说明",
         "url": "https://ameblo.jp/yatsuna/entry-12495644865.html"
+      },
+      {
+        "label": "Discord 狩猎地带宝可方块支持（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/598592845099565195/606538344494792717"
+      },
+      {
+        "label": "Discord 宝可方块修正版（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/598592845099565195/607266085351456769"
+      },
+      {
+        "label": "Discord 旧野生列表报告（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/598592845099565195/807794169614434306"
       }
     ]
   },
@@ -14879,6 +14954,7 @@
     "evidence": "日英名称对照表",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "Discord资料",
       "PokéNav",
       "Entry Call",
@@ -14895,7 +14971,7 @@
     ],
     "language": "en",
     "source_type": "article",
-    "review_notes": "已读取 Discord 分享消息和公开表格的 CSV 内容。表格未标注制表人和发布日期。 同帖中的后续四语表链接返回 410。",
+    "review_notes": "已读取 Discord 分享消息和公开表格的 CSV 内容。表格未标注制表人和发布日期。 同帖中的后续四语表链接返回 410。 本轮补核了 2019 年带日英表的发布消息和 2021 年四语扩展通知，可从资料卡回溯两次发布。",
     "related_sources": [
       "video-emerald-pokenav-eggs",
       "devon-emerald-breeding"
@@ -14904,6 +14980,14 @@
       {
         "label": "下载日英对照 CSV",
         "url": "https://docs.google.com/spreadsheets/d/13tRV_5TgQRyIvfbcZbhsv0eIfaiUMxVc0b58of8az7Q/export?format=csv"
+      },
+      {
+        "label": "Discord 日英对照表发布（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/598592845099565195/625657360723214336"
+      },
+      {
+        "label": "Discord 四语扩展通知（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/598592845099565195/797675104993673226"
       }
     ]
   },
@@ -14918,6 +15002,7 @@
     "evidence": "社区机制整理",
     "status": "中文摘要",
     "tags": [
+      "Discord历史帖",
       "Discord资料",
       "FRLG",
       "Switch",
@@ -14943,7 +15028,7 @@
     ],
     "language": "ja",
     "source_type": "article",
-    "review_notes": "推进量和图鉴操作来自社区正文，取决于游戏版本与当前画面。Switch 版的可用初期 Seed 需要按该版本重新确认。 Switch 版频道有人捕获目标迷你龙，回报中记下只打开过一次图鉴。同串提醒，有野生遭遇的地图要核对两次开关及退菜单的推进，实测仍可能遇到未消除的偏差。调查频道另分享了日版火红与叶绿的初期 Seed 表，CSV 有 3,579 行记录。样本按帧、声音模式、按键和帧率记录，同一帧可出现多个 Seed。",
+    "review_notes": "推进量和图鉴操作来自社区正文，取决于游戏版本与当前画面。Switch 版的可用初期 Seed 需要按该版本重新确认。 Switch 版频道有人捕获目标迷你龙，回报中记下只打开过一次图鉴。同串提醒，有野生遭遇的地图要核对两次开关及退菜单的推进，实测仍可能遇到未消除的偏差。调查频道另分享了日版火红与叶绿的初期 Seed 表，CSV 有 3,579 行记录。样本按帧、声音模式、按键和帧率记录，同一帧可出现多个 Seed。 つっかかり另发布日版 Switch《火红》的单声道 LR 六次实测对照，提供 3genSearch 可输入的竖排表。作者提醒更新后 2468F 起或更准确。这个对照来自另一位作者的表，与上面ニアト的 CSV 分开使用。",
     "related_sources": [
       "video-frlg-switch-japanese-starter-roamer"
     ],
@@ -14967,6 +15052,14 @@
       {
         "label": "Discord 初期 Seed 表发布帖（需成员权限）",
         "url": "https://discord.com/channels/566654523641430048/568051132694265867/1479705543730925638"
+      },
+      {
+        "label": "つっかかり单声道 LR 六次实测说明",
+        "url": "https://x.com/tsukkakari_2/status/2034923675179524215"
+      },
+      {
+        "label": "Discord 另一份初期 Seed 对照的分享（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1484546689359679611"
       }
     ]
   },
@@ -15747,5 +15840,678 @@
         "url": "https://leanny.github.io/seedchecker/#/dens/"
       }
     ]
+  },
+  {
+    "id": "ja-discord-crystal-vc-reset",
+    "title": "二世代 VC 硬重置会重复抽到同一个体吗",
+    "original_title": "Discord 雑談・質問（gen1-2）／リセットの方法",
+    "author": "サイファー",
+    "language": "ja",
+    "source_type": "discord",
+    "url": "https://discord.com/channels/566654523641430048/566666404921737217/941541287931293737",
+    "date": "2022-02-11",
+    "summary": "作者在 3DS VC 上用拉普拉斯和水君比较重置方式。触屏硬重置并尽快跳过开场、触发遭遇时，26 次中有 14 只落在五组重复能力值中。改用游戏内软重置 A+B+Start+Select，尽量沿用同样的操作，40 次未观察到重复。如果反复刷到相同能力值，可先检查重置方式。",
+    "review_notes": "样本来自拉普拉斯和水君，记录的是能力值重复，样本量与按键节奏均以原帖为准。",
+    "evidence": "实机对照",
+    "tags": [
+      "Discord历史帖",
+      "VC",
+      "软重置",
+      "水君",
+      "拉普拉斯",
+      "定点筛选"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第二世代",
+        "水晶",
+        "定点乱数"
+      ]
+    ],
+    "related_sources": [
+      "en-crystal-celebi",
+      "post-gelato-crystal-celebi"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "post-gelato-crystal-celebi",
+    "title": "日版 VC《水晶》闪光时拉比乱数成功实录",
+    "original_title": "日本語版VCクリスタルで色違いセレビィの乱数調整に成功しました",
+    "author": "ジェラート",
+    "language": "ja",
+    "source_type": "post",
+    "url": "https://x.com/gelato_pokemon/status/2092762618402623693",
+    "date": "2026-08-27",
+    "summary": "作者发布日文 VC《水晶》实机成功取得闪光时拉比的截图，提到自制工具、实机测试以及和海外版的差别。可用来确认日版已经有人实机达成，旧版英文流程应按自己的版本重新核对。",
+    "review_notes": "通过公开帖嵌入核对结果，日期采用原帖的日本当地日期。帖子公开内容为成功截图与过程概述。",
+    "evidence": "实机复现",
+    "tags": [
+      "Discord历史帖",
+      "VC",
+      "时拉比",
+      "セレビィ",
+      "日版",
+      "定点乱数"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第二世代",
+        "水晶",
+        "定点乱数"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 成功回报讨论（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666404921737217/1542763501238485022"
+      }
+    ],
+    "related_sources": [
+      "en-crystal-celebi"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-discord-rse-feebas",
+    "title": "红蓝绿宝石丑丑鱼钓点判定与 Method 偏差排错",
+    "original_title": "3世代のヒンバスについて",
+    "author": "夜綱／ポケモン乱数調整社区",
+    "language": "ja",
+    "source_type": "discord",
+    "url": "https://discord.com/channels/566654523641430048/568051132694265867/571364344772821003",
+    "date": "2019-04-26",
+    "summary": "119 号道路钓鱼时先掷丑丑鱼的出现判定，再用专用 Seed 检查当前格。未进入丑丑鱼分支时才走普通钓鱼表。额外判定会让实际钓到的个体出现 Method 偏差。社区排错以实测个体为准，先核对钓点，再用实际 IV 查丑丑鱼表和普通 119 号道路表，后者有时能用玛瑙水母或鲤鱼王一栏定位对应生成。",
+    "review_notes": "用《绿宝石》反编译核对先做 50% 判定、再核对格子的顺序。2022 年有人通过 Method 2 取得目标闪光个体，2024 年法语《绿宝石》仍有查不到的个体。不同版本、帧和旧工具版本的实测出法会有差异。",
+    "evidence": "机制研究与实机问答",
+    "tags": [
+      "Discord历史帖",
+      "丑丑鱼",
+      "ヒンバス",
+      "119号道路",
+      "Method 2",
+      "3genSearch"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "红宝石／蓝宝石",
+        "钓鱼乱数"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "绿宝石",
+        "钓鱼乱数"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 钓点编号和 Seed 补充（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/571365999127822337"
+      },
+      {
+        "label": "Discord 普通 119 号道路表反查（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666444553846811/960951616285061150"
+      },
+      {
+        "label": "Discord Method 2 闪光实测回帖（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666444553846811/961134975858659349"
+      },
+      {
+        "label": "Discord 2024 年工具偏差答复（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666444553846811/1302620183436853369"
+      },
+      {
+        "label": "pret《绿宝石》野生遭遇实现",
+        "url": "https://github.com/pret/pokeemerald/blob/master/src/wild_encounter.c"
+      }
+    ],
+    "related_sources": [
+      "ja-taba-rse-feebas-tool",
+      "ja-discord-3gensearch"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-taba-rse-feebas-tool",
+    "title": "用表 ID 和流行语推算丑丑鱼钓点",
+    "original_title": "ヒンバスの出現位置を推測できるかもしれないツール",
+    "author": "taba",
+    "language": "ja",
+    "source_type": "tool",
+    "url": "https://taba256.github.io/RSEFish/",
+    "date": "2021-02-13",
+    "summary": "浏览器工具面向从头开始且武斗镇流行语未变的存档，填表 ID、版本和流行语后输出 119 号道路的候选格。候选并列时可到水静市百货大楼看 ID 抽奖号码再缩小范围。《红宝石／蓝宝石》需电池耗尽或已知 RTC 状态。确认候选格时要多钓几次。",
+    "review_notes": "已核对作者发布帖和公开计算页面。日期按作者发布帖的日本当地时间记录。网页定位的是可能钓出丑丑鱼的格子，给定帧的个体由配套的钓鱼乱数资料说明。",
+    "evidence": "在线工具",
+    "tags": [
+      "Discord历史帖",
+      "丑丑鱼",
+      "ヒンバス",
+      "119号道路",
+      "武斗镇",
+      "表ID"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "红宝石／蓝宝石",
+        "钓鱼乱数"
+      ],
+      [
+        "实机",
+        "第三世代",
+        "绿宝石",
+        "钓鱼乱数"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "作者发布帖",
+        "url": "https://x.com/__taba__/status/1360274641697136640"
+      },
+      {
+        "label": "Discord 工具分享（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666444553846811/810087949973848075"
+      }
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-discord-gen4-pressure",
+    "title": "第四世代首发压迫感、活力和干劲怎样提高野生等级",
+    "original_title": "4世代のプレッシャー、はりきり、やるきの処理について",
+    "author": "夜綱",
+    "language": "ja",
+    "source_type": "discord",
+    "url": "https://discord.com/channels/566654523641430048/568051132694265867/611631094324002817",
+    "date": "2019-08-16",
+    "summary": "首发特性通过 50% 判定后，草丛从同物种的出现槽里选等级最高者，冲浪和钓鱼取当前槽位的等级上限。首发特性持有者自身的等级不参与判定。心金／魂银的 100 级鲤鱼王问答用的就是这条规则，先选对支持该等级的钓鱼槽位，再让特性判定命中。",
+    "review_notes": "对照 pret 的 HGSS 和《白金》实现核对等级分支。头锤树走自己的遭遇表，可继续查看配套资料。",
+    "evidence": "机制研究与实机问答",
+    "tags": [
+      "Discord历史帖",
+      "压迫感",
+      "活力",
+      "干劲",
+      "鲤鱼王",
+      "遭遇槽"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "钻石／珍珠／白金",
+        "野生乱数"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "野生乱数"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "心金／魂银",
+        "钓鱼乱数"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 草丛与钓鱼等级补充（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/611631600731553803"
+      },
+      {
+        "label": "Discord 100 级鲤鱼王问答（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666742059892747/620599836781051904"
+      },
+      {
+        "label": "Discord 100 级鲤鱼王答复（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666742059892747/620633929237659696"
+      },
+      {
+        "label": "pret 心金／魂银的遭遇实现",
+        "url": "https://github.com/pret/pokeheartgold/blob/master/src/field/encounter_check.c#L1359"
+      },
+      {
+        "label": "pret《白金》的遭遇实现",
+        "url": "https://github.com/pret/pokeplatinum/blob/main/src/overlay006/wild_encounters.c#L1500"
+      }
+    ],
+    "related_sources": [
+      "devon-hgss-headbutt-trees",
+      "devon-4th-gen-captures"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-saifa-ranch-mew",
+    "title": "《宝可梦牧场》日版梦幻个体值乱数流程",
+    "original_title": "みんなのポケモン牧場の乱数",
+    "author": "サイファー",
+    "language": "ja",
+    "source_type": "article",
+    "url": "https://e52301147.hatenablog.com/entry/2024/05/19/120843",
+    "date": "2024-05-19",
+    "summary": "面向支持《白金》的日版 Wii 牧场。先用镜头移动序列反查 Seed，进其他牧场大量推进后再用镜头确认位置。准备好叶伊布和蛋，利用霏欧纳交换画面的叶伊布图鉴说明逐次校准与推进，然后取消霏欧纳交换，再用蛋换梦幻。作者给出按牧场主人持有数量计算的领取消费，目标是梦幻的个体值。",
+    "review_notes": "2024 年作者教程演示了通过霏欧纳交换界面间接调整梦幻；2019 年帖的直接通信实测仍有较大的通信偏差。原教程所用的早期工具发布页现已失效，可从本站关联卡找到 Real96 的后续独立实现。",
+    "evidence": "实机操作指南",
+    "tags": [
+      "Discord历史帖",
+      "宝可梦牧场",
+      "梦幻",
+      "霏欧纳",
+      "镜头反查",
+      "个体值"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "宝可梦牧场",
+        "交换乱数"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 2019 年镜头反查报告（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/630292594706087946"
+      },
+      {
+        "label": "Discord 2024 年图鉴文本与交换讨论（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1235261746286035045"
+      },
+      {
+        "label": "原始镜头反查脚本片段",
+        "url": "https://pastebin.com/raw/iGA95HPd"
+      }
+    ],
+    "related_sources": [
+      "en-real96-ranch-rng-tool",
+      "ja-discord-ranch-seed-before-trade"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "en-real96-ranch-rng-tool",
+    "title": "Ranch RNG Tool 牧场镜头、图鉴和个体值反查",
+    "original_title": "Ranch RNG Tool",
+    "author": "Real96",
+    "language": "en",
+    "source_type": "tool",
+    "url": "https://github.com/Real96/RanchRNGTool",
+    "date": null,
+    "summary": "可搜索梦幻与霏欧纳的个体值序列，从镜头动作或图鉴描述反查当前 Seed。图鉴反查和交换偏差按日版支持《白金》的版本、德版分别设置。Seed to RTC 用于 Dolphin 环境，实机可沿用镜头和图鉴反查路径。",
+    "review_notes": "已核对 Real96 的公开 Python 源文件和版本分支说明。这是现有独立实现，旧教程的界面名称按原作者版本写成。",
+    "evidence": "工具源码",
+    "tags": [
+      "Discord历史帖",
+      "宝可梦牧场",
+      "Ranch RNG Tool",
+      "Dolphin",
+      "镜头反查",
+      "交换偏差"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "宝可梦牧场",
+        "脚本与工具"
+      ],
+      [
+        "模拟器",
+        "第四世代",
+        "宝可梦牧场",
+        "脚本与工具"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Real96 程序与版本条件",
+        "url": "https://github.com/Real96/RanchRNGTool/blob/main/RanchRngTool.py"
+      }
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-discord-ranch-seed-before-trade",
+    "title": "《宝可梦牧场》用收回模式判定交换前的 Seed",
+    "original_title": "Discord 調査結果報告／ポケモン牧場の乱数",
+    "author": "サイファー",
+    "language": "ja",
+    "source_type": "discord",
+    "url": "https://discord.com/channels/566654523641430048/568051132694265867/1385533523024154716",
+    "date": "2025-06-20",
+    "summary": "与 DS 通信时进入收回模式，在小屋里放出并收回宝可梦，根据是否跌倒观测乱数。作者用一只宝可梦在牧场等级 1 或 26 做测试，用这一信号可以把 Seed 确认推迟到更靠近交换的时点。每次取出以及发生跌倒后还观察到额外推进。",
+    "review_notes": "原帖将适用目标描述为以梦幻以外的交换为主。跌倒阈值是作者依据游行集合时的观测估算，离开与过场还有不定推进。",
+    "evidence": "实机机制实验",
+    "tags": [
+      "Discord历史帖",
+      "宝可梦牧场",
+      "霏欧纳",
+      "交换前定位",
+      "跌倒判定",
+      "Wii"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第四世代",
+        "宝可梦牧场",
+        "交换乱数"
+      ],
+      [
+        "实机",
+        "第四世代",
+        "宝可梦牧场",
+        "机制研究"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 适用目标和通信偏差（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1385538029015535628"
+      },
+      {
+        "label": "Discord 补充推进记录（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1385553756921401416"
+      }
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-discord-channel-jirachi-refusal",
+    "title": "Pokémon Channel 拒收基拉祈后的 Seed 会怎样推进",
+    "original_title": "ポケモンチャンネルのジラーチ拒否時の消費数について",
+    "author": "ポケモン乱数調整社区",
+    "language": "ja",
+    "source_type": "discord",
+    "url": "https://discord.com/channels/566654523641430048/568051132694265867/618362286511357962",
+    "date": "2019-09-03",
+    "summary": "随帖脚本演示拒收后的推进。固定推进之后，依次用 0.25 和 0.33 两个阈值检查随机数，满足时提前结束判定，再计算后续推进和标题画面的变化。脚本给出两组进入与离开时的 Seed，可用作计算结果的对照。",
+    "review_notes": "报告账号在 Discord 已显示为删除。附件可读，标题画面的实现由脚本中的另一函数提供，卡片引用的是拒收部分。",
+    "evidence": "脚本与机制记录",
+    "tags": [
+      "Discord历史帖",
+      "Pokémon Channel",
+      "基拉祈",
+      "拒收",
+      "GameCube",
+      "Seed推进"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第三世代",
+        "Pokémon Channel",
+        "配信乱数"
+      ],
+      [
+        "模拟器",
+        "第三世代",
+        "Pokémon Channel",
+        "配信乱数"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "原帖附件与两组样本",
+        "url": "https://pastebin.com/raw/1xczKiiw"
+      }
+    ],
+    "related_sources": [
+      "devon-channel-jirachi",
+      "ja-dokudenpa-wishmkr-automation-2025"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-discord-gen7-party-blink",
+    "title": "第七世代查看队伍模型时，眨眼怎样推进乱数",
+    "original_title": "Discord 調査結果報告／手持ちにいるポケモンの瞬き決定処理",
+    "author": "サイファー",
+    "language": "ja",
+    "source_type": "discord",
+    "url": "https://discord.com/channels/566654523641430048/568051132694265867/1112624337179127818",
+    "date": "2023-05-29",
+    "summary": "只带一只小笃儿的观测给出队伍模型的眨眼间隔为 130 加随机值除以 120 的余数，按每秒 30 帧计。每次眨眼观察到消耗一个 SFMT 输出，作者按 64 位序列计数。把光标移到基格尔德停留再返回，仍观察到推进，肉眼看不出眨眼的模型也需要留意。",
+    "review_notes": "公式和对照来自作者报告，适用对象是当时队伍模型画面。可同时阅读独立的进化画面眨眼定位教程。",
+    "evidence": "实机观测",
+    "tags": [
+      "Discord历史帖",
+      "眨眼",
+      "小笃儿",
+      "基格尔德",
+      "SFMT",
+      "队伍模型"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "机制研究"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 基格尔德切换对照（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1112636436013924362"
+      },
+      {
+        "label": "Discord 延长观察时间的补测（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1112638394296700958"
+      }
+    ],
+    "related_sources": [
+      "gen7-evolution-blink-2024"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-milk-usum-poipole-guide",
+    "title": "USUM 毒贝比领取地点、NPC 数和定点乱数教程",
+    "original_title": "〖ポケモン USUM〗ウルトラサンムーン ベベノムの乱数調整の手引書",
+    "author": "ミルク",
+    "language": "ja",
+    "source_type": "article",
+    "url": "https://milk4724.hatenablog.com/entry/20220422/00000000",
+    "date": "2022-04-22",
+    "summary": "攻略按究极大都会与塔顶两种领取场景给出站位、个体决定时点和成功例。大都会场景在 3DSRNGTool 用 NPC 5，塔顶受站位影响，示例为 8 或更高。先按地点确认计数，再决定用常规定点步骤还是结合眨眼定位。",
+    "review_notes": "已核对领取地点及站位对应的原文与 Discord 问答。大都会同一场景在 7genBlinkSearch 填 6，原因是该工具的计数口径包括玩家。",
+    "evidence": "实机操作指南",
+    "tags": [
+      "Discord历史帖",
+      "毒贝比",
+      "ベベノム",
+      "NPC",
+      "定点校准",
+      "3DSRNGTool"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "赠送乱数"
+      ],
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "时间线与校准"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord NPC 数和观察时点答复（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666819671293983/1556822897031647312"
+      }
+    ],
+    "related_sources": [
+      "ja-discord-usum-poipole-blink-guide",
+      "video-usum-poipole"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-discord-usum-poipole-blink-guide",
+    "title": "毒贝比眨眼乱数如何在两款工具间换算 NPC 数",
+    "original_title": "7gen:瞬きを利用したベベノム乱数",
+    "author": "PokemonPRNGDiscord 社区",
+    "language": "ja",
+    "source_type": "article",
+    "url": "https://scrapbox.io/PokemonPRNGDiscord/7gen%3A%E7%9E%AC%E3%81%8D%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%83%99%E3%83%99%E3%83%8E%E3%83%A0%E4%B9%B1%E6%95%B0",
+    "date": null,
+    "summary": "公开指南用 3DSRNGTool 找目标，并在 7genBlinkSearch 输入同一初始 Seed 与 NPC 数加一后的值。究极大都会的例子是 5 对 6。对话推进到获得提示后记录主角多次眨眼，搜索当前推进量，再进行目标帧校准。",
+    "review_notes": "已对照 2026 年原始问答和公开图文。该例的两个数值对应不同工具，塔顶或其他赠礼的 NPC 条件需按各自场景确认。",
+    "evidence": "社区实机教程与问答",
+    "tags": [
+      "Discord历史帖",
+      "毒贝比",
+      "ベベノム",
+      "7genBlinkSearch",
+      "3DSRNGTool",
+      "眨眼"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "赠送乱数"
+      ],
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "时间线与校准"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 原始问题（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666819671293983/1556786494947983430"
+      },
+      {
+        "label": "Discord 两款工具的输入差异（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666819671293983/1556822897031647312"
+      }
+    ],
+    "related_sources": [
+      "ja-rarutan-earphone-lost-search"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-rarutan-earphone-lost-search",
+    "title": "EarphoneLostSearch 用眨眼辅助 USUM 帧数定位",
+    "original_title": "EarphoneLostSearch",
+    "author": "らるたん／rarutan",
+    "language": "ja",
+    "source_type": "tool",
+    "url": "https://github.com/rarutan/EarphoneLostSearch",
+    "date": "2026-09-12",
+    "summary": "配合 3DSRNGTool 使用。支持记录孵化后的眨眼，也能从场地上主角或指定 NPC 的眨眼查找当前帧，再按声音反馈校准。v0.3.0 加入 Timeleap，发布提供 Windows、Linux 和 macOS x64 构建，作者明确验证了 Windows。",
+    "review_notes": "已核对发布说明和原帖。纸御剑实机案例报告一次成功，但等待后观察到同步偏移，需要在出手前复核眨眼。工具文档也将 NPC 编号补正标为实验功能。",
+    "evidence": "工具与实机记录",
+    "tags": [
+      "Discord历史帖",
+      "EarphoneLostSearch",
+      "眨眼",
+      "Timeleap",
+      "纸御剑",
+      "NPC"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "脚本与工具"
+      ],
+      [
+        "实机",
+        "第七世代",
+        "究极之日／究极之月",
+        "时间线与校准"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "下载 v0.3.0 与查看版本说明",
+        "url": "https://github.com/rarutan/EarphoneLostSearch/releases/tag/v0.3.0"
+      },
+      {
+        "label": "Discord 工具分享（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666819671293983/1563531292702810182"
+      },
+      {
+        "label": "Discord 纸御剑实机与校准偏移（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666819671293983/1555237647184695429"
+      }
+    ],
+    "related_sources": [
+      "en-3dsrngtool-overview",
+      "gen7-evolution-blink-2024"
+    ],
+    "status": "中文摘要"
+  },
+  {
+    "id": "ja-discord-bdsp-battle-seed-extension",
+    "title": "BDSP 战斗 Seed 穷举漏解与 32 位符号扩展",
+    "original_title": "Discord 調査結果報告／BDSPの戦闘乱数",
+    "author": "サイファー／ニアト",
+    "language": "ja",
+    "source_type": "discord",
+    "url": "https://discord.com/channels/566654523641430048/568051132694265867/1193771720876752956",
+    "date": "2024-01-08",
+    "summary": "用 32 位种子穷举时，原帖发现能搜中的种子全落在 0x80000000 以下。回复用 PokeFinder 中的孵化局部 RNG 举例，进入 64 位 Xoroshiro 前应把位 31 扩展至高 32 位。发帖者按这一解释校正后，报告连续超过 30 个回合的心情不定能力变动与计算相符。",
+    "review_notes": "已核对所引用版本的孵化源码与战斗观测回帖。源码证明孵化路径使用符号扩展，战斗部分的证据来自原帖中的心情不定序列复核。",
+    "evidence": "代码与实机对照",
+    "tags": [
+      "Discord历史帖",
+      "BDSP",
+      "心情不定",
+      "战斗Seed",
+      "符号扩展",
+      "Xoroshiro"
+    ],
+    "routes": [
+      [
+        "实机",
+        "第八世代",
+        "晶灿钻石／明亮珍珠",
+        "战斗乱数"
+      ],
+      [
+        "实机",
+        "第八世代",
+        "晶灿钻石／明亮珍珠",
+        "捕获乱数"
+      ]
+    ],
+    "source_links": [
+      {
+        "label": "Discord 符号扩展答复（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1193787257996456038"
+      },
+      {
+        "label": "Discord 30 多回合的复核结果（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1193808947610660874"
+      },
+      {
+        "label": "PokeFinder 的孵化 Seed 初始化",
+        "url": "https://github.com/Admiral-Fish/PokeFinder/blob/0d5a9e5585e359d7e5b1822937e99d5dd10dad79/Source/Core/Gen8/Generators/EggGenerator8.cpp#L81"
+      }
+    ],
+    "status": "中文摘要"
   }
 ]
