@@ -2216,7 +2216,10 @@
       "捕虫大赛",
       "Method K",
       "电台",
-      "甜甜香气"
+      "甜甜香气",
+      "Discord原帖",
+      "PokéFinder",
+      "旧工具替代"
     ],
     "routes": [
       [
@@ -2225,6 +2228,20 @@
         "心金／魂银",
         "捕虫大赛乱数"
       ]
+    ],
+    "review_notes": "2026 年 12 月 2 日，第四世代频道有人询问旧版日文通用乱数工具下载遇阻后，怎样继续搜索捕虫大赛的个体。发帖者随后在原串确认 PokéFinder 可以代用。在第四世代野生搜索里选择 HGSS 的捕虫大赛遭遇，再按本页教程核对赛事日期、队伍和推进条件。",
+    "source_links": [
+      {
+        "label": "PokéFinder 官方发行页",
+        "url": "https://github.com/Admiral-Fish/PokeFinder/releases"
+      },
+      {
+        "label": "Discord 捕虫大赛问答（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666742059892747/1577692147983851731"
+      }
+    ],
+    "related_sources": [
+      "en-pokefinder"
     ]
   },
   {
@@ -8234,7 +8251,10 @@
       "Pandora’s Box",
       "TID",
       "SID",
-      "闪光PID"
+      "闪光PID",
+      "Discord原帖",
+      "既有存档SID",
+      "雷吉奇卡斯"
     ],
     "routes": [
       [
@@ -8255,6 +8275,17 @@
       "en-smogon-gen4-basics",
       "devon-dppt-pandoras-box",
       "devon-hgss-pandoras-box"
+    ],
+    "review_notes": "既有存档另有通过闪光个体反推 SID 的用法。将表 ID 和闪光宝可梦的 PID 输入ミルク的网页版工具，并选择对应世代，以缩小 SID 候选。2026 年 12 月 2 日的 Discord 回报记载，发帖者用此工具找到了旧卡带的 SID，随后调整出闪光雷吉奇卡斯。",
+    "source_links": [
+      {
+        "label": "打开ミルク的 SID 反推工具",
+        "url": "https://milk4724.hatenablog.com/entry/20260503/00000000"
+      },
+      {
+        "label": "Discord 旧存档 SID 实测（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/566666742059892747/1577679202042388624"
+      }
     ]
   },
   {
@@ -11221,7 +11252,10 @@
       "YouTube",
       "究极之洞",
       "传说",
-      "校准"
+      "校准",
+      "Discord原帖",
+      "洛托姆图鉴",
+      "QR校准"
     ],
     "routes": [
       [
@@ -11243,7 +11277,13 @@
       "en-eontimer",
       "video-usum-starter-retail-blink"
     ],
-    "review_notes": "核对公开标题、频道、简介、章节（如有）与 YouTube 发布日期元数据；日期保留源端时区。未逐段观看或实机验证。"
+    "review_notes": "核对公开标题、频道、简介、章节（如有）与 YouTube 发布日期元数据；日期保留源端时区。未逐段观看或实机验证。 Discord 的额外机制报告记录，洛托姆图鉴显示前会判定是否说话。报告者环境中，乱数值对 100 取余大于 78 时保持安静，达到 78 或以下时另推进一次并说话。从菜单进入 QR 画面时，关闭 QR 画面做过两帧校准，随后关闭菜单仍会触发判定。报告建议在无需经过菜单的画面做两帧微调。阈值来自报告者的测试条件，亲密度影响仍待进一步确认。",
+    "source_links": [
+      {
+        "label": "Discord 洛托姆图鉴机制报告（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1540659357853679646"
+      }
+    ]
   },
   {
     "id": "video-usum-poipole",
@@ -14882,7 +14922,10 @@
       "FRLG",
       "Switch",
       "教学电视",
-      "奇数偏差"
+      "奇数偏差",
+      "Discord原帖",
+      "迷你龙",
+      "初期Seed数据表"
     ],
     "routes": [
       [
@@ -14900,9 +14943,31 @@
     ],
     "language": "ja",
     "source_type": "article",
-    "review_notes": "推进量和图鉴操作来自社区正文，取决于游戏版本与当前画面。Switch 版的可用初期 Seed 需要按该版本重新确认。",
+    "review_notes": "推进量和图鉴操作来自社区正文，取决于游戏版本与当前画面。Switch 版的可用初期 Seed 需要按该版本重新确认。 Switch 版频道有人捕获目标迷你龙，回报中记下只打开过一次图鉴。同串提醒，有野生遭遇的地图要核对两次开关及退菜单的推进，实测仍可能遇到未消除的偏差。调查频道另分享了日版火红与叶绿的初期 Seed 表，CSV 有 3,579 行记录。样本按帧、声音模式、按键和帧率记录，同一帧可出现多个 Seed。",
     "related_sources": [
       "video-frlg-switch-japanese-starter-roamer"
+    ],
+    "source_links": [
+      {
+        "label": "查看 Switch 日版初期 Seed 表",
+        "url": "https://docs.google.com/spreadsheets/d/1D3A_ky6lk5sEUOnlVCvPUK2M-fiXGqZCgx1CWi9f2pg/edit?gid=0"
+      },
+      {
+        "label": "导出初期 Seed CSV",
+        "url": "https://docs.google.com/spreadsheets/d/1D3A_ky6lk5sEUOnlVCvPUK2M-fiXGqZCgx1CWi9f2pg/export?format=csv&gid=0"
+      },
+      {
+        "label": "Discord 图鉴偏差讨论（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/1479855844257562654/1540614815465340950"
+      },
+      {
+        "label": "Discord 迷你龙捕获回报（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/1479855844257562654/1540720275518128209"
+      },
+      {
+        "label": "Discord 初期 Seed 表发布帖（需成员权限）",
+        "url": "https://discord.com/channels/566654523641430048/568051132694265867/1479705543730925638"
+      }
     ]
   },
   {
