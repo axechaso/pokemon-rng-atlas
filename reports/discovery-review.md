@@ -1,13 +1,13 @@
 # Hatena 待审核更新清单
 
-抓取时间（UTC）：2026-12-02T21:39:15+00:00
+抓取时间（UTC）：2026-12-04T01:06:10+00:00
 
 > 自动发现的线索，尚未核实语言、主题、作者和日期。只有人工写入 articles.json 才会公开为资料卡。
 
-- 待审新来源：648；待审原文变化：7。
-- 已收录 Hatena 原文：65；已有正文基线：65。首次基线不算修订。
-- 其他 331 条来源暂不监测正文修订（含其他网站、GitHub、YouTube、X）。
-- 本次请求：158/180；获取或解析失败：5。
+- 待审新来源：666；待审原文变化：7。
+- 已收录 Hatena 原文：69；已有正文基线：69。首次基线不算修订。
+- 其他 362 条来源暂不监测正文修订（含其他网站、GitHub、YouTube、X）。
+- 本次请求：164/180；获取或解析失败：7。
 - 发现通道：Hatena Bookmark 跨博客搜索（近期／历史热门）、博客 Feed、正文引用、轮换归档页。
 - 搜索索引、排名、Feed 留存和请求预算限制覆盖范围，不能穷尽整个平台；未抓到不代表没有更新。
 - 原站 updated、HTTP Last-Modified 与发现时间分别保留，均不冒充发表时间；书签日期只记索引时间。
@@ -17,20 +17,24 @@
 | 通道 | 成功请求 | 失败请求 |
 | --- | ---: | ---: |
 | blog-archive | 8 | 0 |
-| blog-feed | 23 | 1 |
+| blog-feed | 24 | 0 |
 | bookmark-search | 16 | 0 |
-| candidate-verify | 8 | 4 |
-| revision | 65 | 0 |
+| candidate-verify | 5 | 7 |
+| revision | 69 | 0 |
 
-- [blog-feed](<https://d.hatena.ne.jp/spring_mao/rss>)：ValueError: redirect outside allowed public Hatena hosts
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20131224>)：ValueError: redirected to a non-article page
 
-- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130810>)：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20140219>)：ValueError: redirected to a non-article page
 
-- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130905>)：ValueError: redirected to a non-article page
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20120528/0000000>)：HTTPError: HTTP Error 404: Not Found
 
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20130904/1378260865>)：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20120825/1345888765>)：HTTPError: HTTP Error 404: Not Found
 
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20220501/1651390812>)：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090609/1244551755>)：ValueError: no unambiguous article body (roots=1, characters=84)
+
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090726/1248597051>)：ValueError: no unambiguous article body (roots=1, characters=36)
+
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090730/1248977700>)：ValueError: no unambiguous article body (roots=1, characters=67)
 
 ### 尚未恢复的获取问题（含之前轮次）
 
@@ -40,21 +44,24 @@
 - [blog-archive](<https://bzl.hatenablog.com/>) · 2026-10-27T01:49:16+00:00：robots.txt unavailable: redirect outside allowed public Hatena hosts
 - [blog-archive](<https://sina-poke.hatenablog.com/>) · 2026-10-27T01:49:16+00:00：HTTP Error 404: Not Found
 - [blog-archive](<https://d.hatena.ne.jp/spring_mao/>) · 2026-12-01T16:07:39+00:00：redirect outside allowed public Hatena hosts
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090730/1248977700>) · 2026-12-04T01:06:10+00:00：ValueError: no unambiguous article body (roots=1, characters=67)
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090726/1248597051>) · 2026-12-04T01:06:10+00:00：ValueError: no unambiguous article body (roots=1, characters=36)
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090609/1244551755>) · 2026-12-04T01:06:10+00:00：ValueError: no unambiguous article body (roots=1, characters=84)
 - [candidate-verify](<https://bowline-lab.hatenadiary.org/entry/20100206/1265384247>) · 2026-11-30T08:25:19+00:00：ValueError: no unambiguous article body (roots=1, characters=96)
 - [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090927/1254079822>) · 2026-11-28T07:50:50+00:00：ValueError: no unambiguous article body (roots=1, characters=40)
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220922/00000000>) · 2026-11-27T08:35:47+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20131010/1381338928>) · 2026-11-27T08:35:47+00:00：HTTPError: HTTP Error 404: Not Found
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20120528/0000000>) · 2026-11-26T08:20:00+00:00：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20120528/0000000>) · 2026-12-04T01:06:10+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20100102/1262426440>) · 2026-11-29T07:28:48+00:00：ValueError: no unambiguous article body (roots=1, characters=55)
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20250719/00000000>) · 2026-11-29T07:28:48+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20260502/00000000>) · 2026-11-28T07:50:50+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20250507/00000000>) · 2026-11-27T08:35:47+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20250503>) · 2026-11-28T07:50:50+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20130904/1378260865>) · 2026-12-02T21:39:15+00:00：HTTPError: HTTP Error 404: Not Found
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20120825/1345888765>) · 2026-11-26T08:20:00+00:00：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20120825/1345888765>) · 2026-12-04T01:06:10+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20211107/1636220447>) · 2026-11-30T08:25:19+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20130920/1379613201>) · 2026-11-29T07:28:48+00:00：HTTPError: HTTP Error 404: Not Found
-- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20131224>) · 2026-11-26T08:20:00+00:00：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20131224>) · 2026-12-04T01:06:10+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130810>) · 2026-12-02T21:39:15+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220501/1651390812>) · 2026-12-02T21:39:15+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20130829/1377713396>) · 2026-12-01T16:07:39+00:00：HTTPError: HTTP Error 404: Not Found
@@ -68,7 +75,7 @@
 - [candidate-verify](<https://d.hatena.ne.jp/metagross-armor/20090102>) · 2026-11-28T07:50:50+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/ayuzak/20070713>) · 2026-12-01T16:07:39+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20140518>) · 2026-11-27T08:35:47+00:00：ValueError: redirected to a non-article page
-- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20140219>) · 2026-11-26T08:20:00+00:00：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20140219>) · 2026-12-04T01:06:10+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130905>) · 2026-12-02T21:39:15+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220505/1651395351>) · 2026-11-26T08:20:00+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220326/1648221467>) · 2026-12-01T16:07:39+00:00：HTTPError: HTTP Error 404: Not Found
@@ -80,7 +87,7 @@
 
 [原文](<https://e52301147.hatenablog.com/entry/2023/03/09/183606>)
 
-- 首次检测：2026-10-31T05:43:22+00:00；最近确认：2026-12-02T21:39:15+00:00。
+- 首次检测：2026-10-31T05:43:22+00:00；最近确认：2026-12-04T01:06:10+00:00。
 - 变化字段：body_sha256, links_sha256, source_updated_raw；段落增／删 0/2。
 - 正文链接增／删 0/5；图片等媒体地址增／删 0/0。
 - 标题：日本版VCクリスタルでTID00000を狙う → 日本版VCクリスタルでTID00000を狙う。
@@ -119,7 +126,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20260922/00000000>)
 
-- 首次检测：2026-11-02T06:06:04+00:00；最近确认：2026-12-02T21:39:15+00:00。
+- 首次检测：2026-11-02T06:06:04+00:00；最近确认：2026-12-04T01:06:10+00:00。
 - 变化字段：body_sha256, media_sha256, source_updated_raw；段落增／删 19/1。
 - 正文链接增／删 0/0；图片等媒体地址增／删 1/0。
 - 标题：【ポケモンHGSS】赤いギャラドスの乱数調整 → 【ポケモンHGSS】赤いギャラドスの乱数調整。
@@ -132,7 +139,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20261012/00000000>)
 
-- 首次检测：2026-11-06T06:48:23+00:00；最近确认：2026-12-02T21:39:15+00:00。
+- 首次检测：2026-11-06T06:48:23+00:00；最近确认：2026-12-04T01:06:10+00:00。
 - 变化字段：body_sha256, source_updated_raw；段落增／删 1/1。
 - 正文链接增／删 0/0；图片等媒体地址增／删 0/0。
 - 标题：【ポケモンBW2】初心者向けの固定乱数(5genSearch-web使用版) → 【ポケモンBW2】初心者向けの固定乱数(5genSearch-web使用版)。
@@ -158,7 +165,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20260620/00000000>)
 
-- 首次检测：2026-11-15T06:33:55+00:00；最近确认：2026-12-02T21:39:15+00:00。
+- 首次检测：2026-11-15T06:33:55+00:00；最近确认：2026-12-04T01:06:10+00:00。
 - 变化字段：title, source_updated_raw；段落增／删 0/0。
 - 正文链接增／删 0/0；图片等媒体地址增／删 0/0。
 - 标题：【ポケモンSV】道具プリンター乱数調整ツール(Switch2対応・web版) → 道具プリンター乱数調整ツール (Switch 1/2 対応・web版)。
@@ -170,14 +177,194 @@
 
 ## 新来源候选
 
-### miga0547.hatenablog.com
+### taiyaki3gen.hatenablog.com
+
+[原文](<https://taiyaki3gen.hatenablog.com/entry/2019/10/11/001248>)
+
+- 首次发现：2026-12-04；来源博客：taiyaki3gen.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### sugarchud1152.hatenablog.com
+
+[原文](<https://sugarchud1152.hatenablog.com/entry/2025/05/11/130050>)
+
+- 首次发现：2026-12-04；来源博客：sugarchud1152.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### こちらの記事
+
+[原文](<https://sina-poke.hatenablog.com/entry/2024/05/19/121032?_gl=1%2A1y8fktn%2A_gcl_au%2AMjEyNzAxNzg5My4xNzE2MDQ0NzQ1>)
+
+- 首次发现：2026-12-04；来源博客：sina-poke.hatenablog.com。
+- 发现依据：article-reference · https://e52301147.hatenablog.com/entry/2024/05/19/120843。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### potaxyz.hatenablog.jp
+
+[原文](<https://potaxyz.hatenablog.jp/entry/2022/07/09/180000>)
+
+- 首次发现：2026-12-04；来源博客：potaxyz.hatenablog.jp。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### ソースコード
+
+[原文](<https://milk4724.hatenablog.com/entry/20260420/00000000>)
+
+- 首次发现：2026-12-04；来源博客：milk4724.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 配布ポケモン検索フォーム
+
+[原文](<https://milk4724.hatenablog.com/entry/20251010/00000000>)
+
+- 首次发现：2026-12-04；来源博客：milk4724.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### めざめるパワー計算ツール
+
+[原文](<https://milk4724.hatenablog.com/entry/20250921/00000000>)
+
+- 首次发现：2026-12-04；来源博客：milk4724.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 改造ポケモン判定チェッカー
+
+[原文](<https://milk4724.hatenablog.com/entry/202501010/00000000>)
+
+- 首次发现：2026-12-04；来源博客：milk4724.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### シリアルコード複数入手方法
+
+[原文](<https://milk4724.hatenablog.com/entry/20221104/00000000>)
+
+- 首次发现：2026-12-04；来源博客：milk4724.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 海外言語とニックネーム変更仕様
+
+[原文](<https://milk4724.hatenablog.com/entry/20220201/00000000>)
+
+- 首次发现：2026-12-04；来源博客：milk4724.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 海外版第三世代でめちゃくちゃなニックネームのポケモンを作ろう
+
+[原文](<https://miga0547.hatenablog.com/entry/2024/02/14/233000>)
+
+- 首次发现：2026-12-04；来源博客：miga0547.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 【HGSS】ポケウォーカー乱数 マイクテスト消費法
+
+[原文](<https://kikuchitakenoko.hatenablog.com/entry/2025/12/15/000000>)
+
+- 首次发现：2026-12-04；来源博客：kikuchitakenoko.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 「乱数調整」タグについて
+
+[原文](<https://housuu2002.hatenadiary.org/entry/20090730/1248977700>)
+
+- 首次发现：2026-12-04；来源博客：housuu2002.hatenadiary.org。
+- 发现依据：blog-archive · https://housuu2002.hatenadiary.org/archive?page=4。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 疑似乱数調整解説動画
+
+[原文](<https://housuu2002.hatenadiary.org/entry/20090726/1248597051>)
+
+- 首次发现：2026-12-04；来源博客：housuu2002.hatenadiary.org。
+- 发现依据：blog-archive · https://housuu2002.hatenadiary.org/archive?page=4。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 乱数調整
+
+[原文](<https://housuu2002.hatenadiary.org/entry/20090609/1244551755>)
+
+- 首次发现：2026-12-04；来源博客：housuu2002.hatenadiary.org。
+- 发现依据：blog-archive · https://housuu2002.hatenadiary.org/archive?page=4。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### ポケモン VC第二世代のID調整について
+
+[原文](<https://elephantau.hatenablog.com/entry/2025/12/21/141113>)
+
+- 首次发现：2026-12-04；来源博客：elephantau.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 絵画SEEDを知る
+
+[原文](<https://elephantau.hatenablog.com/entry/2024/09/22/154953>)
+
+- 首次发现：2026-12-04；来源博客：elephantau.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### e52301147.hatenablog.com
+
+[原文](<https://e52301147.hatenablog.com/entry/2026/06/17/233223>)
+
+- 首次发现：2026-12-04；来源博客：e52301147.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### e52301147.hatenablog.com
+
+[原文](<https://e52301147.hatenablog.com/entry/2023/08/21/135535>)
+
+- 首次发现：2026-12-04；来源博客：e52301147.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### ポケモン3世代乱数総論
+
+[原文](<https://dokudenpa.hatenablog.jp/entry/Gen3_RNG>)
+
+- 首次发现：2026-12-04；来源博客：dokudenpa.hatenablog.jp。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 調べたランダムイベントの処理まとめ（需要皆無）
 
 [原文](<https://miga0547.hatenablog.com/entry/2024/03/12/000000>)
 
 - 首次发现：2026-12-02；来源博客：miga0547.hatenablog.com。
 - 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20241105/00000000。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2024-03-12T00:00:00+09:00；原站更新时间：2025-01-06T18:12:18+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### Ｅｍ乱数 意地っ張りシンクロ有り野生乱数
 
@@ -247,9 +434,9 @@
 [原文](<https://milk4724.hatenablog.com/entry/20261129/00000000>)
 
 - 首次发现：2026-11-29；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; article-reference · https://milk4724.hatenablog.com/entry/20261129/00000000。
 - 原文发表元数据：2026-11-29T00:00:00+09:00；原站更新时间：2026-11-29T14:03:54+09:00。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### 「はじめから」にしたときの初期Seed決定のタイミング
 
@@ -328,7 +515,7 @@
 [原文](<https://hikineet777.hatenablog.com/entry/2022/01/24/025446>)
 
 - 首次发现：2026-11-25；来源博客：hikineet777.hatenablog.com。
-- 发现依据：blog-feed · https://hikineet777.hatenablog.com/feed; blog-archive · https://hikineet777.hatenablog.com/archive?page=1; blog-archive · https://hikineet777.hatenablog.com/archive?page=2。
+- 发现依据：blog-feed · https://hikineet777.hatenablog.com/feed; blog-archive · https://hikineet777.hatenablog.com/archive?page=1; blog-archive · https://hikineet777.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2022-01-24T02:54:46+09:00；原站更新时间：2022-01-23T17:54:46+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -346,18 +533,18 @@
 [原文](<https://milk4724.hatenablog.com/entry/20261124/00000000>)
 
 - 首次发现：2026-11-24；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-feed · https://milk4724.hatenablog.com/feed。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-feed · https://milk4724.hatenablog.com/feed; article-reference · https://milk4724.hatenablog.com/entry/20261129/00000000。
 - 原文发表元数据：2026-11-24T00:00:00+09:00；原站更新时间：2026-11-24T09:40:40+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
-### ヒコザルなど
+### 【ポケモンPt】プラチナ御三家乱数(ID0-153用・スマホ対応)
 
 [原文](<https://milk4724.hatenablog.com/entry/20261119/00000000>)
 
 - 首次发现：2026-11-24；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261119/00000000。
+- 原文发表元数据：2026-11-19T00:00:00+09:00；原站更新时间：2026-11-18T21:59:01+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### 【ポケモンDP】ポケトレ連鎖乱数 臆病5Vトゲピー♀(天の恵み)
 
@@ -688,7 +875,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20130313/1363172783>)
 
 - 首次发现：2026-11-24；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2013-03-13T20:06:23+09:00；原站更新时间：2026-05-23T19:01:28+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -760,7 +947,7 @@
 [原文](<https://hikineet777.hatenablog.com/entry/2023/07/08/184344>)
 
 - 首次发现：2026-11-24；来源博客：hikineet777.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000; blog-feed · https://hikineet777.hatenablog.com/feed; blog-archive · https://hikineet777.hatenablog.com/archive?page=1; blog-archive · https://hikineet777.hatenablog.com/archive?page=2。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000; blog-feed · https://hikineet777.hatenablog.com/feed; blog-archive · https://hikineet777.hatenablog.com/archive?page=1; blog-archive · https://hikineet777.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2023-07-08T18:43:44+09:00；原站更新时间：2023-08-09T19:47:54+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -778,7 +965,7 @@
 [原文](<https://bowline-lab.hatenadiary.org/entry/2020/09/06/162015>)
 
 - 首次发现：2026-11-24；来源博客：bowline-lab.hatenadiary.org。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-feed · https://bowline-lab.hatenadiary.org/feed; blog-archive · https://bowline-lab.hatenadiary.org/archive?page=1; article-reference · https://bowline-lab.hatenadiary.org/entry/2020/09/06/162015。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-feed · https://bowline-lab.hatenadiary.org/feed; blog-archive · https://bowline-lab.hatenadiary.org/archive?page=1; article-reference · https://bowline-lab.hatenadiary.org/entry/2020/09/06/162015; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2020-09-06T16:20:15+09:00；原站更新时间：2020-09-06T07:20:15+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -841,7 +1028,7 @@
 [原文](<https://blastoise-x.hatenablog.com/entry/2014/03/18/%E6%80%A7%E6%A0%BC%E5%80%A4%E3%81%AE%E8%A9%B1>)
 
 - 首次发现：2026-11-22；来源博客：blastoise-x.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231212/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250726/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231212/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250726/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2014-03-18T01:41:13+09:00；原站更新时间：2014-03-17T16:41:13+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -913,7 +1100,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20231213/00000000>)
 
 - 首次发现：2026-11-20；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231211/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231212/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250726/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231211/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231212/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250726/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2023-12-13T00:00:00+09:00；原站更新时间：2026-07-18T17:18:57+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -940,7 +1127,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20261101/00000000>)
 
 - 首次发现：2026-11-18；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261101/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261101/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-11-01T00:00:00+09:00；原站更新时间：2026-10-31T06:45:04+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -949,7 +1136,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260129/00000000>)
 
 - 首次发现：2026-11-18；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260131/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260131/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-01-29T00:00:00+09:00；原站更新时间：2026-09-02T18:11:46+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1012,7 +1199,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20250916/00000000>)
 
 - 首次发现：2026-11-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20250915/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240128/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20250915/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240128/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-09-16T00:00:00+09:00；原站更新时间：2026-04-10T07:31:33+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1039,7 +1226,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260304/00000000>)
 
 - 首次发现：2026-11-15；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20260303/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20260303/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-02-28T22:47:31+09:00；原站更新时间：2026-02-28T23:14:27+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1075,7 +1262,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20240415/00000000>)
 
 - 首次发现：2026-11-14；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260814/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260814/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2024-04-15T00:00:00+09:00；原站更新时间：2026-08-14T09:59:34+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1093,7 +1280,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20130315/1363172783>)
 
 - 首次发现：2026-11-14；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2013-03-15T20:06:23+09:00；原站更新时间：2026-04-20T05:48:47+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1246,7 +1433,7 @@
 [原文](<https://blastoise-x.hatenablog.com/entry/2014/08/27/%E4%B9%B1%E6%95%B0%E8%AC%9B%E5%BA%A7%E9%96%8B%E5%82%AC%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B>)
 
 - 首次发现：2026-11-10；来源博客：blastoise-x.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20230202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20241013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260520/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20230202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20241013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260520/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2014-08-27T17:54:57+09:00；原站更新时间：2014-08-27T08:54:57+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1309,7 +1496,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20261108/00000000>)
 
 - 首次发现：2026-11-09；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260401/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260520/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20120503/1336053880; article-reference · https://milk4724.hatenablog.com/entry/20231101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231217/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260401/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260520/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20120503/1336053880; article-reference · https://milk4724.hatenablog.com/entry/20231101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231217/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261129/00000000。
 - 原文发表元数据：2026-11-08T00:00:00+09:00；原站更新时间：2026-11-24T00:49:10+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1318,7 +1505,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260303/00000000>)
 
 - 首次发现：2026-11-09；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20260304/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20260304/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-03-03T00:00:00+09:00；原站更新时间：2026-02-28T23:38:28+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1408,7 +1595,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260130/00000000>)
 
 - 首次发现：2026-11-08；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20240202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240430/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260131/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260129/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260930/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261101/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20240202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240430/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260131/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260129/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260930/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261101/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-01-30T00:00:00+09:00；原站更新时间：2026-10-31T06:35:36+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1534,7 +1721,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20220822/00000000>)
 
 - 首次发现：2026-11-04；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20220821/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240201/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20220821/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240201/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261119/00000000。
 - 原文发表元数据：2022-08-22T00:00:00+09:00；原站更新时间：2026-07-13T07:00:12+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1633,7 +1820,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20261201/00000000>)
 
 - 首次发现：2026-11-03；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20261201/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20261201/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-12-01T00:00:00+09:00；原站更新时间：2026-11-03T10:08:10+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
@@ -1741,7 +1928,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20111206/00000000>)
 
 - 首次发现：2026-11-02；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/10/16/124010; article-reference · https://milk4724.hatenablog.com/entry/20111206/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231216/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220602/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240118/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240201/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240203/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240301/00000000; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240405/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240406/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240407/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240408/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240416/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240417/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240418/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240419/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240420/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240421/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240422/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240423/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240426/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/10/16/124010; article-reference · https://milk4724.hatenablog.com/entry/20111206/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231216/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220602/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240118/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240201/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240203/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240301/00000000; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240405/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240406/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240407/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240408/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240416/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240417/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240418/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240419/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240420/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240421/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240422/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240423/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240426/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2011-12-06T00:00:00+09:00；原站更新时间：2011-12-06T00:00:00+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -1759,7 +1946,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/2021/10/16/124010>)
 
 - 首次发现：2026-11-01；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/10/16/124010; article-reference · https://milk4724.hatenablog.com/entry/20220514/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/10/16/124010; article-reference · https://milk4724.hatenablog.com/entry/20220514/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2021-10-16T00:00:00+09:00；原站更新时间：2026-02-27T17:56:05+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2051,21 +2238,12 @@
 - 原文发表元数据：2022-05-01T00:00:00+09:00；原站更新时间：2026-08-14T11:49:14+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
-### 【ポケモン USUM】 ウルトラサンムーン ベベノムの乱数調整の手引書
-
-[原文](<https://milk4724.hatenablog.com/entry/20220422/00000000>)
-
-- 首次发现：2026-10-31；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231204/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220422/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=8; article-reference · https://milk4724.hatenablog.com/entry/20260814/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000。
-- 原文发表元数据：2022-04-22T00:00:00+09:00；原站更新时间：2026-10-25T12:38:34+09:00。
-- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
-
 ### 【ポケモンサンムーン/ウルトラサンムーン】SM・USUM TSV TRV 特定方法
 
 [原文](<https://milk4724.hatenablog.com/entry/20211113/00000000>)
 
 - 首次发现：2026-10-31；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/08/21/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231204/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220422/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240220/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/08/21/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231204/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220422/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240220/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2021-11-13T00:00:00+09:00；原站更新时间：2026-08-24T12:31:55+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2074,7 +2252,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20211025/00000000>)
 
 - 首次发现：2026-10-31；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/08/21/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231204/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220422/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220514/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=8; article-reference · https://milk4724.hatenablog.com/entry/20260814/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/2021/08/21/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231204/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220422/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220514/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=8; article-reference · https://milk4724.hatenablog.com/entry/20260814/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2021-10-25T00:00:00+09:00；原站更新时间：2026-08-14T13:03:03+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2101,7 +2279,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/2021/10/13/022746>)
 
 - 首次发现：2026-10-31；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231204/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/10/13/022746; article-reference · https://milk4724.hatenablog.com/entry/2021/10/14/131539; article-reference · https://milk4724.hatenablog.com/entry/2021/10/23/160853; article-reference · https://milk4724.hatenablog.com/entry/20220326/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=8; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231204/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/10/13/022746; article-reference · https://milk4724.hatenablog.com/entry/2021/10/14/131539; article-reference · https://milk4724.hatenablog.com/entry/2021/10/23/160853; article-reference · https://milk4724.hatenablog.com/entry/20220326/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=8; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2021-10-13T00:00:00+09:00；原站更新时间：2026-08-14T13:06:04+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2317,7 +2495,7 @@
 [原文](<https://tsukkakari.hatenadiary.org/entry/2024/12/16/173758>)
 
 - 首次发现：2026-10-29；来源博客：tsukkakari.hatenadiary.org。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231008/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260530/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260605/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231008/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260530/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260605/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -2344,7 +2522,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260210/00000000>)
 
 - 首次发现：2026-10-29；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20220909/00000000; article-reference · https://milk4724.hatenablog.com/entry/20210827/1630075570; article-reference · https://milk4724.hatenablog.com/entry/20260210/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260530/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260602/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260605/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20220909/00000000; article-reference · https://milk4724.hatenablog.com/entry/20210827/1630075570; article-reference · https://milk4724.hatenablog.com/entry/20260210/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260530/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260602/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260605/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-01-10T00:00:00+09:00；原站更新时间：2026-02-08T01:34:47+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2389,7 +2567,7 @@
 [原文](<https://namofure.hatenablog.com/entry/2025/05/29/214716>)
 
 - 首次发现：2026-10-27；来源博客：namofure.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20250619/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20250619/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -2524,7 +2702,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20251130/00000000>)
 
 - 首次发现：2026-10-27；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/202501122/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251227/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/202501122/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251227/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-11-30T00:00:00+09:00；原站更新时间：2026-02-24T16:06:51+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2533,7 +2711,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20250915/00000000>)
 
 - 首次发现：2026-10-27；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20121013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240126/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240128/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250916/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20121013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240126/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240128/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250916/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261129/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-09-15T00:00:00+09:00；原站更新时间：2026-09-16T17:25:32+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2551,7 +2729,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/202501122/00000000>)
 
 - 首次发现：2026-10-27；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/202501122/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260814/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/202501122/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251130/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260814/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-11-22T00:00:00+09:00；原站更新时间：2026-10-05T00:55:37+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2596,7 +2774,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20240108/00000000>)
 
 - 首次发现：2026-10-27；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=6; article-reference · https://milk4724.hatenablog.com/entry/20220909/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231008/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231205/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240108/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=6; article-reference · https://milk4724.hatenablog.com/entry/20220909/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231008/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231205/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240108/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2024-01-08T00:00:00+09:00；原站更新时间：2026-07-12T08:07:26+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2668,7 +2846,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20231227/00000000>)
 
 - 首次发现：2026-10-27；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=6; article-reference · https://milk4724.hatenablog.com/entry/20231227/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=6; article-reference · https://milk4724.hatenablog.com/entry/20231227/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2023-12-27T00:00:00+09:00；原站更新时间：2025-09-17T21:36:34+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2695,7 +2873,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20231203/00000000>)
 
 - 首次发现：2026-10-27；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240424/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250616/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240424/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250616/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261119/00000000。
 - 原文发表元数据：2023-12-03T00:00:00+09:00；原站更新时间：2026-09-25T18:44:02+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2704,7 +2882,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20220326/00000000>)
 
 - 首次发现：2026-10-27；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231201/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220326/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240107/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000; article-reference · https://milk4724.hatenablog.com/entry/202501122/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231201/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220326/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240107/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000; article-reference · https://milk4724.hatenablog.com/entry/202501122/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2022-03-26T00:00:00+09:00；原站更新时间：2026-05-03T11:50:57+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -3073,7 +3251,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20240215/00000000>)
 
 - 首次发现：2026-10-24；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=5; article-reference · https://milk4724.hatenablog.com/entry/2021/10/16/124010; article-reference · https://milk4724.hatenablog.com/entry/20220531/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240216/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260910/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=5; article-reference · https://milk4724.hatenablog.com/entry/2021/10/16/124010; article-reference · https://milk4724.hatenablog.com/entry/20220531/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240216/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260910/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990105/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2024-02-15T00:00:00+09:00；原站更新时间：2026-09-06T13:22:09+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -3658,7 +3836,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20250923/00000000>)
 
 - 首次发现：2026-10-17；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20250923/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20250923/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-09-23T00:00:00+09:00；原站更新时间：2025-10-04T17:54:14+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -3667,7 +3845,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20250913/00000000>)
 
 - 首次发现：2026-10-17；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220821/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231214/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250901/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220821/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231214/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250901/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261119/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-09-13T00:00:00+09:00；原站更新时间：2026-11-11T17:41:07+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -3676,7 +3854,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20250901/00000000>)
 
 - 首次发现：2026-10-17；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-09-01T00:00:00+09:00；原站更新时间：2026-04-18T12:08:36+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -3725,15 +3903,6 @@
 - 原文发表元数据：2017-11-22T01:08:27+09:00；原站更新时间：2017-11-21T16:08:27+09:00。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
-### ７世代固定乱数針読みツール - うつくしそうげん
-
-[原文](<https://takedpok.hatenablog.com/entry/2017/08/10/201400>)
-
-- 首次发现：2026-10-16；来源博客：takedpok.hatenablog.com。
-- 发现依据：bookmark-search · https://b.hatena.ne.jp/q/%E5%9B%BA%E5%AE%9A%E4%B9%B1%E6%95%B0?mode=rss&target=title&sort=popular&users=1&date_range=all&safe=on; blog-feed · https://takedpok.hatenablog.com/feed; blog-archive · https://takedpok.hatenablog.com/archive?page=1; blog-archive · https://takedpok.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
-
 ### 【トップ記事】第3世代乱数調整(エメループ)まとめ
 
 [原文](<https://taiyaki3gen.hatenablog.com/entry/2500/12/31/000000>)
@@ -3750,7 +3919,7 @@
 [原文](<https://taiyaki3gen.hatenablog.com/entry/2020/10/27/000556>)
 
 - 首次发现：2026-10-16；来源博客：taiyaki3gen.hatenablog.com。
-- 发现依据：article-reference · https://e52301147.hatenablog.com/entry/2024/02/09/223006。
+- 发现依据：article-reference · https://e52301147.hatenablog.com/entry/2024/02/09/223006; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -3759,7 +3928,7 @@
 [原文](<https://taiyaki3gen.hatenablog.com/entry/2019/10/15/165013>)
 
 - 首次发现：2026-10-16；来源博客：taiyaki3gen.hatenablog.com。
-- 发现依据：blog-feed · https://taiyaki3gen.hatenablog.com/feed; blog-archive · https://taiyaki3gen.hatenablog.com/archive?page=1。
+- 发现依据：blog-feed · https://taiyaki3gen.hatenablog.com/feed; blog-archive · https://taiyaki3gen.hatenablog.com/archive?page=1; article-reference · https://taiyaki3gen.hatenablog.com/entry/2020/05/30/162400。
 - 原文发表元数据：2019-10-15T16:50:13+09:00；原站更新时间：2019-10-15T07:50:13+09:00。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -4191,7 +4360,7 @@
 [原文](<https://namofure.hatenablog.com/entry/2025/12/23/035350>)
 
 - 首次发现：2026-10-16；来源博客：namofure.hatenablog.com。
-- 发现依据：blog-feed · https://namofure.hatenablog.com/feed; blog-archive · https://namofure.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000。
+- 发现依据：blog-feed · https://namofure.hatenablog.com/feed; blog-archive · https://namofure.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2025-12-23T03:53:50+09:00；原站更新时间：2026-01-11T23:52:20+09:00。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -4607,8 +4776,8 @@
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
 - 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1。
-- 原文发表元数据：9999-12-31T23:59:00+09:00；原站更新时间：2026-09-04T21:22:49+09:00。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：9999-12-31T23:59:00+09:00；原站更新时间：2026-11-03T01:16:05+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
 - **原站使用未来置顶日期，真实发表日期待核实。**
 
@@ -4617,9 +4786,9 @@
 [原文](<https://milk4724.hatenablog.com/entry/99991230/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1。
-- 原文发表元数据：9999-12-30T00:00:00+09:00；原站更新时间：2026-09-20T17:16:51+09:00。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
+- 原文发表元数据：9999-12-30T00:00:00+09:00；原站更新时间：2026-11-14T13:19:26+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
 - **原站使用未来置顶日期，真实发表日期待核实。**
 
@@ -4628,7 +4797,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/99990109/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/99990109/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/99990109/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：9999-01-09T00:00:00+09:00；原站更新时间：2026-06-19T09:23:20+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
@@ -4639,7 +4808,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/99990107/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：9999-01-07T00:00:00+09:00；原站更新时间：2026-08-30T15:19:53+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
@@ -4650,7 +4819,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/99990105/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20231205/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240301/00000000; article-reference · https://milk4724.hatenablog.com/entry/20210827/1630075570; article-reference · https://milk4724.hatenablog.com/entry/20260122/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20231205/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240301/00000000; article-reference · https://milk4724.hatenablog.com/entry/20210827/1630075570; article-reference · https://milk4724.hatenablog.com/entry/20260122/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：9999-01-05T00:00:00+09:00；原站更新时间：2026-10-11T14:34:00+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
@@ -4661,7 +4830,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/99990104/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：9999-01-04T00:00:00+09:00；原站更新时间：2026-11-24T01:42:14+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
@@ -4672,7 +4841,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260930/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260930/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260930/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-09-30T00:00:00+09:00；原站更新时间：2026-09-06T14:41:54+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4708,7 +4877,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260623/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260922/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231228/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231207/00000000; article-reference · https://milk4724.hatenablog.com/entry/202400206/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240102/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240103/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240121/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240127/00000000; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240406/00000000; article-reference · https://milk4724.hatenablog.com/entry/20120414/1334252876; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20120503/1336053880; article-reference · https://milk4724.hatenablog.com/entry/20120519/1337359121; article-reference · https://milk4724.hatenablog.com/entry/20121014/1350148513; article-reference · https://milk4724.hatenablog.com/entry/20231101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231217/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260922/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231228/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231207/00000000; article-reference · https://milk4724.hatenablog.com/entry/202400206/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240102/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240103/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240121/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240127/00000000; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240406/00000000; article-reference · https://milk4724.hatenablog.com/entry/20120414/1334252876; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20120503/1336053880; article-reference · https://milk4724.hatenablog.com/entry/20120519/1337359121; article-reference · https://milk4724.hatenablog.com/entry/20121014/1350148513; article-reference · https://milk4724.hatenablog.com/entry/20231101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231217/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261119/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261129/00000000。
 - 原文发表元数据：2026-06-23T00:00:00+09:00；原站更新时间：2026-10-25T15:20:41+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4717,7 +4886,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260526/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20240215/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=2。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20240215/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-05-26T00:00:00+09:00；原站更新时间：2026-05-24T13:39:11+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4726,7 +4895,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260520/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260520/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=2。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260520/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261101/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261108/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/20261129/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-05-20T00:00:00+09:00；原站更新时间：2026-11-09T09:05:58+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4744,7 +4913,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260503/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/20231217/00000000。
+- 发现依据：blog-feed · https://milk4724.hatenablog.com/feed; blog-archive · https://milk4724.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/20231217/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-05-03T00:00:00+09:00；原站更新时间：2026-11-21T11:30:33+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4753,7 +4922,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260401/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/20111226/1324626868; article-reference · https://milk4724.hatenablog.com/entry/20231207/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240121/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240127/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231214/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240430/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260320/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/20111226/1324626868; article-reference · https://milk4724.hatenablog.com/entry/20231207/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240121/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240127/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231214/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240430/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260320/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2026-04-01T00:00:00+09:00；原站更新时间：2026-11-17T12:42:31+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4816,7 +4985,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20260116/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/20121013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：blog-archive · https://milk4724.hatenablog.com/archive?page=2; article-reference · https://milk4724.hatenablog.com/entry/20121013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250913/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261124/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261119/00000000; article-reference · https://milk4724.hatenablog.com/entry/20261129/00000000。
 - 原文发表元数据：2026-01-16T00:00:00+09:00；原站更新时间：2026-09-22T00:11:13+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4852,7 +5021,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20251111/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260703/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260922/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240107/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20251111/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260703/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260922/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20211113/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240107/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20251111/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260305/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-11-11T00:00:00+09:00；原站更新时间：2025-11-14T16:15:05+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4861,7 +5030,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20250827/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260922/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231201/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220326/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231209/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240429/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260320/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260922/00000000; blog-archive · https://milk4724.hatenablog.com/archive?page=3; article-reference · https://milk4724.hatenablog.com/entry/20251215/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251226/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231201/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220326/00000000; article-reference · https://milk4724.hatenablog.com/entry/20231209/00000000; article-reference · https://milk4724.hatenablog.com/entry/20220822/00000000; article-reference · https://milk4724.hatenablog.com/entry/20130829/00000000; article-reference · https://milk4724.hatenablog.com/entry/20111117/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240429/00000000; article-reference · https://milk4724.hatenablog.com/entry/2021/08/23/155254; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/20251231/00000000; article-reference · https://milk4724.hatenablog.com/entry/202601025/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260111/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260116/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260320/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260623/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991231/9999999999。
 - 原文发表元数据：2025-08-27T00:00:00+09:00；原站更新时间：2026-10-16T17:41:41+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -4897,7 +5066,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20240409/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260620/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240409/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240411/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240412/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250502/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250503/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260203/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260207/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990109/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260620/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240409/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240411/00000000; article-reference · https://milk4724.hatenablog.com/entry/20240412/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250502/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250503/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260202/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260203/00000000; article-reference · https://milk4724.hatenablog.com/entry/20260207/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990109/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2024-04-09T00:00:00+09:00；原站更新时间：2026-11-01T11:55:38+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -5041,7 +5210,7 @@
 [原文](<https://milk4724.hatenablog.com/entry/20121013/00000000>)
 
 - 首次发现：2026-10-16；来源博客：milk4724.hatenablog.com。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260920/00000000; article-reference · https://milk4724.hatenablog.com/entry/20121013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20260920/00000000; article-reference · https://milk4724.hatenablog.com/entry/20121013/00000000; article-reference · https://milk4724.hatenablog.com/entry/20250827/00000000; article-reference · https://milk4724.hatenablog.com/entry/99990104/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2012-10-13T00:00:00+09:00；原站更新时间：2026-05-25T21:51:04+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -5059,7 +5228,7 @@
 [原文](<https://miga0547.hatenablog.com/entry/2024/01/20/000000>)
 
 - 首次发现：2026-10-16；来源博客：miga0547.hatenablog.com。
-- 发现依据：bookmark-search · https://b.hatena.ne.jp/q/%E4%B9%B1%E6%95%B0%E8%AA%BF%E6%95%B4?mode=rss&target=title&sort=recent&users=1&date_range=all&safe=on; blog-feed · https://miga0547.hatenablog.com/feed; blog-archive · https://miga0547.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000。
+- 发现依据：bookmark-search · https://b.hatena.ne.jp/q/%E4%B9%B1%E6%95%B0%E8%AA%BF%E6%95%B4?mode=rss&target=title&sort=recent&users=1&date_range=all&safe=on; blog-feed · https://miga0547.hatenablog.com/feed; blog-archive · https://miga0547.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/20240918/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2024-01-20T00:00:00+09:00；原站更新时间：2024-02-14T23:54:39+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -5095,7 +5264,7 @@
 [原文](<https://larvesta10.hatenablog.com/entry/2019/10/10/173339>)
 
 - 首次发现：2026-10-16；来源博客：larvesta10.hatenablog.com。
-- 发现依据：blog-feed · https://larvesta10.hatenablog.com/feed; blog-archive · https://larvesta10.hatenablog.com/archive?page=1; bookmark-search · https://b.hatena.ne.jp/q/%E4%B9%B1%E6%95%B0%E8%AA%BF%E6%95%B4?mode=rss&target=title&sort=recent&users=1&date_range=all&safe=on; article-reference · https://e52301147.hatenablog.com/entry/2024/02/09/223006。
+- 发现依据：blog-feed · https://larvesta10.hatenablog.com/feed; blog-archive · https://larvesta10.hatenablog.com/archive?page=1; bookmark-search · https://b.hatena.ne.jp/q/%E4%B9%B1%E6%95%B0%E8%AA%BF%E6%95%B4?mode=rss&target=title&sort=recent&users=1&date_range=all&safe=on; article-reference · https://e52301147.hatenablog.com/entry/2024/02/09/223006; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2019-10-10T17:33:39+09:00；原站更新时间：2019-10-10T08:33:39+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -5167,7 +5336,7 @@
 [原文](<https://hope3gen.hatenablog.com/entry/2024/08/26/200000>)
 
 - 首次发现：2026-10-16；来源博客：hope3gen.hatenablog.com。
-- 发现依据：blog-feed · https://hope3gen.hatenablog.com/feed; blog-archive · https://hope3gen.hatenablog.com/archive?page=1; article-reference · https://hope3gen.hatenablog.com/entry/2024/09/09/235900; article-reference · https://hope3gen.hatenablog.com/entry/2024/11/04/120000。
+- 发现依据：blog-feed · https://hope3gen.hatenablog.com/feed; blog-archive · https://hope3gen.hatenablog.com/archive?page=1; article-reference · https://hope3gen.hatenablog.com/entry/2024/09/09/235900; article-reference · https://hope3gen.hatenablog.com/entry/2024/11/04/120000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2024-08-26T20:00:00+09:00；原站更新时间：2024-08-27T10:13:25+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -5446,7 +5615,7 @@
 [原文](<https://e52301147.hatenablog.com/entry/2023/12/18/000000>)
 
 - 首次发现：2026-10-16；来源博客：e52301147.hatenablog.com。
-- 发现依据：blog-feed · https://e52301147.hatenablog.com/feed; blog-archive · https://e52301147.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000。
+- 发现依据：blog-feed · https://e52301147.hatenablog.com/feed; blog-archive · https://e52301147.hatenablog.com/archive?page=1; article-reference · https://milk4724.hatenablog.com/entry/99990107/00000000; article-reference · https://milk4724.hatenablog.com/entry/99991230/00000000。
 - 原文发表元数据：2023-12-18T00:00:00+09:00；原站更新时间：2024-09-06T09:53:40+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
