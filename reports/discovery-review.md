@@ -1,13 +1,13 @@
 # Hatena 待审核更新清单
 
-抓取时间（UTC）：2026-12-06T07:36:15+00:00
+抓取时间（UTC）：2026-12-07T08:15:38+00:00
 
 > 自动发现的线索，尚未核实语言、主题、作者和日期。只有人工写入 articles.json 才会公开为资料卡。
 
-- 待审新来源：694；待审原文变化：7。
+- 待审新来源：697；待审原文变化：7。
 - 已收录 Hatena 原文：69；已有正文基线：69。首次基线不算修订。
 - 其他 362 条来源暂不监测正文修订（含其他网站、GitHub、YouTube、X）。
-- 本次请求：164/180；获取或解析失败：4。
+- 本次请求：168/180；获取或解析失败：5。
 - 发现通道：Hatena Bookmark 跨博客搜索（近期／历史热门）、博客 Feed、正文引用、轮换归档页。
 - 搜索索引、排名、Feed 留存和请求预算限制覆盖范围，不能穷尽整个平台；未抓到不代表没有更新。
 - 原站 updated、HTTP Last-Modified 与发现时间分别保留，均不冒充发表时间；书签日期只记索引时间。
@@ -17,24 +17,26 @@
 | 通道 | 成功请求 | 失败请求 |
 | --- | ---: | ---: |
 | blog-archive | 8 | 0 |
-| blog-feed | 24 | 0 |
+| blog-feed | 23 | 1 |
 | bookmark-search | 16 | 0 |
 | candidate-verify | 8 | 4 |
 | revision | 69 | 0 |
 
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20131010/1381338928>)：HTTPError: HTTP Error 404: Not Found
+- [blog-feed](<https://d.hatena.ne.jp/spring_mao/rss>)：ValueError: redirect outside allowed public Hatena hosts
 
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20220922/00000000>)：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://d.hatena.ne.jp/metagross-armor/20090506>)：ValueError: redirected to a non-article page
 
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20250507/00000000>)：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090927/1254079822>)：ValueError: no unambiguous article body (roots=1, characters=40)
 
-- [candidate-verify](<https://d.hatena.ne.jp/metagross-armor/20090102>)：ValueError: redirected to a non-article page
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20250503>)：HTTPError: HTTP Error 404: Not Found
+
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20260502/00000000>)：HTTPError: HTTP Error 404: Not Found
 
 ### 尚未恢复的获取问题（含之前轮次）
 
 - [blog-feed](<https://bzl.hatenablog.com/>) · 2026-10-27T01:49:16+00:00：redirect outside allowed public Hatena hosts
 - [blog-feed](<https://sina-poke.hatenablog.com/>) · 2026-10-25T04:43:09+00:00：HTTP Error 404: Not Found
-- [blog-feed](<https://d.hatena.ne.jp/spring_mao/>) · 2026-12-05T07:48:18+00:00：redirect outside allowed public Hatena hosts
+- [blog-feed](<https://d.hatena.ne.jp/spring_mao/>) · 2026-12-07T08:15:38+00:00：redirect outside allowed public Hatena hosts
 - [blog-archive](<https://bzl.hatenablog.com/>) · 2026-10-27T01:49:16+00:00：robots.txt unavailable: redirect outside allowed public Hatena hosts
 - [blog-archive](<https://sina-poke.hatenablog.com/>) · 2026-10-27T01:49:16+00:00：HTTP Error 404: Not Found
 - [blog-archive](<https://d.hatena.ne.jp/spring_mao/>) · 2026-12-01T16:07:39+00:00：redirect outside allowed public Hatena hosts
@@ -42,15 +44,15 @@
 - [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090726/1248597051>) · 2026-12-04T01:06:10+00:00：ValueError: no unambiguous article body (roots=1, characters=36)
 - [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090609/1244551755>) · 2026-12-04T01:06:10+00:00：ValueError: no unambiguous article body (roots=1, characters=84)
 - [candidate-verify](<https://bowline-lab.hatenadiary.org/entry/20100206/1265384247>) · 2026-11-30T08:25:19+00:00：ValueError: no unambiguous article body (roots=1, characters=96)
-- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090927/1254079822>) · 2026-11-28T07:50:50+00:00：ValueError: no unambiguous article body (roots=1, characters=40)
+- [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20090927/1254079822>) · 2026-12-07T08:15:38+00:00：ValueError: no unambiguous article body (roots=1, characters=40)
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220922/00000000>) · 2026-12-06T07:36:15+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20131010/1381338928>) · 2026-12-06T07:36:15+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20120528/0000000>) · 2026-12-04T01:06:10+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://housuu2002.hatenadiary.org/entry/20100102/1262426440>) · 2026-11-29T07:28:48+00:00：ValueError: no unambiguous article body (roots=1, characters=55)
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20250719/00000000>) · 2026-11-29T07:28:48+00:00：HTTPError: HTTP Error 404: Not Found
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20260502/00000000>) · 2026-11-28T07:50:50+00:00：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20260502/00000000>) · 2026-12-07T08:15:38+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20250507/00000000>) · 2026-12-06T07:36:15+00:00：HTTPError: HTTP Error 404: Not Found
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20250503>) · 2026-11-28T07:50:50+00:00：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20250503>) · 2026-12-07T08:15:38+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20130904/1378260865>) · 2026-12-02T21:39:15+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20120825/1345888765>) · 2026-12-04T01:06:10+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20211107/1636220447>) · 2026-11-30T08:25:19+00:00：HTTPError: HTTP Error 404: Not Found
@@ -65,7 +67,7 @@
 - [candidate-verify](<https://miga0547.hatenablog.com/entry/2023/12/14/%E2%80%9Dhttps:/hunter0245.hatenablog.com/archive%E2%80%9D>) · 2026-11-30T08:25:19+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://mahodoriproject.hatenablog.com/entry/___________________________________>) · 2026-11-30T08:25:19+00:00：ValueError: no unambiguous article body (roots=1, characters=28)
 - [candidate-verify](<https://d.hatena.ne.jp/spring_mao/20111218/1324173403>) · 2026-11-29T07:28:48+00:00：ValueError: redirect outside allowed public Hatena hosts
-- [candidate-verify](<https://d.hatena.ne.jp/metagross-armor/20090506>) · 2026-11-28T07:50:50+00:00：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/metagross-armor/20090506>) · 2026-12-07T08:15:38+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/metagross-armor/20090102>) · 2026-12-06T07:36:15+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/ayuzak/20070713>) · 2026-12-01T16:07:39+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20140518>) · 2026-12-05T07:48:18+00:00：ValueError: redirected to a non-article page
@@ -81,7 +83,7 @@
 
 [原文](<https://e52301147.hatenablog.com/entry/2023/03/09/183606>)
 
-- 首次检测：2026-10-31T05:43:22+00:00；最近确认：2026-12-06T07:36:15+00:00。
+- 首次检测：2026-10-31T05:43:22+00:00；最近确认：2026-12-07T08:15:38+00:00。
 - 变化字段：body_sha256, links_sha256, source_updated_raw；段落增／删 0/2。
 - 正文链接增／删 0/5；图片等媒体地址增／删 0/0。
 - 标题：日本版VCクリスタルでTID00000を狙う → 日本版VCクリスタルでTID00000を狙う。
@@ -120,7 +122,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20260922/00000000>)
 
-- 首次检测：2026-11-02T06:06:04+00:00；最近确认：2026-12-06T07:36:15+00:00。
+- 首次检测：2026-11-02T06:06:04+00:00；最近确认：2026-12-07T08:15:38+00:00。
 - 变化字段：body_sha256, media_sha256, source_updated_raw；段落增／删 19/1。
 - 正文链接增／删 0/0；图片等媒体地址增／删 1/0。
 - 标题：【ポケモンHGSS】赤いギャラドスの乱数調整 → 【ポケモンHGSS】赤いギャラドスの乱数調整。
@@ -133,7 +135,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20261012/00000000>)
 
-- 首次检测：2026-11-06T06:48:23+00:00；最近确认：2026-12-06T07:36:15+00:00。
+- 首次检测：2026-11-06T06:48:23+00:00；最近确认：2026-12-07T08:15:38+00:00。
 - 变化字段：body_sha256, source_updated_raw；段落增／删 1/1。
 - 正文链接增／删 0/0；图片等媒体地址增／删 0/0。
 - 标题：【ポケモンBW2】初心者向けの固定乱数(5genSearch-web使用版) → 【ポケモンBW2】初心者向けの固定乱数(5genSearch-web使用版)。
@@ -159,7 +161,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20260620/00000000>)
 
-- 首次检测：2026-11-15T06:33:55+00:00；最近确认：2026-12-06T07:36:15+00:00。
+- 首次检测：2026-11-15T06:33:55+00:00；最近确认：2026-12-07T08:15:38+00:00。
 - 变化字段：title, source_updated_raw；段落增／删 0/0。
 - 正文链接增／删 0/0；图片等媒体地址增／删 0/0。
 - 标题：【ポケモンSV】道具プリンター乱数調整ツール(Switch2対応・web版) → 道具プリンター乱数調整ツール (Switch 1/2 対応・web版)。
@@ -170,6 +172,33 @@
 
 
 ## 新来源候选
+
+### アドカレ 40日目の記事
+
+[原文](<https://dokudenpa.hatenablog.jp/entry/2024/01/09/194501>)
+
+- 首次发现：2026-12-07；来源博客：dokudenpa.hatenablog.jp。
+- 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/2024/01/29/000603。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### 原理的にはDPtの初期seedに制限は無い
+
+[原文](<https://bowline-lab.hatenadiary.org/entry/20090720/1248022212>)
+
+- 首次发现：2026-12-07；来源博客：bowline-lab.hatenadiary.org。
+- 发现依据：blog-archive · https://bowline-lab.hatenadiary.org/archive?page=3。
+- 原文发表元数据：2009-07-20T01:50:12+09:00；原站更新时间：2009-07-19T16:50:12+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
+
+### 初期seed調整？
+
+[原文](<https://bowline-lab.hatenadiary.org/entry/20090205/1233844128>)
+
+- 首次发现：2026-12-07；来源博客：bowline-lab.hatenadiary.org。
+- 发现依据：blog-archive · https://bowline-lab.hatenadiary.org/archive?page=3。
+- 原文发表元数据：2009-02-05T23:28:48+09:00；原站更新时间：2009-02-05T14:28:48+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### シンプルタイマーを基にした新しいポケモン乱数調整用タイマー「スマートジャージタイマー」の紹介
 
@@ -232,7 +261,7 @@
 [原文](<https://dokudenpa.hatenablog.jp/entry/yaseiirogensen>)
 
 - 首次发现：2026-12-06；来源博客：dokudenpa.hatenablog.jp。
-- 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
+- 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation; article-reference · https://dokudenpa.hatenablog.jp/entry/Abra。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -290,59 +319,59 @@
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
-### 泥棒自動化
+### 【ポケモンRSE】ハートのウロコ回収完全自動化 + 泥棒自動化
 
 [原文](<https://dokudenpa.hatenablog.jp/entry/HeartScale>)
 
 - 首次发现：2026-12-06；来源博客：dokudenpa.hatenablog.jp。
 - 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2024-07-20T00:00:00+09:00；原站更新时间：2026-09-12T00:51:10+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
-### なつき度上げ自動化
+### 【ポケモンEm】なつき度上げ自動化
 
 [原文](<https://dokudenpa.hatenablog.jp/entry/Friendship>)
 
 - 首次发现：2026-12-06；来源博客：dokudenpa.hatenablog.jp。
 - 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2024-07-03T00:00:00+09:00；原站更新时间：2026-09-12T00:48:52+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
-### ヒンバス釣り自動化
+### 【ポケモンRSE】ヒンバス釣り自動化
 
 [原文](<https://dokudenpa.hatenablog.jp/entry/Feebas>)
 
 - 首次发现：2026-12-06；来源博客：dokudenpa.hatenablog.jp。
 - 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2024-05-11T00:00:00+09:00；原站更新时间：2026-09-12T00:45:39+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
-### 景品受取自動化
+### 【ポケモンFRLG】景品受取自動化
 
 [原文](<https://dokudenpa.hatenablog.jp/entry/Abra>)
 
 - 首次发现：2026-12-06；来源博客：dokudenpa.hatenablog.jp。
 - 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2024-07-13T00:00:00+09:00；原站更新时间：2026-09-12T00:49:33+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
-### トレーナーヒル周回自動化
+### 【ポケモンEm】トレーナーヒルを利用したゴージャスボール自動回収
 
 [原文](<https://dokudenpa.hatenablog.jp/entry/2024/02/21/070423>)
 
 - 首次发现：2026-12-06；来源博客：dokudenpa.hatenablog.jp。
 - 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2024-02-21T07:04:23+09:00；原站更新时间：2026-09-12T00:42:30+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
-### 強化四天王周回自動化
+### 【ポケモンFRLG】発売20周年記念！自動化を使用した令和式じまんシール集め
 
 [原文](<https://dokudenpa.hatenablog.jp/entry/2024/01/29/000603>)
 
 - 首次发现：2026-12-06；来源博客：dokudenpa.hatenablog.jp。
 - 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2024-01-29T00:06:03+09:00；原站更新时间：2026-09-12T00:41:42+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### 個体値列の進行度いじりながら初期seed検索できる奴
 
@@ -6016,7 +6045,7 @@
 [原文](<https://dokudenpa.hatenablog.jp/entry/GCAutoNX>)
 
 - 首次发现：2026-10-16；来源博客：dokudenpa.hatenablog.jp。
-- 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/FRLG_EGG_RNG; article-reference · https://dokudenpa.hatenablog.jp/entry/GCAutoNX; article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation。
+- 发现依据：article-reference · https://dokudenpa.hatenablog.jp/entry/FRLG_EGG_RNG; article-reference · https://dokudenpa.hatenablog.jp/entry/GCAutoNX; article-reference · https://dokudenpa.hatenablog.jp/entry/Gen3_Automation; article-reference · https://dokudenpa.hatenablog.jp/entry/Abra; article-reference · https://dokudenpa.hatenablog.jp/entry/Feebas; article-reference · https://dokudenpa.hatenablog.jp/entry/Friendship; article-reference · https://dokudenpa.hatenablog.jp/entry/HeartScale。
 - 原文发表元数据：2024-08-11T00:00:00+09:00；原站更新时间：2026-09-12T00:52:27+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
