@@ -403,6 +403,13 @@
     "discovered_at": "2026-10-16T06:21:46+00:00",
     "discovered_via": "https://b.hatena.ne.jp/q/%E5%9B%BA%E5%AE%9A%E4%B9%B1%E6%95%B0?mode=rss&target=title&sort=popular&users=1&date_range=all&safe=on"
   },
+  "https://tomoka-poke.hatenablog.com/": {
+    "name": "tomoka-poke.hatenablog.com",
+    "homepage": "https://tomoka-poke.hatenablog.com/",
+    "feed": "https://tomoka-poke.hatenablog.com/feed",
+    "discovered_at": "2026-12-12T14:49:24+00:00",
+    "discovered_via": "https://milk4724.hatenablog.com/entry/20251101/00000000"
+  },
   "https://tsukkakari.hatenadiary.org/": {
     "name": "tsukkakari.hatenadiary.org",
     "homepage": "https://tsukkakari.hatenadiary.org/",
