@@ -1,16 +1,113 @@
 [
   {
+    "title": "Gen4 孵化乱数ツール(TEST2)",
+    "url": "https://milk4724.hatenadiary.org/entry/20261214/1797231980",
+    "source": "milk4724.hatenadiary.org",
+    "published_raw": "2026-12-14T16:06:20+09:00",
+    "source_updated_raw": "2026-12-15T20:02:27+09:00",
+    "discovered_on": "2026-12-15",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
+    "discovered_via": [
+      {
+        "channel": "blog-feed",
+        "url": "https://milk4724.hatenadiary.org/feed"
+      }
+    ],
+    "review_status": "pending",
+    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+  },
+  {
+    "title": "http://d.hatena.ne.jp/buster_poke/20130516",
+    "url": "https://d.hatena.ne.jp/buster_poke/20130516",
+    "source": "d.hatena.ne.jp",
+    "published_raw": "",
+    "source_updated_raw": "",
+    "discovered_on": "2026-12-15",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
+    "discovered_via": [
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020302/1368499647"
+      }
+    ],
+    "review_status": "pending",
+    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+  },
+  {
+    "title": "ＸＤ乱数メモＴＯＰ",
+    "url": "https://d.hatena.ne.jp/buster_poke/20030101",
+    "source": "d.hatena.ne.jp",
+    "published_raw": "",
+    "source_updated_raw": "",
+    "discovered_on": "2026-12-15",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
+    "discovered_via": [
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20030102/1394557182"
+      }
+    ],
+    "review_status": "pending",
+    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+  },
+  {
+    "title": "徘徊ラティ編",
+    "url": "https://d.hatena.ne.jp/buster_poke/20020303",
+    "source": "d.hatena.ne.jp",
+    "published_raw": "",
+    "source_updated_raw": "",
+    "discovered_on": "2026-12-15",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
+    "discovered_via": [
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453"
+      }
+    ],
+    "review_status": "pending",
+    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+  },
+  {
+    "title": "ＢＶ保存法編",
+    "url": "https://d.hatena.ne.jp/buster_poke/20020302",
+    "source": "d.hatena.ne.jp",
+    "published_raw": "",
+    "source_updated_raw": "",
+    "discovered_on": "2026-12-15",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
+    "discovered_via": [
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020303/1368510957"
+      }
+    ],
+    "review_status": "pending",
+    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+  },
+  {
     "title": "３ｇ捕獲要員のすゝめ",
     "url": "https://d.hatena.ne.jp/buster_poke/20020401",
     "source": "d.hatena.ne.jp",
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-12-14",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
         "url": "https://buster-poke.hatenablog.com/entry/20020201/1368100107"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453"
       }
     ],
     "review_status": "pending",
@@ -23,11 +120,19 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-12-14",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
         "url": "https://buster-poke.hatenablog.com/entry/20020201/1368100107"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020302/1368499647"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020303/1368510957"
       }
     ],
     "review_status": "pending",
@@ -133,7 +238,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-12-14",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -146,6 +251,18 @@
       {
         "channel": "article-reference",
         "url": "https://buster-poke.hatenablog.com/entry/20020204/1373114742"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020205/1384072454"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020206/1402559144"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453"
       }
     ],
     "review_status": "pending",
@@ -229,7 +346,12 @@
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "仅标题线索；语言、主题、作者和日期待核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "last_error": {
+      "at": "2026-12-15T19:33:27+00:00",
+      "message": "ValueError: redirected to a non-article page"
+    }
   },
   {
     "title": "ＦＲＬＧ乱数トップページ",
@@ -238,7 +360,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-12-14",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -259,17 +381,26 @@
       {
         "channel": "article-reference",
         "url": "https://buster-poke.hatenablog.com/entry/20020201/1368100107"
+      },
+      {
+        "channel": "article-reference",
+        "url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453"
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "仅标题线索；语言、主题、作者和日期待核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "last_error": {
+      "at": "2026-12-15T19:33:27+00:00",
+      "message": "ValueError: redirected to a non-article page"
+    }
   },
   {
     "title": "ＸＤ乱数メモ 乱数調整解説",
     "url": "https://buster-poke.hatenablog.com/entry/20030102/1394557182",
     "source": "buster-poke.hatenablog.com",
-    "published_raw": "",
-    "source_updated_raw": "",
+    "published_raw": "2003-01-02T01:59:42+09:00",
+    "source_updated_raw": "2003-01-01T16:59:42+09:00",
     "discovered_on": "2026-12-14",
     "last_seen_at": "2026-12-14T14:08:34+00:00",
     "discovered_via": [
@@ -279,14 +410,17 @@
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "verified_at": "2026-12-15T19:33:27+00:00",
+    "final_url": "https://buster-poke.hatenablog.com/entry/20030102/1394557182"
   },
   {
     "title": "Ｅｍ乱数 固定・野生・徘徊（徘徊ラティ編）",
     "url": "https://buster-poke.hatenablog.com/entry/20020303/1368510957",
     "source": "buster-poke.hatenablog.com",
-    "published_raw": "",
-    "source_updated_raw": "",
+    "published_raw": "2002-03-03T14:55:57+09:00",
+    "source_updated_raw": "2002-03-03T05:55:57+09:00",
     "discovered_on": "2026-12-14",
     "last_seen_at": "2026-12-14T14:08:34+00:00",
     "discovered_via": [
@@ -296,14 +430,17 @@
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "verified_at": "2026-12-15T19:33:27+00:00",
+    "final_url": "https://buster-poke.hatenablog.com/entry/20020303/1368510957"
   },
   {
     "title": "Ｅｍ乱数 固定・野生・徘徊（ＢＶ保存法編）",
     "url": "https://buster-poke.hatenablog.com/entry/20020302/1368499647",
     "source": "buster-poke.hatenablog.com",
-    "published_raw": "",
-    "source_updated_raw": "",
+    "published_raw": "2002-03-02T11:47:27+09:00",
+    "source_updated_raw": "2002-03-02T02:47:27+09:00",
     "discovered_on": "2026-12-14",
     "last_seen_at": "2026-12-14T14:08:34+00:00",
     "discovered_via": [
@@ -313,14 +450,17 @@
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "verified_at": "2026-12-15T19:33:27+00:00",
+    "final_url": "https://buster-poke.hatenablog.com/entry/20020302/1368499647"
   },
   {
     "title": "Ｅｍ乱数 固定・野生・徘徊（トップページ）",
     "url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453",
     "source": "buster-poke.hatenablog.com",
-    "published_raw": "",
-    "source_updated_raw": "",
+    "published_raw": "2002-03-01T11:27:33+09:00",
+    "source_updated_raw": "2002-03-01T02:27:33+09:00",
     "discovered_on": "2026-12-14",
     "last_seen_at": "2026-12-14T14:08:34+00:00",
     "discovered_via": [
@@ -330,14 +470,17 @@
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "verified_at": "2026-12-15T19:33:27+00:00",
+    "final_url": "https://buster-poke.hatenablog.com/entry/20020301/1368498453"
   },
   {
     "title": "ＲＳ乱数 ＲＳ乱数 固定・野生（メソッド４乱数編）",
     "url": "https://buster-poke.hatenablog.com/entry/20020206/1402559144",
     "source": "buster-poke.hatenablog.com",
-    "published_raw": "",
-    "source_updated_raw": "",
+    "published_raw": "2002-02-06T16:45:44+09:00",
+    "source_updated_raw": "2002-02-06T07:45:44+09:00",
     "discovered_on": "2026-12-14",
     "last_seen_at": "2026-12-14T14:08:34+00:00",
     "discovered_via": [
@@ -347,14 +490,17 @@
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "verified_at": "2026-12-15T19:33:27+00:00",
+    "final_url": "https://buster-poke.hatenablog.com/entry/20020206/1402559144"
   },
   {
     "title": "ＲＳ乱数 固定・野生（総集編）",
     "url": "https://buster-poke.hatenablog.com/entry/20020205/1384072454",
     "source": "buster-poke.hatenablog.com",
-    "published_raw": "",
-    "source_updated_raw": "",
+    "published_raw": "2002-02-05T17:34:14+09:00",
+    "source_updated_raw": "2002-02-05T08:34:14+09:00",
     "discovered_on": "2026-12-14",
     "last_seen_at": "2026-12-14T14:08:34+00:00",
     "discovered_via": [
@@ -364,7 +510,10 @@
       }
     ],
     "review_status": "pending",
-    "verification": "仅标题线索；语言、主题、作者和日期待核实"
+    "verification": "已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
+    "verified_at": "2026-12-15T19:33:27+00:00",
+    "final_url": "https://buster-poke.hatenablog.com/entry/20020205/1384072454"
   },
   {
     "title": "ＲＳ乱数 固定・野生（電池有り乱数編）",
@@ -533,7 +682,7 @@
     "published_raw": "2026-12-13T13:12:27+09:00",
     "source_updated_raw": "2026-12-13T19:58:41+09:00",
     "discovered_on": "2026-12-13",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -734,7 +883,7 @@
     "published_raw": "2026-12-10T23:20:05+09:00",
     "source_updated_raw": "2026-12-10T23:40:36+09:00",
     "discovered_on": "2026-12-11",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -1715,7 +1864,7 @@
     "published_raw": "2026-01-20T00:30:37+09:00",
     "source_updated_raw": "2026-09-24T22:38:03+09:00",
     "discovered_on": "2026-12-05",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -1743,7 +1892,7 @@
     "published_raw": "2026-01-11T18:21:06+09:00",
     "source_updated_raw": "2026-01-11T18:21:06+09:00",
     "discovered_on": "2026-12-05",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -1771,7 +1920,7 @@
     "published_raw": "2025-07-21T12:16:34+09:00",
     "source_updated_raw": "2025-12-21T11:06:27+09:00",
     "discovered_on": "2026-12-05",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -1803,7 +1952,7 @@
     "published_raw": "2024-10-24T02:06:08+09:00",
     "source_updated_raw": "2024-10-24T02:06:08+09:00",
     "discovered_on": "2026-12-05",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -1827,7 +1976,7 @@
     "published_raw": "2024-09-16T14:36:01+09:00",
     "source_updated_raw": "2024-09-17T03:22:35+09:00",
     "discovered_on": "2026-12-05",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -1851,7 +2000,7 @@
     "published_raw": "2024-09-15T13:58:02+09:00",
     "source_updated_raw": "2024-09-17T00:32:57+09:00",
     "discovered_on": "2026-12-05",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -1941,7 +2090,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-12-04",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -2229,7 +2378,7 @@
     "published_raw": "2025-12-21T14:11:13+09:00",
     "source_updated_raw": "2025-12-21T14:24:03+09:00",
     "discovered_on": "2026-12-04",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -3522,9 +3671,9 @@
     ],
     "review_status": "pending",
     "verification": "仅标题线索；语言、主题、作者和日期待核实",
-    "last_attempt_at": "2026-12-06T07:36:15+00:00",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
     "last_error": {
-      "at": "2026-12-06T07:36:15+00:00",
+      "at": "2026-12-15T19:33:27+00:00",
       "message": "HTTPError: HTTP Error 404: Not Found"
     }
   },
@@ -3604,9 +3753,9 @@
     ],
     "review_status": "pending",
     "verification": "仅标题线索；语言、主题、作者和日期待核实",
-    "last_attempt_at": "2026-12-06T07:36:15+00:00",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
     "last_error": {
-      "at": "2026-12-06T07:36:15+00:00",
+      "at": "2026-12-15T19:33:27+00:00",
       "message": "HTTPError: HTTP Error 404: Not Found"
     }
   },
@@ -4125,7 +4274,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-11-21",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -4395,9 +4544,9 @@
     ],
     "review_status": "pending",
     "verification": "仅标题线索；语言、主题、作者和日期待核实",
-    "last_attempt_at": "2026-12-06T07:36:15+00:00",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
     "last_error": {
-      "at": "2026-12-06T07:36:15+00:00",
+      "at": "2026-12-15T19:33:27+00:00",
       "message": "HTTPError: HTTP Error 404: Not Found"
     }
   },
@@ -4496,7 +4645,7 @@
     "published_raw": "2010-09-29T22:21:57+09:00",
     "source_updated_raw": "2010-09-29T13:21:57+09:00",
     "discovered_on": "2026-11-18",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -5008,7 +5157,7 @@
     "published_raw": "2026-08-10T12:31:39+09:00",
     "source_updated_raw": "2026-09-07T22:11:37+09:00",
     "discovered_on": "2026-11-12",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -5277,7 +5426,7 @@
     "published_raw": "2024-04-15T23:52:43+09:00",
     "source_updated_raw": "2024-09-09T00:04:58+09:00",
     "discovered_on": "2026-11-11",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -5808,7 +5957,7 @@
     "published_raw": "2013-04-27T00:00:01+09:00",
     "source_updated_raw": "2013-04-26T15:00:01+09:00",
     "discovered_on": "2026-11-08",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -7838,7 +7987,7 @@
     "published_raw": "2021-11-13T00:00:00+09:00",
     "source_updated_raw": "2026-08-24T12:31:55+09:00",
     "discovered_on": "2026-10-31",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -7890,7 +8039,7 @@
     "published_raw": "2021-10-25T00:00:00+09:00",
     "source_updated_raw": "2026-08-14T13:03:03+09:00",
     "discovered_on": "2026-10-31",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -8126,7 +8275,7 @@
     "published_raw": "2026-09-23T00:35:16+09:00",
     "source_updated_raw": "2026-09-24T22:25:09+09:00",
     "discovered_on": "2026-10-30",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -8159,7 +8308,7 @@
     "published_raw": "2026-03-15T02:19:34+09:00",
     "source_updated_raw": "2026-03-15T17:00:51+09:00",
     "discovered_on": "2026-10-30",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -8192,7 +8341,7 @@
     "published_raw": "2024-11-04T17:38:53+09:00",
     "source_updated_raw": "2024-11-05T00:32:40+09:00",
     "discovered_on": "2026-10-30",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -8213,7 +8362,7 @@
     "published_raw": "2014-07-07T19:26:39+09:00",
     "source_updated_raw": "2014-07-07T10:26:39+09:00",
     "discovered_on": "2026-10-30",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -8234,7 +8383,7 @@
     "published_raw": "2014-07-07T20:59:08+09:00",
     "source_updated_raw": "2014-07-07T11:59:08+09:00",
     "discovered_on": "2026-10-30",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -8255,7 +8404,7 @@
     "published_raw": "2013-08-28T23:56:02+09:00",
     "source_updated_raw": "2013-08-28T14:56:02+09:00",
     "discovered_on": "2026-10-30",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -8276,7 +8425,7 @@
     "published_raw": "2013-05-05T20:20:13+09:00",
     "source_updated_raw": "2013-05-05T11:20:13+09:00",
     "discovered_on": "2026-10-30",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -8691,7 +8840,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-29",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -8828,7 +8977,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -8862,7 +9011,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -9148,7 +9297,7 @@
     "published_raw": "2025-11-30T00:00:00+09:00",
     "source_updated_raw": "2026-02-24T16:06:51+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -9248,7 +9397,7 @@
     "published_raw": "2025-06-16T00:00:00+09:00",
     "source_updated_raw": "2025-12-25T11:47:59+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -9312,7 +9461,7 @@
     "published_raw": "2025-11-22T00:00:00+09:00",
     "source_updated_raw": "2026-10-05T00:55:37+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -9864,7 +10013,7 @@
     "published_raw": "2023-12-03T00:00:00+09:00",
     "source_updated_raw": "2026-09-25T18:44:02+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -9912,7 +10061,7 @@
     "published_raw": "2022-03-26T00:00:00+09:00",
     "source_updated_raw": "2026-05-03T11:50:57+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10012,7 +10161,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10034,7 +10183,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10056,7 +10205,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10078,7 +10227,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10100,7 +10249,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10126,7 +10275,7 @@
     "published_raw": "2020-12-07T00:04:01+09:00",
     "source_updated_raw": "2020-12-06T15:04:01+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -10150,7 +10299,7 @@
     "published_raw": "2020-10-15T11:10:10+09:00",
     "source_updated_raw": "2020-10-15T02:10:10+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -10348,7 +10497,7 @@
     "published_raw": "2008-11-16T00:00:00+09:00",
     "source_updated_raw": "2008-11-15T15:00:00+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10390,7 +10539,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10416,7 +10565,7 @@
     "published_raw": "2017-12-22T17:33:55+09:00",
     "source_updated_raw": "2017-12-22T08:33:55+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10445,7 +10594,7 @@
     "published_raw": "2012-11-18T21:25:21+09:00",
     "source_updated_raw": "2012-11-18T12:25:21+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10475,7 +10624,7 @@
     "published_raw": "2010-03-07T09:21:28+09:00",
     "source_updated_raw": "2010-03-07T00:21:28+09:00",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -10531,9 +10680,9 @@
     ],
     "review_status": "pending",
     "verification": "仅标题线索；语言、主题、作者和日期待核实",
-    "last_attempt_at": "2026-12-06T07:36:15+00:00",
+    "last_attempt_at": "2026-12-15T19:33:27+00:00",
     "last_error": {
-      "at": "2026-12-06T07:36:15+00:00",
+      "at": "2026-12-15T19:33:27+00:00",
       "message": "ValueError: redirected to a non-article page"
     }
   },
@@ -10544,7 +10693,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-27",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -11706,7 +11855,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-21",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -12733,7 +12882,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-18",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -12758,7 +12907,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-18",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -12780,7 +12929,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-18",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -12802,7 +12951,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-18",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -12890,7 +13039,7 @@
     "published_raw": "2017-01-03T23:30:29+09:00",
     "source_updated_raw": "2017-01-03T14:30:29+09:00",
     "discovered_on": "2026-10-17",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -12981,7 +13130,7 @@
     "published_raw": "2025-09-13T00:00:00+09:00",
     "source_updated_raw": "2026-11-11T17:41:07+09:00",
     "discovered_on": "2026-10-17",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -13274,7 +13423,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -13388,7 +13537,7 @@
     "published_raw": "2500-12-31T00:00:00+09:00",
     "source_updated_raw": "2019-04-26T05:36:59+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -13425,7 +13574,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -13446,7 +13595,7 @@
     "published_raw": "2019-10-15T16:50:13+09:00",
     "source_updated_raw": "2019-10-15T07:50:13+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -13471,7 +13620,7 @@
     "published_raw": "2019-04-23T23:31:37+09:00",
     "source_updated_raw": "2019-04-23T14:31:37+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -13492,7 +13641,7 @@
     "published_raw": "2018-10-03T09:58:25+09:00",
     "source_updated_raw": "2018-10-03T00:58:25+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -13513,7 +13662,7 @@
     "published_raw": "2018-10-03T00:32:15+09:00",
     "source_updated_raw": "2018-10-02T15:32:15+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -13534,7 +13683,7 @@
     "published_raw": "2018-07-11T01:00:26+09:00",
     "source_updated_raw": "2018-07-10T16:00:26+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-12T14:49:24+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -13555,7 +13704,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-18T07:29:53+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -13572,7 +13721,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -13749,7 +13898,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -13771,7 +13920,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -13789,7 +13938,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -13807,7 +13956,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -13912,7 +14061,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -14189,7 +14338,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -14285,7 +14434,7 @@
     "published_raw": "2017-12-19T00:00:25+09:00",
     "source_updated_raw": "2017-12-18T15:00:25+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14310,7 +14459,7 @@
     "published_raw": "2017-12-11T00:00:46+09:00",
     "source_updated_raw": "2017-12-10T15:00:46+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14335,7 +14484,7 @@
     "published_raw": "2017-12-09T06:05:16+09:00",
     "source_updated_raw": "2017-12-08T21:05:16+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14364,7 +14513,7 @@
     "published_raw": "2016-12-07T11:54:10+09:00",
     "source_updated_raw": "2016-12-07T02:54:10+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14389,7 +14538,7 @@
     "published_raw": "2014-11-05T21:18:13+09:00",
     "source_updated_raw": "2014-11-05T12:18:13+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14448,7 +14597,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -14466,7 +14615,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -14483,7 +14632,7 @@
     "published_raw": "2026-03-31T03:42:27+09:00",
     "source_updated_raw": "2026-03-31T03:54:26+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14670,7 +14819,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -14695,7 +14844,7 @@
     "published_raw": "9999-12-31T23:59:00+09:00",
     "source_updated_raw": "2025-11-01T11:09:28+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14716,7 +14865,7 @@
     "published_raw": "9999-01-09T00:00:00+09:00",
     "source_updated_raw": "2025-06-26T07:29:35+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14737,7 +14886,7 @@
     "published_raw": "9999-01-07T00:00:00+09:00",
     "source_updated_raw": "2024-01-24T20:16:53+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14758,7 +14907,7 @@
     "published_raw": "9999-01-05T00:00:00+09:00",
     "source_updated_raw": "2024-08-16T20:40:03+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14779,7 +14928,7 @@
     "published_raw": "9999-01-04T00:00:00+09:00",
     "source_updated_raw": "2024-11-28T18:57:37+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14800,7 +14949,7 @@
     "published_raw": "2026-06-18T22:51:09+09:00",
     "source_updated_raw": "2026-06-19T09:42:07+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14821,7 +14970,7 @@
     "published_raw": "2026-05-09T18:17:09+09:00",
     "source_updated_raw": "2026-05-09T18:17:09+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14842,7 +14991,7 @@
     "published_raw": "2026-03-06T22:17:25+09:00",
     "source_updated_raw": "2026-03-12T19:08:19+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14884,7 +15033,7 @@
     "published_raw": "2025-09-13T13:49:58+09:00",
     "source_updated_raw": "2025-09-13T13:49:58+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14905,7 +15054,7 @@
     "published_raw": "2024-11-28T00:00:00+09:00",
     "source_updated_raw": "2024-11-28T19:08:36+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14926,7 +15075,7 @@
     "published_raw": "2024-10-13T00:00:00+09:00",
     "source_updated_raw": "2025-06-29T11:54:08+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14947,7 +15096,7 @@
     "published_raw": "2024-10-12T00:00:00+09:00",
     "source_updated_raw": "2024-11-04T13:39:16+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14968,7 +15117,7 @@
     "published_raw": "2024-07-11T00:00:00+09:00",
     "source_updated_raw": "2026-01-03T16:48:18+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -14989,7 +15138,7 @@
     "published_raw": "2024-07-10T00:00:00+09:00",
     "source_updated_raw": "2026-01-03T16:44:46+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -15014,7 +15163,7 @@
     "published_raw": "2024-05-25T00:00:00+09:00",
     "source_updated_raw": "2026-01-03T16:46:50+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -15413,7 +15562,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -15435,7 +15584,7 @@
     "published_raw": "2012-06-24T00:00:00+09:00",
     "source_updated_raw": "2023-11-02T10:22:02+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -15688,7 +15837,7 @@
     "published_raw": "2026-09-29T00:00:00+09:00",
     "source_updated_raw": "2026-09-26T12:46:24+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -15752,7 +15901,7 @@
     "published_raw": "2026-08-14T00:00:00+09:00",
     "source_updated_raw": "2026-11-06T15:11:22+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -15820,7 +15969,7 @@
     "published_raw": "2026-06-23T00:00:00+09:00",
     "source_updated_raw": "2026-10-25T15:20:41+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -16064,7 +16213,7 @@
     "published_raw": "2026-05-10T00:00:00+09:00",
     "source_updated_raw": "2026-07-13T08:34:07+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -16264,7 +16413,7 @@
     "published_raw": "2026-03-06T00:00:00+09:00",
     "source_updated_raw": "2026-08-31T17:07:56+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16332,7 +16481,7 @@
     "published_raw": "2026-03-02T00:00:00+09:00",
     "source_updated_raw": "2026-08-31T17:08:04+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16400,7 +16549,7 @@
     "published_raw": "2026-02-01T00:00:00+09:00",
     "source_updated_raw": "2026-03-04T17:14:55+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16436,7 +16585,7 @@
     "published_raw": "2026-01-24T00:00:00+09:00",
     "source_updated_raw": "2026-08-11T20:54:21+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16616,7 +16765,7 @@
     "published_raw": "2025-12-27T00:00:00+09:00",
     "source_updated_raw": "2026-01-11T19:38:10+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -16656,7 +16805,7 @@
     "published_raw": "2025-11-11T00:00:00+09:00",
     "source_updated_raw": "2025-11-14T16:15:05+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16732,7 +16881,7 @@
     "published_raw": "2025-08-27T00:00:00+09:00",
     "source_updated_raw": "2026-10-16T17:41:41+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16852,7 +17001,7 @@
     "published_raw": "2024-07-11T00:00:00+09:00",
     "source_updated_raw": "2026-09-23T00:15:09+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16888,7 +17037,7 @@
     "published_raw": "2024-07-10T00:00:00+09:00",
     "source_updated_raw": "2026-09-23T00:09:21+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16928,7 +17077,7 @@
     "published_raw": "2024-04-11T00:00:00+09:00",
     "source_updated_raw": "2026-06-25T09:54:46+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -16964,7 +17113,7 @@
     "published_raw": "2024-04-09T00:00:00+09:00",
     "source_updated_raw": "2026-11-01T11:55:38+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17032,7 +17181,7 @@
     "published_raw": "2024-02-13T00:00:00+09:00",
     "source_updated_raw": "2026-08-11T20:51:26+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17064,7 +17213,7 @@
     "published_raw": "2024-02-12T00:00:00+09:00",
     "source_updated_raw": "2026-08-11T20:55:20+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17104,7 +17253,7 @@
     "published_raw": "2024-01-25T00:00:00+09:00",
     "source_updated_raw": "2026-02-25T17:03:15+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17160,7 +17309,7 @@
     "published_raw": "2024-01-06T00:00:00+09:00",
     "source_updated_raw": "2026-07-05T17:53:41+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17220,7 +17369,7 @@
     "published_raw": "2024-02-06T00:00:00+09:00",
     "source_updated_raw": "2026-09-21T22:13:26+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17252,7 +17401,7 @@
     "published_raw": "2023-10-08T00:00:00+09:00",
     "source_updated_raw": "2026-07-12T08:06:15+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17292,7 +17441,7 @@
     "published_raw": "2022-09-30T00:00:00+09:00",
     "source_updated_raw": "2026-01-27T14:13:58+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17328,7 +17477,7 @@
     "published_raw": "2022-09-29T00:00:00+09:00",
     "source_updated_raw": "2026-06-07T14:53:02+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17368,7 +17517,7 @@
     "published_raw": "2022-09-09T00:00:00+09:00",
     "source_updated_raw": "2026-07-05T20:54:13+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17412,7 +17561,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17434,7 +17583,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17460,7 +17609,7 @@
     "published_raw": "2021-11-08T00:00:00+09:00",
     "source_updated_raw": "2026-07-05T17:53:14+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17520,7 +17669,7 @@
     "published_raw": "2021-09-18T00:00:00+09:00",
     "source_updated_raw": "2026-07-03T12:15:25+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17548,7 +17697,7 @@
     "published_raw": "2019-09-09T00:00:00+09:00",
     "source_updated_raw": "2026-09-26T11:11:57+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17580,7 +17729,7 @@
     "published_raw": "2013-02-18T20:45:39+09:00",
     "source_updated_raw": "2026-09-23T23:18:06+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17604,7 +17753,7 @@
     "published_raw": "2012-10-13T00:00:00+09:00",
     "source_updated_raw": "2026-05-25T21:51:04+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -17640,7 +17789,7 @@
     "published_raw": "2024-12-05T00:00:00+09:00",
     "source_updated_raw": "2026-01-06T03:29:01+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -17721,7 +17870,7 @@
     "published_raw": "2024-01-20T00:00:00+09:00",
     "source_updated_raw": "2024-02-14T23:54:39+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -17792,7 +17941,7 @@
     "published_raw": "2009-09-16T00:00:01+09:00",
     "source_updated_raw": "2009-09-15T15:00:01+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -17819,7 +17968,7 @@
     "published_raw": "2020-04-01T14:22:23+09:00",
     "source_updated_raw": "2020-04-01T05:22:23+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -17853,7 +18002,7 @@
     "published_raw": "2020-03-03T00:53:18+09:00",
     "source_updated_raw": "2020-03-02T15:53:18+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -17885,7 +18034,7 @@
     "published_raw": "2020-02-01T18:43:55+09:00",
     "source_updated_raw": "2020-02-01T09:43:55+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -17913,7 +18062,7 @@
     "published_raw": "2019-12-07T19:02:36+09:00",
     "source_updated_raw": "2019-12-07T10:02:36+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -17937,7 +18086,7 @@
     "published_raw": "2019-10-10T17:33:39+09:00",
     "source_updated_raw": "2019-10-10T08:33:39+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -17973,7 +18122,7 @@
     "published_raw": "2019-10-04T14:06:01+09:00",
     "source_updated_raw": "2019-10-04T05:06:01+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18001,7 +18150,7 @@
     "published_raw": "2017-01-18T21:07:35+09:00",
     "source_updated_raw": "2017-01-18T12:07:35+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18037,7 +18186,7 @@
     "published_raw": "2016-12-21T20:23:36+09:00",
     "source_updated_raw": "2016-12-21T11:23:36+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18070,7 +18219,7 @@
     "published_raw": "2016-12-11T01:14:14+09:00",
     "source_updated_raw": "2016-12-10T16:14:14+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18098,7 +18247,7 @@
     "published_raw": "2014-04-01T21:33:50+09:00",
     "source_updated_raw": "2014-04-01T12:33:50+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18126,7 +18275,7 @@
     "published_raw": "2024-11-04T12:00:00+09:00",
     "source_updated_raw": "2024-11-04T13:32:37+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18154,7 +18303,7 @@
     "published_raw": "2024-09-09T23:59:00+09:00",
     "source_updated_raw": "2024-09-09T23:59:01+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18182,7 +18331,7 @@
     "published_raw": "2024-08-26T20:00:00+09:00",
     "source_updated_raw": "2024-08-27T10:13:25+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18218,7 +18367,7 @@
     "published_raw": "2024-06-04T19:58:02+09:00",
     "source_updated_raw": "2024-06-04T19:58:03+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18290,7 +18439,7 @@
     "published_raw": "2023-12-28T12:53:19+09:00",
     "source_updated_raw": "2023-12-28T12:57:45+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -18310,7 +18459,7 @@
     "published_raw": "2023-12-28T12:53:19+09:00",
     "source_updated_raw": "2023-12-28T12:57:45+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -18378,7 +18527,7 @@
     "published_raw": "2023-12-07T23:48:21+09:00",
     "source_updated_raw": "2023-12-19T08:29:04+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -18401,7 +18550,7 @@
     "published_raw": "2023-12-04T09:38:43+09:00",
     "source_updated_raw": "2023-12-19T08:29:27+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -18469,7 +18618,7 @@
     "published_raw": "2010-10-01T00:00:00+09:00",
     "source_updated_raw": "2010-09-30T15:00:00+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18494,7 +18643,7 @@
     "published_raw": "2021-01-02T20:00:00+09:00",
     "source_updated_raw": "2024-03-18T01:49:03+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18693,7 +18842,7 @@
     "published_raw": "2011-02-11T14:38:20+09:00",
     "source_updated_raw": "2011-02-11T05:38:20+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18717,7 +18866,7 @@
     "published_raw": "2011-02-07T23:46:20+09:00",
     "source_updated_raw": "2011-02-07T14:46:20+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18741,7 +18890,7 @@
     "published_raw": "2011-02-06T23:13:52+09:00",
     "source_updated_raw": "2011-02-06T14:13:52+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18765,7 +18914,7 @@
     "published_raw": "2011-02-04T22:38:34+09:00",
     "source_updated_raw": "2011-02-04T13:38:34+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18793,7 +18942,7 @@
     "published_raw": "2011-01-09T07:13:16+09:00",
     "source_updated_raw": "2011-01-08T22:13:16+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18817,7 +18966,7 @@
     "published_raw": "2021-12-05T21:09:40+09:00",
     "source_updated_raw": "2021-12-05T12:09:40+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -18837,7 +18986,7 @@
     "published_raw": "2024-03-02T17:11:04+09:00",
     "source_updated_raw": "2024-06-13T18:26:33+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18860,7 +19009,7 @@
     "published_raw": "2024-02-12T18:19:17+09:00",
     "source_updated_raw": "2026-03-24T18:15:35+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18883,7 +19032,7 @@
     "published_raw": "2024-01-11T15:34:47+09:00",
     "source_updated_raw": "2024-03-02T10:54:06+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18906,7 +19055,7 @@
     "published_raw": "2023-12-28T14:00:15+09:00",
     "source_updated_raw": "2024-02-12T15:38:52+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18929,7 +19078,7 @@
     "published_raw": "2023-12-18T00:00:00+09:00",
     "source_updated_raw": "2024-09-06T09:53:40+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-13T13:29:52+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -18960,7 +19109,7 @@
     "published_raw": "2022-12-02T11:08:43+09:00",
     "source_updated_raw": "2024-02-12T15:56:36+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -19102,7 +19251,7 @@
     "published_raw": "2025-12-05T23:52:15+09:00",
     "source_updated_raw": "2026-09-12T00:58:26+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -19141,7 +19290,7 @@
     "published_raw": "2024-05-05T00:00:00+09:00",
     "source_updated_raw": "2026-09-12T00:45:08+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-17T07:56:21+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -19160,7 +19309,7 @@
     "published_raw": "2024-03-16T19:52:46+09:00",
     "source_updated_raw": "2026-09-12T00:43:15+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-17T07:56:21+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -19202,7 +19351,7 @@
     "published_raw": "2024-06-28T00:00:00+09:00",
     "source_updated_raw": "2026-09-12T00:47:23+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -19226,7 +19375,7 @@
     "published_raw": "2024-06-29T00:00:00+09:00",
     "source_updated_raw": "2026-09-12T00:47:39+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-17T07:56:21+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -19318,7 +19467,7 @@
     "published_raw": "2024-08-11T00:00:00+09:00",
     "source_updated_raw": "2026-09-12T00:52:27+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -19440,7 +19589,7 @@
     "published_raw": "2024-05-26T20:28:32+09:00",
     "source_updated_raw": "2026-09-12T00:46:06+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-17T07:56:21+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -19502,7 +19651,7 @@
     "published_raw": "2024-04-07T20:30:57+09:00",
     "source_updated_raw": "2026-09-12T00:43:43+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-10T14:29:30+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -19549,7 +19698,7 @@
     "published_raw": "2010-05-04T14:05:56+09:00",
     "source_updated_raw": "2010-05-04T05:05:56+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -19573,7 +19722,7 @@
     "published_raw": "2010-04-15T08:28:13+09:00",
     "source_updated_raw": "2010-04-14T23:28:13+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -19598,7 +19747,7 @@
     "published_raw": "2010-04-12T23:48:48+09:00",
     "source_updated_raw": "2010-04-12T14:48:48+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -19618,7 +19767,7 @@
     "published_raw": "2013-12-17T23:50:58+09:00",
     "source_updated_raw": "2013-12-17T14:50:58+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -19638,7 +19787,7 @@
     "published_raw": "2013-07-25T18:17:14+09:00",
     "source_updated_raw": "2013-07-25T09:17:14+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -20251,7 +20400,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -20276,7 +20425,7 @@
     "published_raw": "",
     "source_updated_raw": "",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -20326,7 +20475,7 @@
     "published_raw": "2017-12-02T00:00:00+09:00",
     "source_updated_raw": "2017-12-01T15:01:40+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -20406,7 +20555,7 @@
     "published_raw": "2016-12-07T19:09:22+09:00",
     "source_updated_raw": "2016-12-07T10:09:22+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -20434,7 +20583,7 @@
     "published_raw": "2016-12-05T22:00:00+09:00",
     "source_updated_raw": "2016-12-05T13:00:04+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -20474,7 +20623,7 @@
     "published_raw": "2017-01-18T12:12:48+09:00",
     "source_updated_raw": "2017-01-18T03:12:48+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -20534,7 +20683,7 @@
     "published_raw": "2017-01-30T14:54:05+09:00",
     "source_updated_raw": "2017-01-30T05:54:05+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-feed",
@@ -20610,7 +20759,7 @@
     "published_raw": "2016-12-18T23:31:00+09:00",
     "source_updated_raw": "2016-12-18T14:31:00+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "bookmark-search",
@@ -20754,7 +20903,7 @@
     "published_raw": "2013-04-03T01:49:51+09:00",
     "source_updated_raw": "2013-04-02T16:49:51+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-12-14T14:08:34+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -20778,7 +20927,7 @@
     "published_raw": "2013-03-21T12:52:40+09:00",
     "source_updated_raw": "2013-03-21T03:52:40+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-22T06:49:58+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -20798,7 +20947,7 @@
     "published_raw": "2013-02-03T10:45:43+09:00",
     "source_updated_raw": "2013-02-03T01:45:43+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-22T06:49:58+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -20822,7 +20971,7 @@
     "published_raw": "2013-01-29T23:14:13+09:00",
     "source_updated_raw": "2013-01-29T14:14:13+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-22T06:49:58+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -20842,7 +20991,7 @@
     "published_raw": "2013-01-28T00:02:26+09:00",
     "source_updated_raw": "2013-01-27T15:02:26+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-22T06:49:58+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
@@ -20862,7 +21011,7 @@
     "published_raw": "2013-01-28T00:01:05+09:00",
     "source_updated_raw": "2013-01-27T15:01:05+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-22T06:49:58+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "article-reference",
@@ -20890,7 +21039,7 @@
     "published_raw": "2013-01-27T23:58:03+09:00",
     "source_updated_raw": "2013-01-27T14:58:03+09:00",
     "discovered_on": "2026-10-16",
-    "last_seen_at": "2026-11-22T06:49:58+00:00",
+    "last_seen_at": "2026-12-15T19:33:27+00:00",
     "discovered_via": [
       {
         "channel": "blog-archive",
