@@ -102,7 +102,9 @@
     "homepage": "https://d.hatena.ne.jp/milk4724/",
     "feed": "https://d.hatena.ne.jp/milk4724/rss",
     "discovered_at": "2026-12-18T05:25:23+00:00",
-    "discovered_via": "https://milk4724.hatenadiary.org/entry/20130829/1377713396"
+    "discovered_via": "https://milk4724.hatenadiary.org/entry/20130829/1377713396",
+    "enabled": false,
+    "migrated_to": "https://milk4724.hatenadiary.org/"
   },
   "https://d.hatena.ne.jp/oupo/": {
     "name": "d.hatena.ne.jp",
