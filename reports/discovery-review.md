@@ -1,13 +1,13 @@
 # Hatena 待审核更新清单
 
-抓取时间（UTC）：2026-12-19T05:14:46+00:00
+抓取时间（UTC）：2026-12-20T05:02:50+00:00
 
 > 自动发现的线索，尚未核实语言、主题、作者和日期。只有人工写入 articles.json 才会公开为资料卡。
 
-- 待审新来源：759；待审原文变化：7。
+- 待审新来源：769；待审原文变化：7。
 - 已收录 Hatena 原文：69；已有正文基线：69。首次基线不算修订。
 - 其他 362 条来源暂不监测正文修订（含其他网站、GitHub、YouTube、X）。
-- 本次请求：166/180；获取或解析失败：8。
+- 本次请求：167/180；获取或解析失败：6。
 - 发现通道：Hatena Bookmark 跨博客搜索（近期／历史热门）、博客 Feed、正文引用、轮换归档页。
 - 搜索索引、排名、Feed 留存和请求预算限制覆盖范围，不能穷尽整个平台；未抓到不代表没有更新。
 - 原站 updated、HTTP Last-Modified 与发现时间分别保留，均不冒充发表时间；书签日期只记索引时间。
@@ -16,27 +16,23 @@
 
 | 通道 | 成功请求 | 失败请求 |
 | --- | ---: | ---: |
-| blog-archive | 8 | 0 |
-| blog-feed | 23 | 1 |
+| blog-archive | 7 | 1 |
+| blog-feed | 24 | 0 |
 | bookmark-search | 16 | 0 |
-| candidate-verify | 5 | 7 |
+| candidate-verify | 7 | 5 |
 | revision | 69 | 0 |
 
-- [blog-feed](<https://d.hatena.ne.jp/spring_mao/rss>)：ValueError: redirect outside allowed public Hatena hosts
+- [blog-archive](<https://d.hatena.ne.jp/spring_mao/archive?page=1>)：ValueError: redirect outside allowed public Hatena hosts
 
-- [candidate-verify](<https://bzl.hatenablog.com/entry/2020/01/05/212130>)：ValueError: redirect outside allowed public Hatena hosts
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20211107/1636220447>)：HTTPError: HTTP Error 404: Not Found
 
-- [candidate-verify](<https://d.hatena.ne.jp/ayuzak/20070713>)：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130810>)：ValueError: redirected to a non-article page
 
-- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130205>)：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130905>)：ValueError: redirected to a non-article page
 
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20130829/1377713396>)：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20130904/1378260865>)：HTTPError: HTTP Error 404: Not Found
 
-- [candidate-verify](<https://d.hatena.ne.jp/milk4724/20130830/1377713396>)：HTTPError: HTTP Error 404: Not Found
-
-- [candidate-verify](<https://milk4724.hatenadiary.org/entry/2021/09/07/214034>)：HTTPError: HTTP Error 404: Not Found
-
-- [candidate-verify](<https://milk4724.hatenadiary.org/entry/2021/10/14/131539>)：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenadiary.org/entry/20130920/1379613201>)：HTTPError: HTTP Error 404: Not Found
 
 ### 尚未恢复的获取问题（含之前轮次）
 
@@ -45,7 +41,8 @@
 - [blog-feed](<https://d.hatena.ne.jp/spring_mao/>) · 2026-12-19T05:14:46+00:00：redirect outside allowed public Hatena hosts
 - [blog-archive](<https://bzl.hatenablog.com/>) · 2026-10-27T01:49:16+00:00：robots.txt unavailable: redirect outside allowed public Hatena hosts
 - [blog-archive](<https://sina-poke.hatenablog.com/>) · 2026-10-27T01:49:16+00:00：HTTP Error 404: Not Found
-- [blog-archive](<https://d.hatena.ne.jp/spring_mao/>) · 2026-12-14T14:08:34+00:00：redirect outside allowed public Hatena hosts
+- [blog-archive](<https://d.hatena.ne.jp/spring_mao/>) · 2026-12-20T05:02:50+00:00：redirect outside allowed public Hatena hosts
+- [candidate-verify](<https://milk4724.hatenadiary.org/entry/20130920/1379613201>) · 2026-12-20T05:02:50+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://d.hatena.ne.jp/milk4724/20130830/1377713396>) · 2026-12-19T05:14:46+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130516>) · 2026-12-17T05:53:51+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20030101>) · 2026-12-17T05:53:51+00:00：ValueError: redirected to a non-article page
@@ -78,12 +75,12 @@
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20260502/00000000>) · 2026-12-16T11:45:03+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20250507/00000000>) · 2026-12-15T19:33:27+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20250503>) · 2026-12-16T11:45:03+00:00：HTTPError: HTTP Error 404: Not Found
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20130904/1378260865>) · 2026-12-11T15:08:36+00:00：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20130904/1378260865>) · 2026-12-20T05:02:50+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20120825/1345888765>) · 2026-12-13T13:29:52+00:00：HTTPError: HTTP Error 404: Not Found
-- [candidate-verify](<https://milk4724.hatenablog.com/entry/20211107/1636220447>) · 2026-12-10T14:29:30+00:00：HTTPError: HTTP Error 404: Not Found
+- [candidate-verify](<https://milk4724.hatenablog.com/entry/20211107/1636220447>) · 2026-12-20T05:02:50+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20130920/1379613201>) · 2026-12-17T05:53:51+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20131224>) · 2026-12-12T14:49:24+00:00：ValueError: redirected to a non-article page
-- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130810>) · 2026-12-11T15:08:36+00:00：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130810>) · 2026-12-20T05:02:50+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220501/1651390812>) · 2026-12-12T14:49:24+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenadiary.org/entry/2021/10/14/131539>) · 2026-12-19T05:14:46+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenadiary.org/entry/2021/09/07/214034>) · 2026-12-19T05:14:46+00:00：HTTPError: HTTP Error 404: Not Found
@@ -99,7 +96,7 @@
 - [candidate-verify](<https://d.hatena.ne.jp/ayuzak/20070713>) · 2026-12-19T05:14:46+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20140518>) · 2026-12-14T14:08:34+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20140219>) · 2026-12-12T14:49:24+00:00：ValueError: redirected to a non-article page
-- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130905>) · 2026-12-11T15:08:36+00:00：ValueError: redirected to a non-article page
+- [candidate-verify](<https://d.hatena.ne.jp/buster_poke/20130905>) · 2026-12-20T05:02:50+00:00：ValueError: redirected to a non-article page
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220505/1651395351>) · 2026-12-14T14:08:34+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://milk4724.hatenablog.com/entry/20220326/1648221467>) · 2026-12-11T15:08:36+00:00：HTTPError: HTTP Error 404: Not Found
 - [candidate-verify](<https://bzl.hatenablog.com/entry/2020/01/05/212130>) · 2026-12-19T05:14:46+00:00：ValueError: redirect outside allowed public Hatena hosts
@@ -110,7 +107,7 @@
 
 [原文](<https://e52301147.hatenablog.com/entry/2023/03/09/183606>)
 
-- 首次检测：2026-10-31T05:43:22+00:00；最近确认：2026-12-19T05:14:46+00:00。
+- 首次检测：2026-10-31T05:43:22+00:00；最近确认：2026-12-20T05:02:50+00:00。
 - 变化字段：body_sha256, links_sha256, source_updated_raw；段落增／删 0/2。
 - 正文链接增／删 0/5；图片等媒体地址增／删 0/0。
 - 标题：日本版VCクリスタルでTID00000を狙う → 日本版VCクリスタルでTID00000を狙う。
@@ -149,7 +146,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20260922/00000000>)
 
-- 首次检测：2026-11-02T06:06:04+00:00；最近确认：2026-12-19T05:14:46+00:00。
+- 首次检测：2026-11-02T06:06:04+00:00；最近确认：2026-12-20T05:02:50+00:00。
 - 变化字段：body_sha256, media_sha256, source_updated_raw；段落增／删 19/1。
 - 正文链接增／删 0/0；图片等媒体地址增／删 1/0。
 - 标题：【ポケモンHGSS】赤いギャラドスの乱数調整 → 【ポケモンHGSS】赤いギャラドスの乱数調整。
@@ -162,7 +159,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20261012/00000000>)
 
-- 首次检测：2026-11-06T06:48:23+00:00；最近确认：2026-12-19T05:14:46+00:00。
+- 首次检测：2026-11-06T06:48:23+00:00；最近确认：2026-12-20T05:02:50+00:00。
 - 变化字段：body_sha256, source_updated_raw；段落增／删 1/1。
 - 正文链接增／删 0/0；图片等媒体地址增／删 0/0。
 - 标题：【ポケモンBW2】初心者向けの固定乱数(5genSearch-web使用版) → 【ポケモンBW2】初心者向けの固定乱数(5genSearch-web使用版)。
@@ -188,7 +185,7 @@
 
 [原文](<https://milk4724.hatenablog.com/entry/20260620/00000000>)
 
-- 首次检测：2026-11-15T06:33:55+00:00；最近确认：2026-12-19T05:14:46+00:00。
+- 首次检测：2026-11-15T06:33:55+00:00；最近确认：2026-12-20T05:02:50+00:00。
 - 变化字段：title, source_updated_raw；段落增／删 0/0。
 - 正文链接增／删 0/0；图片等媒体地址增／删 0/0。
 - 标题：【ポケモンSV】道具プリンター乱数調整ツール(Switch2対応・web版) → 道具プリンター乱数調整ツール (Switch 1/2 対応・web版)。
@@ -199,6 +196,96 @@
 
 
 ## 新来源候选
+
+### sina-poke.hatenablog.com
+
+[原文](<https://sina-poke.hatenablog.com/entry/2020/10/31/004455>)
+
+- 首次发现：2026-12-20；来源博客：sina-poke.hatenablog.com。
+- 发现依据：article-reference · https://milk4724.hatenadiary.org/entry/20220422/00000000; article-reference · https://milk4724.hatenadiary.org/entry/20220501/000000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### こちら
+
+[原文](<https://milk4724.hatenadiary.org/entry/20220505/1651395351>)
+
+- 首次发现：2026-12-20；来源博客：milk4724.hatenadiary.org。
+- 发现依据：article-reference · https://milk4724.hatenadiary.org/entry/20220501/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### https://milk4724.hatenadiary.org/entry/20220326/1648221467
+
+[原文](<https://milk4724.hatenadiary.org/entry/20220326/1648221467>)
+
+- 首次发现：2026-12-20；来源博客：milk4724.hatenadiary.org。
+- 发现依据：article-reference · https://milk4724.hatenadiary.org/entry/20220501/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### TSV特定
+
+[原文](<https://milk4724.hatenadiary.org/entry/20211113/00000000>)
+
+- 首次发现：2026-12-20；来源博客：milk4724.hatenadiary.org。
+- 发现依据：article-reference · https://milk4724.hatenadiary.org/entry/20220422/00000000。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### http://d.hatena.ne.jp/buster_poke/20140106
+
+[原文](<https://d.hatena.ne.jp/buster_poke/20140106>)
+
+- 首次发现：2026-12-20；来源博客：d.hatena.ne.jp。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### この記事
+
+[原文](<https://d.hatena.ne.jp/buster_poke/20011202>)
+
+- 首次发现：2026-12-20；来源博客：d.hatena.ne.jp。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20011203/1404880873。
+- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
+- 状态：仅标题线索；语言、主题、作者和日期待核实。
+
+### ＦＲＬＧ乱数 固定・野生（トップページ）
+
+[原文](<https://buster-poke.hatenablog.com/entry/20020101/1367995421>)
+
+- 首次发现：2026-12-20；来源博客：buster-poke.hatenablog.com。
+- 发现依据：blog-archive · https://buster-poke.hatenablog.com/archive?page=16。
+- 原文发表元数据：2002-01-01T15:43:41+09:00；原站更新时间：2002-01-01T06:43:41+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
+
+### ツール解説 RSIDRNGCHK
+
+[原文](<https://buster-poke.hatenablog.com/entry/20011203/1404880873>)
+
+- 首次发现：2026-12-20；来源博客：buster-poke.hatenablog.com。
+- 发现依据：blog-archive · https://buster-poke.hatenablog.com/archive?page=16。
+- 原文发表元数据：2001-12-03T13:41:13+09:00；原站更新时间：2001-12-03T04:41:13+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
+
+### ツール解説 RSIDRNG
+
+[原文](<https://buster-poke.hatenablog.com/entry/20011202/1404878728>)
+
+- 首次发现：2026-12-20；来源博客：buster-poke.hatenablog.com。
+- 发现依据：blog-archive · https://buster-poke.hatenablog.com/archive?page=16。
+- 原文发表元数据：2001-12-02T13:05:28+09:00；原站更新时间：2001-12-02T04:05:28+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
+
+### ツール解説 RNGReporter
+
+[原文](<https://buster-poke.hatenablog.com/entry/20011201/1404875270>)
+
+- 首次发现：2026-12-20；来源博客：buster-poke.hatenablog.com。
+- 发现依据：blog-archive · https://buster-poke.hatenablog.com/archive?page=16。
+- 原文发表元数据：2001-12-01T12:07:50+09:00；原站更新时间：2001-12-01T03:07:50+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### https://milk4724.hatenadiary.org/entry/20130920/1379613201
 
@@ -277,7 +364,7 @@
 [原文](<https://d.hatena.ne.jp/buster_poke/20020401>)
 
 - 首次发现：2026-12-14；来源博客：d.hatena.ne.jp。
-- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020201/1368100107; article-reference · https://buster-poke.hatenablog.com/entry/20020301/1368498453。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020201/1368100107; article-reference · https://buster-poke.hatenablog.com/entry/20020301/1368498453; article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -286,7 +373,7 @@
 [原文](<https://d.hatena.ne.jp/buster_poke/20020301>)
 
 - 首次发现：2026-12-14；来源博客：d.hatena.ne.jp。
-- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020201/1368100107; article-reference · https://buster-poke.hatenablog.com/entry/20020302/1368499647; article-reference · https://buster-poke.hatenablog.com/entry/20020303/1368510957。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020201/1368100107; article-reference · https://buster-poke.hatenablog.com/entry/20020302/1368499647; article-reference · https://buster-poke.hatenablog.com/entry/20020303/1368510957; article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -340,7 +427,7 @@
 [原文](<https://d.hatena.ne.jp/buster_poke/20020201>)
 
 - 首次发现：2026-12-14；来源博客：d.hatena.ne.jp。
-- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020202/1368103748; article-reference · https://buster-poke.hatenablog.com/entry/20020203/1368167350; article-reference · https://buster-poke.hatenablog.com/entry/20020204/1373114742; article-reference · https://buster-poke.hatenablog.com/entry/20020205/1384072454; article-reference · https://buster-poke.hatenablog.com/entry/20020206/1402559144; article-reference · https://buster-poke.hatenablog.com/entry/20020301/1368498453。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020202/1368103748; article-reference · https://buster-poke.hatenablog.com/entry/20020203/1368167350; article-reference · https://buster-poke.hatenablog.com/entry/20020204/1373114742; article-reference · https://buster-poke.hatenablog.com/entry/20020205/1384072454; article-reference · https://buster-poke.hatenablog.com/entry/20020206/1402559144; article-reference · https://buster-poke.hatenablog.com/entry/20020301/1368498453; article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -349,7 +436,7 @@
 [原文](<https://d.hatena.ne.jp/buster_poke/20020105>)
 
 - 首次发现：2026-12-14；来源博客：d.hatena.ne.jp。
-- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020104/1367997946; article-reference · https://buster-poke.hatenablog.com/entry/20020203/1368167350。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020104/1367997946; article-reference · https://buster-poke.hatenablog.com/entry/20020203/1368167350; article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -358,7 +445,7 @@
 [原文](<https://d.hatena.ne.jp/buster_poke/20020104>)
 
 - 首次发现：2026-12-14；来源博客：d.hatena.ne.jp。
-- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020103/1367991188; article-reference · https://buster-poke.hatenablog.com/entry/20020105/1368000909。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020103/1367991188; article-reference · https://buster-poke.hatenablog.com/entry/20020105/1368000909; article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -367,7 +454,7 @@
 [原文](<https://d.hatena.ne.jp/buster_poke/20020103>)
 
 - 首次发现：2026-12-14；来源博客：d.hatena.ne.jp。
-- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020102/1367987782; article-reference · https://buster-poke.hatenablog.com/entry/20020104/1367997946。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020102/1367987782; article-reference · https://buster-poke.hatenablog.com/entry/20020104/1367997946; article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -376,7 +463,7 @@
 [原文](<https://d.hatena.ne.jp/buster_poke/20020102>)
 
 - 首次发现：2026-12-14；来源博客：d.hatena.ne.jp。
-- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020103/1367991188。
+- 发现依据：article-reference · https://buster-poke.hatenablog.com/entry/20020103/1367991188; article-reference · https://buster-poke.hatenablog.com/entry/20020101/1367995421。
 - 原文发表元数据：尚未取得；原站更新时间：尚未取得。
 - 状态：仅标题线索；语言、主题、作者和日期待核实。
 
@@ -542,8 +629,6 @@
 - 原文发表元数据：2026-12-20T00:00:00+09:00；原站更新时间：2026-12-10T07:13:12+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实；原站使用未来日期，需查明真实发表时间。
 
-- **原站使用未来置顶日期，真实发表日期待核实。**
-
 ### 乱数調整用ツール
 
 [原文](<https://bowline-lab.hatenadiary.org/entry/20090120/1232382214>)
@@ -612,7 +697,7 @@
 [原文](<https://hope3gen.hatenablog.com/entry/2026/12/10/232005>)
 
 - 首次发现：2026-12-11；来源博客：hope3gen.hatenablog.com。
-- 发现依据：blog-feed · https://hope3gen.hatenablog.com/feed; article-reference · https://hope3gen.hatenablog.com/entry/2026/12/10/232005; blog-archive · https://hope3gen.hatenablog.com/archive?page=4。
+- 发现依据：blog-feed · https://hope3gen.hatenablog.com/feed; article-reference · https://hope3gen.hatenablog.com/entry/2026/12/10/232005; blog-archive · https://hope3gen.hatenablog.com/archive?page=4; blog-archive · https://hope3gen.hatenablog.com/archive?page=5。
 - 原文发表元数据：2026-12-10T23:20:05+09:00；原站更新时间：2026-12-10T23:40:36+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
@@ -2873,18 +2958,18 @@
 [原文](<https://milk4724.hatenadiary.org/entry/20220501/000000000>)
 
 - 首次发现：2026-10-31；来源博客：milk4724.hatenadiary.org。
-- 发现依据：blog-archive · https://milk4724.hatenadiary.org/archive?page=6。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 发现依据：blog-archive · https://milk4724.hatenadiary.org/archive?page=6; article-reference · https://milk4724.hatenadiary.org/entry/20220501/000000000。
+- 原文发表元数据：2022-05-01T00:00:00+09:00；原站更新时间：2026-01-03T16:47:16+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### 【第7世代乱数】PID孵化乱数検証
 
 [原文](<https://milk4724.hatenadiary.org/entry/20220501/00000000>)
 
 - 首次发现：2026-10-31；来源博客：milk4724.hatenadiary.org。
-- 发现依据：blog-archive · https://milk4724.hatenadiary.org/archive?page=6。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 发现依据：blog-archive · https://milk4724.hatenadiary.org/archive?page=6; article-reference · https://milk4724.hatenadiary.org/entry/20220501/00000000。
+- 原文发表元数据：2022-05-01T00:00:00+09:00；原站更新时间：2022-05-01T07:40:12+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### 【第7世代乱数】ポケモン USUM ベベノムの乱数調整の手引書
 
@@ -2892,8 +2977,8 @@
 
 - 首次发现：2026-10-31；来源博客：milk4724.hatenadiary.org。
 - 发现依据：blog-archive · https://milk4724.hatenadiary.org/archive?page=6。
-- 原文发表元数据：尚未取得；原站更新时间：尚未取得。
-- 状态：仅标题线索；语言、主题、作者和日期待核实。
+- 原文发表元数据：2022-04-22T00:00:00+09:00；原站更新时间：2025-08-21T00:49:51+09:00。
+- 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
 ### 【第7世代乱数】SM USUM 孵化乱数SM TSV孵化③
 
@@ -3242,7 +3327,7 @@
 [原文](<https://milk4724.hatenadiary.org/entry/20211025/00000000>)
 
 - 首次发现：2026-10-30；来源博客：milk4724.hatenadiary.org。
-- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231227/00000000; blog-archive · https://milk4724.hatenadiary.org/archive?page=6。
+- 发现依据：article-reference · https://milk4724.hatenablog.com/entry/20231227/00000000; blog-archive · https://milk4724.hatenadiary.org/archive?page=6; article-reference · https://milk4724.hatenadiary.org/entry/20220422/00000000。
 - 原文发表元数据：2021-10-25T00:00:00+09:00；原站更新时间：2025-08-02T16:35:22+09:00。
 - 状态：已获取原站正文与日期元数据；语言、相关性与技术结论仍待人工核实。
 
