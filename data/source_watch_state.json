@@ -2,7 +2,7 @@
   "version": 1,
   "pages": {
     "https://blastoise-x.hatenablog.com/entry/2014/08/08/HGSS%E6%8D%95%E7%8D%B2%E4%B9%B1%E6%95%B0": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -91,7 +91,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "HGSS捕獲乱数",
         "published_raw": "2014-08-08T20:12:53+09:00",
@@ -177,13 +177,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://blastoise-x.hatenablog.com/entry/2014/08/08/HGSS%E6%8D%95%E7%8D%B2%E4%B9%B1%E6%95%B0",
       "etag": "",
       "last_modified": ""
     },
     "https://blastoise-x.hatenablog.com/entry/2017/01/29/143804": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -346,7 +346,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【USM対応】第7世代固定シンボル乱数調整のすすめ",
         "published_raw": "2017-01-29T14:38:04+09:00",
@@ -506,13 +506,13 @@
           "9df073f82783143e62a24207cd35144fd5ca1e25454f8df431fbdaf6e059438a"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://blastoise-x.hatenablog.com/entry/2017/01/29/143804",
       "etag": "",
       "last_modified": ""
     },
     "https://blastoise-x.hatenablog.com/entry/method": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -623,7 +623,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "第三世代メソッドズレ",
         "published_raw": "2015-02-18T16:23:54+09:00",
@@ -731,13 +731,13 @@
           "cfb86e8423b5c824dc5f379b76429b8f68722f78d28e84d1750c0928969925d8"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://blastoise-x.hatenablog.com/entry/method",
       "etag": "",
       "last_modified": ""
     },
     "https://blastoise-x.hatenablog.com/entry/shiny-egg": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -797,7 +797,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "固定孵化ちょっと応用編",
         "published_raw": "2017-09-26T22:00:00+09:00",
@@ -854,13 +854,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://blastoise-x.hatenablog.com/entry/shiny-egg",
       "etag": "",
       "last_modified": ""
     },
     "https://dokudenpa.hatenablog.jp/entry/CoSeedSorter": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -1114,13 +1114,13 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンコロシアム】汎用乱数自動化プログラム『CoSeedSorter』",
         "published_raw": "2025-12-17T22:28:06+09:00",
-        "source_updated_raw": "2026-12-24T07:58:39+09:00",
-        "text_length": 10840,
-        "body_sha256": "7d28c0df06ed9c5c281c39a57efa81e42cdd5b7f58732cd653d442613a5bddf3",
+        "source_updated_raw": "2026-12-25T22:53:44+09:00",
+        "text_length": 10822,
+        "body_sha256": "a93159c00e5b0fc5d07c7f590b9e8853b7a089ffc74cba5972457b7139609e5e",
         "block_hashes": [
           "4088a069a771732ffed2dd3e4e7d74e08a1ce7d4ca1cecf59f9400a935dd1480",
           "92e971d01fbc7e8313243849e8e2cb5d42105a32a561d6e8616733b8900dd540",
@@ -1192,9 +1192,9 @@
           "f8798ded2ff49977eaaa9f08d73304db192917c65b14d2daf26f696265b18a00",
           "5069072d7b09eb215c9c6fd213192606672d5831b15b93d96423ee93d2c41fa1",
           "80c7ad2e1b3a5cc50750d594dcc49a6c8d3d73c896c9b31adc836a762b716653",
-          "6f48906d8c0af57f03b03518b3e6cffea9ac139b3c46b38a17f715f078ae1266",
+          "699ce1eb6f96e8baf4b00f3e352a3bde8996f7bb1fdf002eb40ad9e86dd8987d",
           "27afe91d193eb8bc4f88bcb06ad01ef3b866b71f409f05a5d2643a6d02704179",
-          "b42c561259e9052c09a0a3926502a8e5406f5ccccf5919d29b2798b078863003",
+          "56531fc69c23187e21d604052b5c842ba26bbe3d4f851eb29c7784bc404c4f92",
           "e495d2202023f96142e6c3c9b6af758e363fad79ad2322327087c6f9d01003d4",
           "4f324b6ca4daa013059d9e3bcc212fad0481a94ca35f9fe95c77795d0dca6eee",
           "557c97b993bf287700e4cba96c1d0f82046924b4d2e158deaceb421a3323221e",
@@ -1245,7 +1245,7 @@
           "fd708efbae6e0930bc5b30777bfd705df4d4a8962c03e13331a5e9cfd19a9a63",
           "b7ff84b65bc0df4c45927680fa5c6492912fea098f0de4a9818a0292b1a6d983",
           "4b1faa7ad774ff66f22945fed47098e94cbdb33c5e73c56a8806629fa453dd6e",
-          "98d41b02cf7ecf3b12b310063367a40d7215be8111d2328149ad3132f864eca7",
+          "e4435b73249713a387d2e1e3e7280ca8c4529298aabee7cf48a89610bb7c2a4d",
           "72030deb57ea1c841aa6ed5ffaa5676c099acaaf6e41d84cc34523cca006de7a",
           "ed91103b0e5be05d55eb74fdcf439773745a0f35f775d437c3b7822e5e904e31",
           "84eae94326eb727bbb658537ef33c7f787f0264cf4ce50fb6baddde93bb99b34",
@@ -1370,13 +1370,13 @@
           "e4ede3f36c48ea390b2ae754a903565cf6f4d17051a5cef9a91cb86e9d040edc"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://dokudenpa.hatenablog.jp/entry/CoSeedSorter",
       "etag": "",
       "last_modified": ""
     },
     "https://dokudenpa.hatenablog.jp/entry/FRLG_EGG_RNG": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -1591,19 +1591,19 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンFRLG】孵化乱数 徹底解説 ＆ 自動化",
         "published_raw": "2024-10-14T23:58:25+09:00",
-        "source_updated_raw": "2026-12-24T07:58:09+09:00",
-        "text_length": 8490,
-        "body_sha256": "3dfb30b9cba4939414caf80f65eb2abaee34639d4e502e6bd2dc0f881d896916",
+        "source_updated_raw": "2026-12-26T10:06:48+09:00",
+        "text_length": 8619,
+        "body_sha256": "539ab99ec509eaa7c7bf307eb9f21470102d37915dd7516e5ed04883e2f3d994",
         "block_hashes": [
           "da42e3f98a77dc3a8f20d0509e82bf3e05411040d7e2f772866b0727b196c6dc",
           "41ccf80e6223fc8db826dd3d0ce24083ee220417f8f5cd34d0b80b5451ef46a1",
-          "5e424aa91d81011578130531412220933a45787f54008a92bfc3aa88b24055dd",
+          "998b7ed3ae8b5aa5ef7fa2639fe2a45c7ad95e7eafc3e7fb1ad289f4c0abf9b1",
           "9bc38ab28cf232a5229f91940ac07b81134783eade2462abf8d7c544671d62c8",
-          "023f3e0844a7aa969039c0ecfa20b10fc3490092b63211fb91577d75911075d8",
+          "7146ca7b6d892ed69235945d1f1a30ee42d5de346418ee3b69e018b2e18a5635",
           "4a99da5de84cf0f43d621c2b9c634a6bfd3f8e2ced4e2d31e7852a6ae7a3c605",
           "be01e7fb36902806afdaf0c3abab748c9d99016b8a5ff908efda1aa17f252f12",
           "f2c561575068e219c0ec48ca5aa841557689aa1f937f574f39c9f19091be771d",
@@ -1653,7 +1653,7 @@
           "3a837f3cc3685edd067b63760596f3b30945a6ca02d0db44790ebddb9f3d2570",
           "355bbd9152f77a88040283e43153d6b416cb8f92cd53314677ec26d8937aeea9",
           "b6edb594241aa82f951ee78324b9b34bf664bf4fbcd76e45fc5b01eb456eaf29",
-          "c973d454bb81c83523ed8052657007cf5a95f33d35e4e6a1b0f01fbd2fcdbcab",
+          "9efd0f64751c194a17cc823aa50499ee57f81a8115d642317edda84c152c05e3",
           "d17d998f07e9b6110117872454aa263a8735045b69dd9e6fda8ecc32418b8dfe",
           "ae1a27e59b9466843296e737f832af5809ddd6040c58bfa7a28606e79abe8d1e",
           "d0c60be3748d1aece440ad0a565dc5ef6d1973b42a3c231011d3e9fd5e0f8205",
@@ -1675,7 +1675,7 @@
           "82b2f599a3d87d21ebd0525baa41cb914d4db73443feb722407c2770c4f72131",
           "7c4b786442804a85a28570573710e208334ce43a15f01a98b254a8737d6f6082",
           "7a28764d44621addea090adbf1ac40b20deff4f1cd43de066c2595f4dd114ab7",
-          "990046ebd251d278dad42b3327ebde41bcc7f2384d3b740b5c3b7af243c0d245",
+          "79cb9c73bb86fbb367e94fdf825658486542742404d1e874e121bfe9eb36a02e",
           "b0eadf5d7b66d592de5f0f784e16cd3de2933fa87ad134ccd166894b7aeb12ac",
           "7a65a868698b015d356dad3849524175b1acdd722f6ae9ea0c328ba557fd9dcb",
           "ce68a6e33f6415cc3237930ba3da6c424d84dade0cf8eb2d82a421bb35dd199c",
@@ -1695,6 +1695,7 @@
           "494f03af7b8c50755e9aa5898da42d3e92f6925fd575394235aa23054da3645e",
           "dfe15fa5c4f7e3acf8e633567de1d50702ecb411b163f9b4b6d84f7eb4879d3d",
           "6acd7df8a353414bc044fc28ed7747720add08812c146e7a0d60a3d54c5f5677",
+          "e208b03ed3fb5232b2417e58fd93d500a48f3ed1e319b63582ac2931aee0b876",
           "337f9bf7b8e6ed352efc43c3665759a698187f16c3bf5dced90d8b44452ec321",
           "9f01512e8691c61493b1f884aad05f03567f8318fa808bf4364c8190a2f78b38",
           "e0085deb8870961a2594277b31cc0800ab7e1d67c184c41a6980d2a060fda160",
@@ -1713,6 +1714,7 @@
           "3b67d6e13d17c974ab37cbede5523608946366ba1d44172bc71406cb6df53346",
           "7b36020b9790abc4021b22a95c276b8dfa8e20d2e3968236ed0e31feca3ab041",
           "8b179af1be60aacecaf367ae2ef85b5a8913ffc32315e30c0b2eccc4fa62f154",
+          "5cc059669850a2526599d33316ac6fb27f343a2aa051c4cc496aa0a4c97b810e",
           "b1d27a65cce6b059843655225ae2b76df8d8c4c72d2bf6ace92af095230a38b6",
           "af59d2f017231c7f20ee2b575a68a411fad190c2f2c768a04c56738c1ee34a8b",
           "b1caab5844c923dd23154e6cef8a493145c5b81774f8ea4e0f75b67a5515d2ef",
@@ -1721,11 +1723,13 @@
           "a9154ccc52c7d287917ffff6a347bc8ef764509af3b25ee9370e6fd56a713ea9",
           "666ef8ab7fffa7a55c1bb9812b2940b4ce1764a539094e0e44200e59be646e3c",
           "ed1465aa769cde887ed7200480c8cd091ce9aa92a9ebee41c2e575879ae87167",
+          "e901f7404c70bd55e6cd318a2c07e9bf46f64a544920d932ca8ec3dd62999151",
           "378b6fe34dc8e9a7eb914be3859b5f8f9eb2f0e508b8bdfdaff2a737beb3454f",
           "0d8619aae051ae343ea983e969d29b7bd7a618eb1b25a6c87c133c5e3ee25264",
           "3e2183f752482e8f5bd1d39d344f37278f8f2e8e6f1a99c7c281053960875a61",
           "af6a317a19810252131126b7019518d2d13b10ca3d1a77025fdad0802123c1d5",
           "792da0102f8573cc2aad0ecd339594d7e7e36b8dc6a4d49e01f8d128f32876d9",
+          "4e6bb7809ba60a3286f03abcd74def60a544ece1308e49a7b07d73d1e66846b1",
           "85502a9b1caecfecaaacded7e661f62c441587c5d516766b6dfc6031f69e8a53",
           "7227e12c5a1f239a9d3987ed6165e6b8d498abed09e06fd3af905b2f1a4714d8",
           "80362bbd9b51734b6e4d243d4738abc36ae9d46a9b9a5f8b0baaca1cc1dcb746",
@@ -1797,7 +1801,7 @@
           "737979045e41322b6db8ff67b0764b900378a6a9be03796e5879589e55e66b63",
           "258bcfdc2e28aa50e814d01ca19dc25d54d1ee4eef3b7b764d73c9b790a5e5ab"
         ],
-        "media_sha256": "17d731a99f098a2d47300fd62a3223bf94cbec29bc1832f481b85bae383798fb",
+        "media_sha256": "f24da4859ba67e3cb9ca75a7af33c135b245a4e40937397bcfcb2048857d696c",
         "media_hashes": [
           "75afce1f3d97b9a09918bde4f3a14bc25480e311f18c89132bc5994e76b76a31",
           "b97b23507a039188a78ff9b27e501c31b149a39a3b08fdc2dd47d4ac0ae37432",
@@ -1811,16 +1815,17 @@
           "44027f37e762254a9b024fc45ae2dd5771a42d4d147fbdfdb448883e8f3738b6",
           "1ef9b2e4964b144e15473b61612c1c297a3b420d3bee5a0d650c9415eed813c9",
           "1d9ee3962022a265056a3c654bb53460bf373a41ac4f563e5ea2cb35e652c827",
-          "1e3be5aa0f7de660c0227a4620cf30df671a22957da0f02c9ee5533bf2a71a9e"
+          "1e3be5aa0f7de660c0227a4620cf30df671a22957da0f02c9ee5533bf2a71a9e",
+          "2ec3f375c95ac638b8dad6875662390b7b0ec4cbec8ecd33508aeb620567bed6"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://dokudenpa.hatenablog.jp/entry/FRLG_EGG_RNG",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2023/03/09/183606": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -1893,7 +1898,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "日本版VCクリスタルでTID00000を狙う",
         "published_raw": "2023-03-09T18:36:06+09:00",
@@ -1956,13 +1961,13 @@
           "a4a5687419e01c325997cb61fb35b5791ffaa414cc5e0c9b52fdb57f5a2db415"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2023/03/09/183606",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2023/06/29/163847": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -2023,7 +2028,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "フレンドサファリ乱数(完全版)",
         "published_raw": "2023-06-29T16:38:47+09:00",
@@ -2081,13 +2086,13 @@
           "455f675364c1ef16e2af30a09a334567ccfbc6045f45d7bffe65911a1a0195f5"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2023/06/29/163847",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2023/12/05/000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -2253,7 +2258,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "VC青でファイヤーの状況再現をする（色違い・理想個体）",
         "published_raw": "2023-12-05T00:00:00+09:00",
@@ -2416,13 +2421,13 @@
           "5fa22c4a2cb5ca10dcd3760f4c2acf03f6efa8b6ffec5cd9e1f380c74cd0fb6e"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2023/12/05/000000",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2023/12/08/000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -2519,7 +2524,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "実機でのSOS乱数",
         "published_raw": "2023-12-08T00:00:00+09:00",
@@ -2613,13 +2618,13 @@
           "36e9f07763889987a893b1bee695eca121409a52b7964d489b5aa44294b8d813"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2023/12/08/000000",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/01/22/130240": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -2656,7 +2661,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "SV戦闘乱数 + 初期の不具合",
         "published_raw": "2024-01-22T13:02:40+09:00",
@@ -2690,13 +2695,13 @@
           "160da1a9e36f61454e10e480c20507adf71d8f11e8f3487082be08ce019b7ccd"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/01/22/130240",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/02/09/223006": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -2800,7 +2805,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "六世代乱数の基本的なやり方",
         "published_raw": "2024-02-09T22:30:06+09:00",
@@ -2901,13 +2906,13 @@
           "dc118f1c8e8679b41ca17b56af4fc2341d15d5afd5fa4f0bb1396f4adcf772d5"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/02/09/223006",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/03/18/160641": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -3000,7 +3005,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "BDSPCaptureRNGToolの使い方",
         "published_raw": "2024-03-18T16:06:41+09:00",
@@ -3090,13 +3095,13 @@
           "62d6ba011f8e91036310cbfeed9137c8da730bb8ddcbdd473a532e70a90b5357"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/03/18/160641",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/05/26/141530": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -3162,7 +3167,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "進化時瞬きを利用した野生乱数",
         "published_raw": "2024-05-26T14:15:30+09:00",
@@ -3225,13 +3230,13 @@
           "19a5453c64774b7052ead5c0667dbf151b19389f31cb19a5422a471017c10534"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/05/26/141530",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/07/31/072528": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -3271,7 +3276,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "すごいにじいろポロック乱数",
         "published_raw": "2024-07-31T07:25:28+09:00",
@@ -3308,13 +3313,13 @@
           "0e73e91467925052379bb0b90b6d18fde7d39a081a8d35d81bc06381650cf348"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/07/31/072528",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/10/03/190716": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -3419,7 +3424,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ピカブイ】マスボ乱数",
         "published_raw": "2024-10-03T19:07:16+09:00",
@@ -3521,13 +3526,13 @@
           "96d7e22daa0df146154a293ea35075debd24c94e734c1aa7f9880e912fea4527"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/10/03/190716",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/12/04/000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -3641,7 +3646,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ポケモンスタジアム２の乱数",
         "published_raw": "2024-12-04T00:00:00+09:00",
@@ -3752,13 +3757,13 @@
           "3cdb354aa76113416536850017e8e98a7f19bdba276a70552653e62574d05417"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/12/04/000000",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2025/02/25/193532": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -3829,7 +3834,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "BDSP孵化のサイズ調整(CFW無)",
         "published_raw": "2025-02-25T19:35:32+09:00",
@@ -3897,13 +3902,13 @@
           "dbc4974a232e069f5afa462f8caa1c8a7241538118296463af2c73f58f6b5bfd"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2025/02/25/193532",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2026/02/12/193155": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -3985,7 +3990,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "LGPEでのマスボ乱数(ツール使用)",
         "published_raw": "2026-02-12T19:31:55+09:00",
@@ -4064,13 +4069,13 @@
           "865e2422eae5580776be6caa1489ee58d3d7d22540ba83e13f0ee2b0fbb4a149"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2026/02/12/193155",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2026/05/10/230342": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -4164,7 +4169,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "Yメニューを利用した図鑑ナビ乱数",
         "published_raw": "2026-05-10T23:03:42+09:00",
@@ -4255,13 +4260,13 @@
           "98b0b9e580c537e1fb3ef2d2ec14db95fecfbb48cd120e4f25bd9d429c69fd26"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2026/05/10/230342",
       "etag": "",
       "last_modified": ""
     },
     "https://hope3gen.hatenablog.com/entry/2023/12/07/234846": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -4397,7 +4402,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモン】3世代環境における対戦個体調達用の乱数調整の解説 ポケモンXD サンダー編",
         "published_raw": "2023-12-07T23:48:46+09:00",
@@ -4530,13 +4535,13 @@
           "0a88706fd7b1e0e237254384bc6be1a62c734c19e357c6caebdd81159d8f9618"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://hope3gen.hatenablog.com/entry/2023/12/07/234846",
       "etag": "",
       "last_modified": ""
     },
     "https://hope3gen.hatenablog.com/entry/2024/09/02/203000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -4697,7 +4702,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【エメラルド新規勢向け乱数調整講座 #2】令和から始める！対戦環境を整えるための乱数調整 ダイゴのダンバル編",
         "published_raw": "2024-09-02T20:30:00+09:00",
@@ -4855,13 +4860,13 @@
           "23e4c61bfb121d4db488df427cccf22034c95d221f6ec4adc2ce926dcfa9a1ed"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://hope3gen.hatenablog.com/entry/2024/09/02/203000",
       "etag": "",
       "last_modified": ""
     },
     "https://hope3gen.hatenablog.com/entry/2024/10/29/210000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -4928,7 +4933,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモン3世代】ポケモンボックスRSで受け取れるタマゴを色違いにしたい人のための乱数調整",
         "published_raw": "2024-10-29T21:00:00+09:00",
@@ -4992,13 +4997,13 @@
           "c8ebbed514245d30cbc78f0fb304ef025f37e49cdb97ce8a06df407a68058ce4"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://hope3gen.hatenablog.com/entry/2024/10/29/210000",
       "etag": "",
       "last_modified": ""
     },
     "https://hope3gen.hatenablog.com/entry/2025/09/08/200414": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -5071,7 +5076,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンRS】シナリオ攻略を出来るだけサボりながら絵画seedを利用した乱数調整をする方法",
         "published_raw": "2025-09-08T20:04:14+09:00",
@@ -5141,13 +5146,13 @@
           "5ad623ccae625453a461a7fce09a35f010e2ba67a6e31400899754d83a9e005e"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://hope3gen.hatenablog.com/entry/2025/09/08/200414",
       "etag": "",
       "last_modified": ""
     },
     "https://larvesta10.hatenablog.com/entry/2020/04/01/021029": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -5345,7 +5350,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【剣盾乱数調整】最新ツールとPCでやる剣盾レイド乱数調整",
         "published_raw": "2020-04-01T02:10:29+09:00",
@@ -5540,13 +5545,13 @@
           "87aba7082373eb41c551f5bc551781d69311254915663cf3cdb6fdd290781869"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://larvesta10.hatenablog.com/entry/2020/04/01/021029",
       "etag": "",
       "last_modified": ""
     },
     "https://larvesta10.hatenablog.com/entry/2021/12/13/204342": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -5814,7 +5819,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【剣盾乱数調整】野生シンボル乱数調整のやり方【色証乱数】",
         "published_raw": "2021-12-13T20:43:42+09:00",
@@ -6079,13 +6084,13 @@
           "e7fcbf4c87e82925809abd5b5d925ad5fc54a3ee573c95fe1d05cb308457131b"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://larvesta10.hatenablog.com/entry/2021/12/13/204342",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20220501/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -6318,7 +6323,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【第7世代乱数】PID孵化乱数検証",
         "published_raw": "2022-05-01T00:00:00+09:00",
@@ -6548,13 +6553,13 @@
           "05015e080677af6285e5598e71e06843f13c8bee5accc3fac0d736fc2984d0f6"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20220501/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260326/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -6853,7 +6858,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW1/BW2】 IDの乱数調整 (5genSearch-web・スマホ対応版)",
         "published_raw": "2026-03-26T00:00:00+09:00",
@@ -7149,13 +7154,13 @@
           "0f1178941c5e1f2916b5659123c2ec2a8456d4ebcef1c4b8ac175c8f32be6a39"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260326/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260525/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -7544,7 +7549,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW1】固定乱数(スマホ対応・5genSearch-web使用版)",
         "published_raw": "2026-05-25T00:00:00+09:00",
@@ -7930,13 +7935,13 @@
           "0f1178941c5e1f2916b5659123c2ec2a8456d4ebcef1c4b8ac175c8f32be6a39"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260525/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260620/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -8233,7 +8238,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "道具プリンター乱数調整ツール (Switch 1/2 対応・web版)",
         "published_raw": "2026-06-20T00:00:00+09:00",
@@ -8534,13 +8539,13 @@
           "e237b0c5adacc0f60a356e16c444cf9bdb84328855d6c28e9bf7aa7052d203c5"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260620/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260703/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -8834,7 +8839,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW2】 Timer0安定法の導入方法について",
         "published_raw": "2026-07-03T00:00:00+09:00",
@@ -9125,13 +9130,13 @@
           "e5056e6c0ae9df97a1d603168482c4fce3ccb73f95eb84cc1142728a79aad0ae"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260703/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260713/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -9511,7 +9516,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW1】野生乱数 6Vメタモン(初心者向け・スマホ対応・5genSearch-web使用版)",
         "published_raw": "2026-07-13T00:00:00+09:00",
@@ -9888,13 +9893,13 @@
           "0f1178941c5e1f2916b5659123c2ec2a8456d4ebcef1c4b8ac175c8f32be6a39"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260713/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260730/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -10251,7 +10256,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW2】 隠し穴に任意のポケモンを出現させる乱数調整",
         "published_raw": "2026-07-30T00:00:00+09:00",
@@ -10605,13 +10610,13 @@
           "42f5766c0d914679c64cc5b63ee10b300d0686cb71fce6242f2af4117109524c"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260730/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260816/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -10926,7 +10931,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【BW1】初心者向けの孵化乱数(5genSearch-web使用版・スマホ対応)",
         "published_raw": "2026-08-16T00:00:00+09:00",
@@ -11238,13 +11243,13 @@
           "52d951d89b4a202ee09f4e7665db9deb73e4a815a88d3b4ffbbc2827d6a144eb"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260816/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260920/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -11467,7 +11472,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンDPt】ポケトレ乱数の手引書",
         "published_raw": "2026-09-20T00:00:00+09:00",
@@ -11687,13 +11692,13 @@
           "156361a4e60bed8abe116d26c1f7836ff888d8d0cf64ac722a74c224f266d685"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260920/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20260922/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -11923,7 +11928,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンHGSS】赤いギャラドスの乱数調整",
         "published_raw": "2026-09-22T00:00:00+09:00",
@@ -12169,13 +12174,13 @@
           "7bf3aa052964d5b1cf12e134d806d4def8481562675e00cba71147491fe7100e"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20260922/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20261012/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -12579,7 +12584,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW2】初心者向けの固定乱数(5genSearch-web使用版)",
         "published_raw": "2026-10-12T00:00:00+09:00",
@@ -12980,13 +12985,13 @@
           "64089fc86dbda04a16f929333e5f041934f7a710f0e0e479bbeeaa2a0ddffa0d"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20261012/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://namofure.hatenablog.com/entry/2024/12/23/175741": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -13175,7 +13180,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンDPt】 トバリゲームコーナーの当たり台を探してみた話",
         "published_raw": "2024-12-23T17:57:41+09:00",
@@ -13361,13 +13366,13 @@
           "3c788b728bfb5fe43596db13eaa33f16f4db2fd7384126b55620db47ea2ae3ac"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://namofure.hatenablog.com/entry/2024/12/23/175741",
       "etag": "",
       "last_modified": ""
     },
     "https://namofure.hatenablog.com/entry/2026/06/26/224206": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -13433,7 +13438,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW2】エンカウント乱数まとめ",
         "published_raw": "2026-06-26T22:42:06+09:00",
@@ -13496,13 +13501,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://namofure.hatenablog.com/entry/2026/06/26/224206",
       "etag": "",
       "last_modified": ""
     },
     "https://oupo.hatenadiary.com/entry/20100415/1271287693": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -13542,7 +13547,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ゆびをふるで出た技でseedを特定してみようという試み",
         "published_raw": "2010-04-15T08:28:13+09:00",
@@ -13579,13 +13584,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://oupo.hatenadiary.com/entry/20100415/1271287693",
       "etag": "",
       "last_modified": ""
     },
     "https://oupo.hatenadiary.com/entry/2019/05/03/185819": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -13623,7 +13628,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ゲームボーイのポケモンの疑似乱数",
         "published_raw": "2019-05-03T18:58:19+09:00",
@@ -13658,13 +13663,13 @@
           "4765e18a3fb6c5a033e393efc0aab8a60da4acfb59f559c121018fda8eb83789"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://oupo.hatenadiary.com/entry/2019/05/03/185819",
       "etag": "",
       "last_modified": ""
     },
     "https://purely11.hatenablog.com/entry/2026/03/22/190000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -13773,7 +13778,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【FRLG】実機GBA版 菱形色A0サンダー 固定乱数＋ブロマイドリボン取得【3世代乱数】",
         "published_raw": "2026-03-22T19:00:00+09:00",
@@ -13879,13 +13884,13 @@
           "6ba6993a2345667388bac491a4dbf0c54a6e5f6448f9e0e234586364ec34b454"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://purely11.hatenablog.com/entry/2026/03/22/190000",
       "etag": "",
       "last_modified": ""
     },
     "https://taiyaki3gen.hatenablog.com/entry/2022/12/12/173741": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:21:46+00:00",
         "extractor": "hatena-entry-v1",
@@ -13931,7 +13936,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "6世代乱数にふしぎなアメが必須ではなくなった",
         "published_raw": "2022-12-12T17:37:41+09:00",
@@ -13974,13 +13979,13 @@
           "cbce6222e2da75b58a3adfc4dd8d7a31d4006b8fb06379617f07448de13b4939"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://taiyaki3gen.hatenablog.com/entry/2022/12/12/173741",
       "etag": "",
       "last_modified": ""
     },
     "https://wasou3721.hatenablog.com/entry/2026/05/17/235553": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-16T06:16:56+00:00",
         "extractor": "hatena-entry-v1",
@@ -14039,7 +14044,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "Switch版FRLG乱数 ワンチャン手動でもできるかもしれない臆病めざ草理想サンダー＆ファイヤー",
         "published_raw": "2026-05-17T23:55:53+09:00",
@@ -14095,13 +14100,13 @@
           "ad62bb180635e6d9db0099b4fac948879250e27fcd36cd530e0d29116caccdd7"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://wasou3721.hatenablog.com/entry/2026/05/17/235553",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20140430/1398849182": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14175,7 +14180,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ＲＳ乱数 チェックサム乱数のコツ",
         "published_raw": "2014-04-30T18:13:02+09:00",
@@ -14246,13 +14251,13 @@
           "5bd5fa902e44e6e289978b0cb226cf299cfce9c9da4121aab1e862f197726c3e"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20140430/1398849182",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20140528/1401357016": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14293,7 +14298,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ＸＤ乱数 ザングース検証",
         "published_raw": "2014-05-28T18:50:16+09:00",
@@ -14331,13 +14336,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20140528/1401357016",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20140611/1402506714": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14398,7 +14403,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ＲＳ乱数 メソッド４乱数 色ゴジャボレックウザ（無邪気６Ｖ）",
         "published_raw": "2014-06-11T02:11:54+09:00",
@@ -14456,13 +14461,13 @@
           "e831a045135a24485d1e2eafa6bf8f2330e46e22b7cfe2c9c7ad144d1fd05258"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20140611/1402506714",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20141020/1413809768": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14516,7 +14521,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ＨＧＳＳＲＴＡ ライコウチャートにおける乱数調整の概要",
         "published_raw": "2014-10-20T21:56:08+09:00",
@@ -14567,13 +14572,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20141020/1413809768",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20150205/1423149240": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14610,7 +14615,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "コロシアム乱数 ドイツ色意地５Ｖエンテイ",
         "published_raw": "2015-02-05T00:14:00+09:00",
@@ -14644,13 +14649,13 @@
           "5e86683a3ef5c547e284c7752b6b8a4a03f733f11b76b533dec4e796143c074e"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20150205/1423149240",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20160503/1462285380": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14679,7 +14684,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "Assist for FRLGRTARNG",
         "published_raw": "2016-05-03T23:23:00+09:00",
@@ -14705,13 +14710,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20160503/1462285380",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20160515/1463316154": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14738,7 +14743,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "Assist for EmRTARNG",
         "published_raw": "2016-05-15T21:42:34+09:00",
@@ -14762,13 +14767,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20160515/1463316154",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20161217/1481635116": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -14944,7 +14949,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "ポケモンにおける乱数調整の実用例",
         "published_raw": "2016-12-17T22:18:36+09:00",
@@ -15117,13 +15122,13 @@
           "5048e7aecc2a5adaf9adfa4877afc9e91ac4cf9caada7dcbd9cd6d16a099b466"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20161217/1481635116",
       "etag": "",
       "last_modified": ""
     },
     "https://buster-poke.hatenablog.com/entry/20171203/1512226107": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -15183,7 +15188,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "HGSS レッド撃破RTA ライコウチャート解説動画",
         "published_raw": "2017-12-03T23:48:27+09:00",
@@ -15240,13 +15245,13 @@
           "0b7caf40169472d3c3ce659785f2b3203801bf3849e84e0bc9080936056ddc0a"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://buster-poke.hatenablog.com/entry/20171203/1512226107",
       "etag": "",
       "last_modified": ""
     },
     "https://error-astray.hatenablog.com/entry/2026/08/19/235319": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -15357,7 +15362,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "WISHMKRジラーチの厳選は何故困難なのか？",
         "published_raw": "2026-08-19T23:53:19+09:00",
@@ -15465,13 +15470,13 @@
           "c5ed3c297054cf4a88e3be909f0666cabff0a76ef5a42df099fb7d70d7e18860"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://error-astray.hatenablog.com/entry/2026/08/19/235319",
       "etag": "",
       "last_modified": ""
     },
     "https://oupo.hatenadiary.com/entry/20171222/1513931635": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -15512,7 +15517,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "くじ番号から裏ID ローカル検索バージョン",
         "published_raw": "2017-12-22T17:33:55+09:00",
@@ -15550,13 +15555,13 @@
           "3a6d50587ea66d5fcfd02bbe9d5eb92144d58fde3551a168f885b3be415c3436"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://oupo.hatenadiary.com/entry/20171222/1513931635",
       "etag": "",
       "last_modified": ""
     },
     "https://oupo.hatenadiary.com/entry/20171224/1514041216": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -15600,7 +15605,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "クリスマスイブなのでペラップにWe Wish a Merry Christmasを歌ってもらった",
         "published_raw": "2017-12-24T00:00:16+09:00",
@@ -15641,13 +15646,13 @@
           "f64f20be99dc7467c1ed14f5d2acf7953cdd053814263459a86b02b37d543ec3"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://oupo.hatenadiary.com/entry/20171224/1514041216",
       "etag": "",
       "last_modified": ""
     },
     "https://oupo.hatenadiary.com/entry/2020/09/04/145245": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T01:49:16+00:00",
         "extractor": "hatena-entry-v1",
@@ -15702,7 +15707,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "第5世代でペラップの鳴き声だけから64bit LCGのseedを見つける",
         "published_raw": "2020-09-04T14:52:45+09:00",
@@ -15754,13 +15759,13 @@
           "f6accff452cbc40f7c988b6e56b6183cea20f21df4aa51d44809505da329fc4b"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://oupo.hatenadiary.com/entry/2020/09/04/145245",
       "etag": "",
       "last_modified": ""
     },
     "https://dokudenpa.hatenablog.jp/entry/Jirachi": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -15862,13 +15867,13 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "WISHMKR ＆ CHANNELジラーチ乱数完全自動化",
         "published_raw": "2025-12-11T23:46:21+09:00",
-        "source_updated_raw": "2026-12-24T07:58:32+09:00",
-        "text_length": 3853,
-        "body_sha256": "c3415d4429a227680f3cdb0f3e9bdd7f3e244c86fa754afb862399c04b89f27d",
+        "source_updated_raw": "2026-12-25T22:53:37+09:00",
+        "text_length": 3849,
+        "body_sha256": "8bb266cbad03b9bcbbc95ea3af0084c15c91f7b07f2484f7645d568611c8b83a",
         "block_hashes": [
           "da42e3f98a77dc3a8f20d0509e82bf3e05411040d7e2f772866b0727b196c6dc",
           "5bec5874b732d22916272fc10d529ab5d4c4d368c40c5122e7cba3002a84bb92",
@@ -15886,7 +15891,7 @@
           "8c859fdeaf81ef289b09eaec95e7888a77d06f16281f75921f60c585f618e13e",
           "ff82bf02c980e41eee0dc6ca6a3454be4017501bd5714a6ae184e98c8eca0aaf",
           "009a002292166f34b25d5f2f9bd729d65ae7ca7ef2871c0b08e194de179ee01b",
-          "d059476c50e90777954a62c4135f359613ea20f7010b3550a258a1433f2efa23",
+          "9fdad15ac22e7351ed88e5303157a993fe9ac9aae40d895ebc9b6c6d1a8f0ecd",
           "6123918bdf112ad1617eb6d019366465a4dd91e8d4cf204af15931b74097e36f",
           "af6a317a19810252131126b7019518d2d13b10ca3d1a77025fdad0802123c1d5",
           "f310498dfbb236a8b1fb5ecc170580d422a70c7a1a8d86189f7c3df3e4b46720",
@@ -15921,8 +15926,8 @@
           "5129fcbd2221bdc5aed34e0062d9ebb0d6dcb7451863f113b010c7e06007088c",
           "63140871aa5999647f25592eb39678169da1aadcc5f33342900156c2af5a4c21",
           "6690b2f7f8e4303b1705373e71da02901f0cb23d2cdffb7f024eb624d7393db9",
-          "a3ae5eb4f30c4f314dd363966541ad75b0239f31228ae4bee45c9b39e21d154d",
-          "6054bfaa81c05bdc35590e9900f6d354eac729d2bded32da117c226ee045deda",
+          "1abb8eec11a9149ad65b9639547faf350a70c81e3c28bd99574b06f9231a5f98",
+          "05a95011a0914cd42dc385ea5f82f4302ee5b4971e821760cc70afd96744fd12",
           "231a7986062608b4ced1e9247243182469d13ca699edee6d60a797de98e026e1",
           "0f5ab7762f1f0c9d1a49fbcac55bb4d12a736101c3503f7dce14f19add9f2567",
           "b13770d6cb32d8849592501223759e58710f768991ffbf12066a05b0e1c78cda",
@@ -15961,13 +15966,13 @@
           "f178ffb06c8fa5ee47b4fa101dd22718fb1ef7222afb9944418d9ab8acf162ec"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://dokudenpa.hatenablog.jp/entry/Jirachi",
       "etag": "",
       "last_modified": ""
     },
     "https://miga0547.hatenablog.com/entry/2023/12/14/060843": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -16165,7 +16170,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンHGSS】サファボメタングを一発で捕獲する乱数調整",
         "published_raw": "2023-12-14T06:08:43+09:00",
@@ -16360,13 +16365,13 @@
           "30537d4b1a376195ac716eb37e04b67efb625245e59ee8af3055f482fb2ba0d4"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://miga0547.hatenablog.com/entry/2023/12/14/060843",
       "etag": "",
       "last_modified": ""
     },
     "https://miga0547.hatenablog.com/entry/2024/02/24/000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -16446,7 +16451,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "マナフィ色孵化乱数（蒼玉） in DPt",
         "published_raw": "2024-02-24T00:00:00+09:00",
@@ -16523,13 +16528,13 @@
           "c3edc890b046abbe52f2cfb9db78670d4815afba8fbed7fc0fc2dcd353a171fb"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://miga0547.hatenablog.com/entry/2024/02/24/000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20250619/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -16852,7 +16857,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモンBW2】 PWT乱数調整のツール導入及び実践方法",
         "published_raw": "2025-06-19T00:00:00+09:00",
@@ -17172,13 +17177,13 @@
           "64089fc86dbda04a16f929333e5f041934f7a710f0e0e479bbeeaa2a0ddffa0d"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20250619/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20251215/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -17739,7 +17744,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【第4世代乱数】ポケモン HGSS 初心者向けのID乱数調整(初代DS・DSlite用)",
         "published_raw": "2025-12-15T00:00:00+09:00",
@@ -18297,13 +18302,13 @@
           "31112a044a4e58198fddbfb73a67229b9eece7098886b1a4f0904724f04e928a"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20251215/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20251226/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -18898,7 +18903,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【第4世代乱数】ポケモン HGSS 初心者向けのID乱数調整(3DS用)",
         "published_raw": "2025-12-26T00:00:00+09:00",
@@ -19490,13 +19495,13 @@
           "31112a044a4e58198fddbfb73a67229b9eece7098886b1a4f0904724f04e928a"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20251226/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://oupo.hatenadiary.com/entry/20121118/1353241521": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -19576,7 +19581,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "sid-searchを作り直してみた",
         "published_raw": "2012-11-18T21:25:21+09:00",
@@ -19653,13 +19658,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://oupo.hatenadiary.com/entry/20121118/1353241521",
       "etag": "",
       "last_modified": ""
     },
     "https://oupo.hatenadiary.com/entry/20161210/1481361175": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-10-27T08:07:53+00:00",
         "extractor": "hatena-entry-v1",
@@ -19704,7 +19709,7 @@
         "media_hashes": []
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "出力関数が線形な場合のTinyMTにおいて連続する4つの乱数値からstateを得る",
         "published_raw": "2016-12-10T18:12:55+09:00",
@@ -19746,13 +19751,13 @@
         "media_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "media_hashes": []
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://oupo.hatenadiary.com/entry/20161210/1481361175",
       "etag": "",
       "last_modified": ""
     },
     "https://e52301147.hatenablog.com/entry/2024/05/19/120843": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-12-04T01:06:10+00:00",
         "extractor": "hatena-entry-v1",
@@ -19845,7 +19850,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "みんなのポケモン牧場の乱数",
         "published_raw": "2024-05-19T12:08:43+09:00",
@@ -19935,13 +19940,13 @@
           "c0b6f0fd61dde57db0806bf239e1c68467c4ebf8d40744c1b022fe9bcf52b450"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://e52301147.hatenablog.com/entry/2024/05/19/120843",
       "etag": "",
       "last_modified": ""
     },
     "https://milk4724.hatenablog.com/entry/20220422/00000000": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-12-04T01:06:10+00:00",
         "extractor": "hatena-entry-v1",
@@ -20140,7 +20145,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "【ポケモン USUM】 ウルトラサンムーン ベベノムの乱数調整の手引書",
         "published_raw": "2022-04-22T00:00:00+09:00",
@@ -20336,13 +20341,13 @@
           "583b4adf92d510010dd4f3ab4d7720421a2c5b1bd3a4e2e537ad4637d7dbdb3c"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://milk4724.hatenablog.com/entry/20220422/00000000",
       "etag": "",
       "last_modified": ""
     },
     "https://taiyaki3gen.hatenablog.com/entry/2020/05/30/162400": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-12-04T01:06:10+00:00",
         "extractor": "hatena-entry-v1",
@@ -20487,7 +20492,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "3genSearchの紹介",
         "published_raw": "2020-05-30T16:24:00+09:00",
@@ -20629,13 +20634,13 @@
           "b88dd3b1a30a49e7d08a6a89a2ed1e277aa20e70e27bd1645ea816158115d32e"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://taiyaki3gen.hatenablog.com/entry/2020/05/30/162400",
       "etag": "",
       "last_modified": ""
     },
     "https://takedpok.hatenablog.com/entry/2017/08/10/201400": {
-      "last_attempt_at": "2026-12-25T06:01:30+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "baseline": {
         "observed_at": "2026-12-04T01:06:10+00:00",
         "extractor": "hatena-entry-v1",
@@ -20704,7 +20709,7 @@
         ]
       },
       "latest": {
-        "observed_at": "2026-12-25T06:01:30+00:00",
+        "observed_at": "2026-12-26T05:54:38+00:00",
         "extractor": "hatena-entry-v1",
         "title": "７世代固定乱数針読みツール",
         "published_raw": "2017-08-10T20:14:00+09:00",
@@ -20770,7 +20775,7 @@
           "7272de0675e35fd869ca7535b0f1fd5fdae4dd7aff1f0382b6c22955f6737402"
         ]
       },
-      "checked_at": "2026-12-25T06:01:30+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "final_url": "https://takedpok.hatenablog.com/entry/2017/08/10/201400",
       "etag": "",
       "last_modified": ""
@@ -20778,12 +20783,12 @@
   },
   "feeds": {
     "https://blastoise-x.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://dokudenpa.hatenablog.jp/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://e52301147.hatenablog.com/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -20802,12 +20807,12 @@
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://milk4724.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://namofure.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://oupo.hatenadiary.com/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -20818,8 +20823,8 @@
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://rusted-coil-test.hatenablog.com/": {
-      "last_attempt_at": "2026-12-23T06:01:42+00:00",
-      "checked_at": "2026-12-23T06:01:42+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://taiyaki3gen.hatenablog.com/": {
       "last_attempt_at": "2026-12-24T06:06:50+00:00",
@@ -20830,8 +20835,8 @@
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://you396.hatenadiary.jp/": {
-      "last_attempt_at": "2026-12-23T06:01:42+00:00",
-      "checked_at": "2026-12-23T06:01:42+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://bzl.hatenablog.com/": {
       "last_attempt_at": "2026-10-27T01:49:16+00:00",
@@ -20841,40 +20846,40 @@
       }
     },
     "https://eruakudiary.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://fuchiaz.hatenadiary.org/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://hijikichi.hatenablog.com/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://honasho5.hatenadiary.org/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://kuzuhiko.hatenadiary.org/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://miga0547.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://milk4724.hatenadiary.org/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://notwogetstwo.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://prie0908.hatenadiary.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://takedpok.hatenablog.com/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -20912,20 +20917,20 @@
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://bo-man.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://d.hatena.ne.jp/kuzuhiko/": {
       "last_attempt_at": "2026-10-25T04:43:09+00:00",
       "checked_at": "2026-10-25T04:43:09+00:00"
     },
     "https://error-astray.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://ayuzak.hatenadiary.org/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://d.hatena.ne.jp/metagross-armor/": {
       "last_attempt_at": "2026-10-27T08:07:53+00:00",
@@ -20939,8 +20944,8 @@
       }
     },
     "https://eunopia.hatenadiary.org/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://mahodoriproject.hatenablog.com/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -20955,8 +20960,8 @@
       "checked_at": "2026-12-24T06:06:50+00:00"
     },
     "https://ohirugohan.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://plusletool.hatenadiary.org/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -20975,8 +20980,8 @@
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://bicha-178.hatenadiary.jp/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://housuu2002.hatenadiary.org/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -20987,12 +20992,12 @@
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://bowline-lab.hatenadiary.org/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://hikineet777.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://elephantau.hatenablog.com/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -21003,20 +21008,20 @@
       "checked_at": "2026-12-25T06:01:30+00:00"
     },
     "https://potaxyz.hatenablog.jp/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://sugarchud1152.hatenablog.com/": {
-      "last_attempt_at": "2026-12-23T06:01:42+00:00",
-      "checked_at": "2026-12-23T06:01:42+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://njsenpai.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://onigohri362.hatenablog.com/": {
-      "last_attempt_at": "2026-12-24T06:06:50+00:00",
-      "checked_at": "2026-12-24T06:06:50+00:00"
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00"
     },
     "https://tomoka-poke.hatenablog.com/": {
       "last_attempt_at": "2026-12-25T06:01:30+00:00",
@@ -21047,10 +21052,10 @@
       "last_page_hash": "3147ce0cead547523551ec106b376853e2bbf4303715889a134caa2ee939caf6"
     },
     "https://hope3gen.hatenablog.com/": {
-      "next_page": 1,
-      "last_attempt_at": "2026-12-20T05:02:50+00:00",
-      "checked_at": "2026-12-20T05:02:50+00:00",
-      "last_page_hash": "52180b1ee4d9a79810b8af89bd3849d3710140f609d5f386d9a3c56e2b07fc9b"
+      "next_page": 2,
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
+      "last_page_hash": "3db91a7bfbd20f1ede9d58df6fff1657479d37cb9348fb7f9242c953dc316bf9"
     },
     "https://larvesta10.hatenablog.com/": {
       "next_page": 3,
@@ -21139,10 +21144,10 @@
       "last_page_hash": "03acc171f2def0efb0d9fa1f72902ca05a8090874b5ea8431e93080d7fc8b66b"
     },
     "https://honasho5.hatenadiary.org/": {
-      "next_page": 5,
-      "last_attempt_at": "2026-12-20T05:02:50+00:00",
-      "checked_at": "2026-12-20T05:02:50+00:00",
-      "last_page_hash": "66da16f15559510958a46d0e5441ccbb0c976ecd7d05097f93f8970f0ba99285"
+      "next_page": 6,
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
+      "last_page_hash": "4f5e43960ab7939d3ce6b107edd6719a0c7b5d44ce3601207d87dfbc3f39463c"
     },
     "https://kuzuhiko.hatenadiary.org/": {
       "next_page": 2,
@@ -21176,8 +21181,8 @@
     },
     "https://takedpok.hatenablog.com/": {
       "next_page": 1,
-      "last_attempt_at": "2026-12-19T05:14:46+00:00",
-      "checked_at": "2026-12-19T05:14:46+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "last_page_hash": "425473f682deafd846331fac1ecf2429ff8e3dd4c2cb14c6a7a00813e09dc0f1"
     },
     "https://d.hatena.ne.jp/FuchiAz/": {
@@ -21207,10 +21212,10 @@
       }
     },
     "https://buster-poke.hatenablog.com/": {
-      "next_page": 17,
-      "last_attempt_at": "2026-12-20T05:02:50+00:00",
-      "checked_at": "2026-12-20T05:02:50+00:00",
-      "last_page_hash": "b0f1216b87af4b81194ecb596b283191cbe503723224fbf03ed033ff85c87c73"
+      "next_page": 18,
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
+      "last_page_hash": "d27064a9ca6d38e94832e24719735e02921c90b3d185d36447e8d0662de4b7d4"
     },
     "https://nyokki2319.hatenablog.com/": {
       "next_page": 3,
@@ -21219,10 +21224,10 @@
       "last_page_hash": "8cf7d7c13e561d2c9981bb98b85f955137baea543a926b5b6a1acc0b2c004c14"
     },
     "https://bo-man.hatenablog.com/": {
-      "next_page": 3,
-      "last_attempt_at": "2026-12-20T05:02:50+00:00",
-      "checked_at": "2026-12-20T05:02:50+00:00",
-      "last_page_hash": "2f4ec4e5eac186d57969534f44d87e6ecb24a03388235ae12c227fa3dda80fd9"
+      "next_page": 4,
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
+      "last_page_hash": "f4902eb3953b00de10eced6a326ebf91ca66c34df68147245bb80851ddef6549"
     },
     "https://error-astray.hatenablog.com/": {
       "next_page": 14,
@@ -21238,9 +21243,9 @@
     },
     "https://d.hatena.ne.jp/spring_mao/": {
       "next_page": 1,
-      "last_attempt_at": "2026-12-20T05:02:50+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
       "last_error": {
-        "at": "2026-12-20T05:02:50+00:00",
+        "at": "2026-12-26T05:54:38+00:00",
         "message": "redirect outside allowed public Hatena hosts"
       }
     },
@@ -21348,15 +21353,15 @@
     },
     "https://njsenpai.hatenablog.com/": {
       "next_page": 1,
-      "last_attempt_at": "2026-12-19T05:14:46+00:00",
-      "checked_at": "2026-12-19T05:14:46+00:00",
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
       "last_page_hash": "a3c7734abd17e3cdb963a193e7ab4c7f0fcf380ba4f330b2033ccb07d4a4027b"
     },
     "https://onigohri362.hatenablog.com/": {
-      "next_page": 3,
-      "last_attempt_at": "2026-12-19T05:14:46+00:00",
-      "checked_at": "2026-12-19T05:14:46+00:00",
-      "last_page_hash": "8332c7971b15825ad2d4477b37ab953b02be306a22113805fbacbca7a1bc7c55"
+      "next_page": 4,
+      "last_attempt_at": "2026-12-26T05:54:38+00:00",
+      "checked_at": "2026-12-26T05:54:38+00:00",
+      "last_page_hash": "ac48058d7a3f0f4f6cfa6dc388b2066038856bc47e4935f1cd77ca6d7a4ecb0e"
     },
     "https://tomoka-poke.hatenablog.com/": {
       "next_page": 3,
@@ -21366,9 +21371,10 @@
     }
   },
   "run": {
-    "started_at": "2026-12-25T06:01:30+00:00",
+    "started_at": "2026-12-26T05:54:38+00:00",
     "limits_reached": [],
-    "finished_at": "2026-12-25T06:05:18+00:00",
-    "new_candidates": 1
+    "finished_at": "2026-12-26T05:58:28+00:00",
+    "new_revisions": 3,
+    "new_candidates": 6
   }
 }
