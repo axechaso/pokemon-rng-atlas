@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T05:47:21+00:00",
+  "generated_at": "2026-12-28T06:37:42+00:00",
   "scope": "Hatena only; cross-blog queries and bounded crawling, not an exhaustive index",
-  "requests": 163,
+  "requests": 167,
   "request_limit": 180,
-  "pending_articles": 792,
-  "pending_revisions": 15,
+  "pending_articles": 794,
+  "pending_revisions": 16,
   "hatena_articles": 69,
   "baselines": 69,
   "outside_revision_scope": 362,
-  "errors": 5,
+  "errors": 4,
   "channels": [
     {
       "channel": "revision",
@@ -522,272 +522,271 @@
     },
     {
       "channel": "blog-feed",
-      "url": "https://saka-30294.hatenablog.com/feed",
+      "url": "https://takedpok.hatenablog.com/feed",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "channel": "blog-feed",
+      "url": "https://tomoka-poke.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://taiyaki3gen.hatenablog.com/feed",
+      "url": "https://wasou3721.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://tsukkakari.hatenadiary.org/feed",
+      "url": "https://ayuzak.hatenadiary.org/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://buster-poke.hatenablog.com/feed",
+      "url": "https://bicha-178.hatenadiary.jp/feed",
+      "status": "ok",
+      "items": 12
+    },
+    {
+      "channel": "blog-feed",
+      "url": "https://blastoise-x.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://d.hatena.ne.jp/spring_mao/rss",
-      "status": "error",
-      "items": 0,
-      "error": "ValueError: redirect outside allowed public Hatena hosts"
-    },
-    {
-      "channel": "blog-feed",
-      "url": "https://e52301147.hatenablog.com/feed",
+      "url": "https://bo-man.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://elephantau.hatenablog.com/feed",
-      "status": "ok",
-      "items": 20
-    },
-    {
-      "channel": "blog-feed",
-      "url": "https://hijikichi.hatenablog.com/feed",
+      "url": "https://bowline-lab.hatenadiary.org/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://hope3gen.hatenablog.com/feed",
+      "url": "https://dokudenpa.hatenablog.jp/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://housuu2002.hatenadiary.org/feed",
+      "url": "https://error-astray.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://junari.hatenablog.com/feed",
-      "status": "ok",
-      "items": 10
-    },
-    {
-      "channel": "blog-feed",
-      "url": "https://kikuchitakenoko.hatenablog.com/feed",
-      "status": "ok",
-      "items": 26
-    },
-    {
-      "channel": "blog-feed",
-      "url": "https://kuzuhiko.hatenadiary.org/feed",
-      "status": "ok",
-      "items": 25
-    },
-    {
-      "channel": "blog-feed",
-      "url": "https://larvesta10.hatenablog.com/feed",
-      "status": "ok",
-      "items": 24
-    },
-    {
-      "channel": "blog-feed",
-      "url": "https://mahodoriproject.hatenablog.com/feed",
-      "status": "ok",
-      "items": 23
-    },
-    {
-      "channel": "blog-feed",
-      "url": "https://metagross-armor.hatenablog.com/feed",
+      "url": "https://eruakudiary.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://milk4724.hatenadiary.org/feed",
+      "url": "https://eunopia.hatenadiary.org/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://naberian.hatenablog.com/feed",
+      "url": "https://fuchiaz.hatenadiary.org/feed",
+      "status": "ok",
+      "items": 30
+    },
+    {
+      "channel": "blog-feed",
+      "url": "https://hikineet777.hatenablog.com/feed",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "channel": "blog-feed",
+      "url": "https://honasho5.hatenadiary.org/feed",
+      "status": "ok",
+      "items": 30
+    },
+    {
+      "channel": "blog-feed",
+      "url": "https://miga0547.hatenablog.com/feed",
       "status": "ok",
       "items": 9
     },
     {
       "channel": "blog-feed",
-      "url": "https://nitrone7.hatenablog.com/feed",
+      "url": "https://milk4724.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://nyokki2319.hatenablog.com/feed",
+      "url": "https://namofure.hatenablog.com/feed",
       "status": "ok",
-      "items": 8
+      "items": 18
     },
     {
       "channel": "blog-feed",
-      "url": "https://oupo.hatenadiary.com/feed",
+      "url": "https://njsenpai.hatenablog.com/feed",
+      "status": "ok",
+      "items": 2
+    },
+    {
+      "channel": "blog-feed",
+      "url": "https://notwogetstwo.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://plusletool.hatenadiary.org/feed",
+      "url": "https://ohirugohan.hatenablog.com/feed",
+      "status": "ok",
+      "items": 4
+    },
+    {
+      "channel": "blog-feed",
+      "url": "https://onigohri362.hatenablog.com/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://pokezei.hatenadiary.org/feed",
+      "url": "https://potaxyz.hatenablog.jp/feed",
       "status": "ok",
       "items": 30
     },
     {
       "channel": "blog-feed",
-      "url": "https://purely11.hatenablog.com/feed",
+      "url": "https://prie0908.hatenadiary.com/feed",
       "status": "ok",
-      "items": 26
+      "items": 16
     },
     {
       "channel": "blog-archive",
-      "url": "https://oupo.hatenadiary.com/archive?page=2",
+      "url": "https://purely11.hatenablog.com/archive?page=1",
       "status": "ok",
-      "items": 52
+      "items": 64
     },
     {
       "channel": "blog-archive",
-      "url": "https://plusletool.hatenadiary.org/archive?page=1",
+      "url": "https://rusted-coil-test.hatenablog.com/archive?page=16",
+      "status": "ok",
+      "items": 36
+    },
+    {
+      "channel": "blog-archive",
+      "url": "https://saka-30294.hatenablog.com/archive?page=9",
+      "status": "ok",
+      "items": 47
+    },
+    {
+      "channel": "blog-archive",
+      "url": "https://bicha-178.hatenadiary.jp/archive?page=2",
+      "status": "ok",
+      "items": 5
+    },
+    {
+      "channel": "blog-archive",
+      "url": "https://eunopia.hatenadiary.org/archive?page=3",
+      "status": "ok",
+      "items": 36
+    },
+    {
+      "channel": "blog-archive",
+      "url": "https://housuu2002.hatenadiary.org/archive?page=2",
       "status": "ok",
       "items": 35
     },
     {
       "channel": "blog-archive",
-      "url": "https://tomoka-poke.hatenablog.com/archive?page=3",
+      "url": "https://larvesta10.hatenablog.com/archive?page=3",
       "status": "ok",
       "items": 5
     },
     {
       "channel": "blog-archive",
-      "url": "https://blastoise-x.hatenablog.com/archive?page=1",
+      "url": "https://mahodoriproject.hatenablog.com/archive?page=1",
       "status": "ok",
-      "items": 48
-    },
-    {
-      "channel": "blog-archive",
-      "url": "https://dokudenpa.hatenablog.jp/archive?page=4",
-      "status": "ok",
-      "items": 10
-    },
-    {
-      "channel": "blog-archive",
-      "url": "https://e52301147.hatenablog.com/archive?page=2",
-      "status": "ok",
-      "items": 50
-    },
-    {
-      "channel": "blog-archive",
-      "url": "https://junari.hatenablog.com/archive?page=3",
-      "status": "ok",
-      "items": 5
-    },
-    {
-      "channel": "blog-archive",
-      "url": "https://kuzuhiko.hatenadiary.org/archive?page=2",
-      "status": "ok",
-      "items": 5
+      "items": 41
     },
     {
       "channel": "candidate-verify",
-      "url": "https://d.hatena.ne.jp/buster_poke/20020203",
+      "url": "https://housuu2002.hatenadiary.org/entry/20090927/1254079822",
+      "status": "error",
+      "items": 0,
+      "error": "ValueError: no unambiguous article body (roots=1, characters=40)"
+    },
+    {
+      "channel": "candidate-verify",
+      "url": "https://milk4724.hatenablog.com/entry/20250503",
+      "status": "error",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "channel": "candidate-verify",
+      "url": "https://milk4724.hatenablog.com/entry/20260502/00000000",
+      "status": "error",
+      "items": 0,
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "channel": "candidate-verify",
+      "url": "https://d.hatena.ne.jp/buster_poke/20020206",
       "status": "error",
       "items": 0,
       "error": "ValueError: redirected to a non-article page"
     },
     {
       "channel": "candidate-verify",
-      "url": "https://d.hatena.ne.jp/buster_poke/20020204",
-      "status": "error",
-      "items": 0,
-      "error": "ValueError: redirected to a non-article page"
-    },
-    {
-      "channel": "candidate-verify",
-      "url": "https://d.hatena.ne.jp/buster_poke/20020205",
-      "status": "error",
-      "items": 0,
-      "error": "ValueError: redirected to a non-article page"
-    },
-    {
-      "channel": "candidate-verify",
-      "url": "https://d.hatena.ne.jp/metagross-armor/20090506",
-      "status": "error",
-      "items": 0,
-      "error": "ValueError: redirected to a non-article page"
-    },
-    {
-      "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20220928/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240118/00000000",
       "status": "ok",
-      "items": 52
+      "items": 276
     },
     {
       "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20220930/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240121/00000000",
       "status": "ok",
-      "items": 18
+      "items": 333
     },
     {
       "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20231205/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240122/00000000",
       "status": "ok",
-      "items": 156
+      "items": 665
     },
     {
       "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20231231/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240123/00000000",
       "status": "ok",
-      "items": 32
+      "items": 699
     },
     {
       "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20240108/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240124/00000000",
       "status": "ok",
-      "items": 127
+      "items": 495
     },
     {
       "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20240113/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240125/00000000",
       "status": "ok",
-      "items": 398
+      "items": 105
     },
     {
       "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20240116/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240126/00000000",
       "status": "ok",
-      "items": 264
+      "items": 272
     },
     {
       "channel": "candidate-verify",
-      "url": "https://milk4724.hatenadiary.org/entry/20240117/00000000",
+      "url": "https://milk4724.hatenadiary.org/entry/20240127/00000000",
       "status": "ok",
-      "items": 322
+      "items": 280
     }
   ],
   "unresolved_errors": [
@@ -920,7 +919,7 @@
     {
       "channel": "candidate-verify",
       "url": "https://d.hatena.ne.jp/buster_poke/20020206",
-      "at": "2026-12-17T05:53:51+00:00",
+      "at": "2026-12-28T06:37:42+00:00",
       "message": "ValueError: redirected to a non-article page"
     },
     {
@@ -1016,7 +1015,7 @@
     {
       "channel": "candidate-verify",
       "url": "https://housuu2002.hatenadiary.org/entry/20090927/1254079822",
-      "at": "2026-12-16T11:45:03+00:00",
+      "at": "2026-12-28T06:37:42+00:00",
       "message": "ValueError: no unambiguous article body (roots=1, characters=40)"
     },
     {
@@ -1052,7 +1051,7 @@
     {
       "channel": "candidate-verify",
       "url": "https://milk4724.hatenablog.com/entry/20260502/00000000",
-      "at": "2026-12-16T11:45:03+00:00",
+      "at": "2026-12-28T06:37:42+00:00",
       "message": "HTTPError: HTTP Error 404: Not Found"
     },
     {
@@ -1064,7 +1063,7 @@
     {
       "channel": "candidate-verify",
       "url": "https://milk4724.hatenablog.com/entry/20250503",
-      "at": "2026-12-16T11:45:03+00:00",
+      "at": "2026-12-28T06:37:42+00:00",
       "message": "HTTPError: HTTP Error 404: Not Found"
     },
     {
